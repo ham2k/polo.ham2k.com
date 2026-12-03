@@ -244,6 +244,306 @@ REF,№ CASTLES,PREFIX,NAME OF CASTLE,LOCATION,INFORMATION,COORDINATES,CLEAN NAM
 8R-00001,,8R,FORT ZEELANDIA,PARAMARIBO,,,Fort Zeelandia,Paramaribo
 8R-00002,,8R,FORT ZEELANDIA,FORT ISLAND,,,Fort Zeelandia,Fort Island
 8R-00003,,8R,KYK-OVER-AL,JUNCTION OF THE MAZURUNI AND CUYUNI RIVERS,,,Kyk-Over-Al,Junction Of The Mazuruni And Cuyuni Rivers
+9A-00001,9A-0001,9A,VELICKI GRAD FORT,"VELIKA, VELIKA",,,Velicki Grad Fort,"Velika, Velika"
+9A-00002,9A-0002,9A,BOZJAKOVINA CASTLE,"BOZJAKOVINA, BRCKOVLJANI",,,Bozjakovina Castle,"Bozjakovina, Brckovljani"
+9A-00003,9A-0003,9A,DOMIN CASTLE,"DONJA TOPLICICA, SV. IVAN ZELINA",,,Domin Castle,"Donja Toplicica, Sv. Ivan Zelina"
+9A-00004,9A-0004,9A,BARAC CASTLE,"DONJA ZELINA, SV. IVAN ZELINA",,,Barac Castle,"Donja Zelina, Sv. Ivan Zelina"
+9A-00005,9A-0005,9A,DOMJANIC CASTLE,"DONJA ZELINA, SV. IVAN ZELINA",,,Domjanic Castle,"Donja Zelina, Sv. Ivan Zelina"
+9A-00006,9A-0006,9A,KURIJA DRASKOVIC CASTLE,"DUGO SELO, DUGO SELO",,,Kurija Draskovic Castle,"Dugo Selo, Dugo Selo"
+9A-00007,9A-0007,9A,ORSIC CASTLE,"GORNJA BISTRA, BISTRA",,,Orsic Castle,"Gornja Bistra, Bistra"
+9A-00008,9A-0008,9A,JAKOVLJE CASTLE,"JAKOVLJE, JAKOVLJE",,,Jakovlje Castle,"Jakovlje, Jakovlje"
+9A-00009,9A-0009,9A,JANUSEVEC CASTLE,"JANUSEVEC, BRDOVEC",,,Janusevec Castle,"Janusevec, Brdovec"
+9A-00010,9A-0010,9A,ERDOEDY CASTLE,"JASTREBARSKO, JASTREBARSKO",,,Erdoedy Castle,"Jastrebarsko, Jastrebarsko"
+9A-00011,9A-0011,9A,SLAVETIC CASTLE,"JASTREBARSKO, JASTREBARSKO",,,Slavetic Castle,"Jastrebarsko, Jastrebarsko"
+9A-00012,9A-0012,9A,ERDOEDY CASTLE,"KERESTINEC, SVETA NEDJELJA",,,Erdoedy Castle,"Kerestinec, Sveta Nedjelja"
+9A-00013,9A-0013,9A,SCHWARTZ CASTLE,"NESPES, SV. IVAN ZELINA",,,Schwartz Castle,"Nespes, Sv. Ivan Zelina"
+9A-00014,9A-0014,9A,BISKUPSKA KURIJA CASTLE,"PRECEC, BRCKOVLJANI",,,Biskupska Kurija Castle,"Precec, Brckovljani"
+9A-00015,9A-0015,9A,STARI GRAD SAMOBOR FORT,"SAMOBOR, SAMOBOR",,,Stari Grad Samobor Fort,"Samobor, Samobor"
+9A-00016,9A-0016,9A,KURIJA OMILJE CASTLE,"SV. IVAN ZELINA, SV. IVAN ZELINA",,,Kurija Omilje Castle,"Sv. Ivan Zelina, Sv. Ivan Zelina"
+9A-00017,9A-0017,9A,ERDOEDY CASTLE,"STAKOROVEC, BRCKOVLJANI",,,Erdoedy Castle,"Stakorovec, Brckovljani"
+9A-00018,9A-0018,9A,LOVRENCINA GRAD CASTLE,"VRBOVEC, VRBOVEC",,,Lovrencina Grad Castle,"Vrbovec, Vrbovec"
+9A-00019,9A-0019,9A,STARI GRAD FORT,"VRBOVEC, VRBOVEC",,,Stari Grad Fort,"Vrbovec, Vrbovec"
+9A-00020,9A-0020,9A,LADUC CASTLE,"LADUC, BRDOVEC",,,Laduc Castle,"Laduc, Brdovec"
+9A-00021,9A-0021,9A,LUKAVEC CASTLE,"LUKAVEC, CITY VELIKA GORICA",,,Lukavec Castle,"Lukavec, City Velika Gorica"
+9A-00022,9A-0022,9A,LUZNICA CASTLE,"LUZNICA, ZAPRESIC",,,Luznica Castle,"Luznica, Zapresic"
+9A-00023,9A-0023,9A,NOVI DVORI ZAPRESICKI CASTLE,"ZAPRESIC, ZAPRESIC",,,Novi Dvori Zapresicki Castle,"Zapresic, Zapresic"
+9A-00024,9A-0024,9A,CASTLE ZWILING,"CRNA MLAKA, JASTREBARSKO",,,Castle Zwiling,"Crna Mlaka, Jastrebarsko"
+9A-00025,9A-0025,9A,KAPTOL CASTLE,"KAPOL, KAPTOL",,,Kaptol Castle,"Kapol, Kaptol"
+9A-00026,9A-0026,9A,KUTJEVO CASTLE,"KUTJEVO, KUTJEVO",,,Kutjevo Castle,"Kutjevo, Kutjevo"
+9A-00027,9A-0027,9A,TRENKOVO CASTLE,"TRENKOVO, TRENKOVO",,,Trenkovo Castle,"Trenkovo, Trenkovo"
+9A-00028,9A-0028,9A,REINER/ TRENK CASTLE,"BRESTOVAC, BRESTOVAC",,,Reiner/ Trenk Castle,"Brestovac, Brestovac"
+9A-00029,9A-0029,9A,CAKLOVAC FORT,"DRAGOVIC, PAKRAC",,,Caklovac Fort,"Dragovic, Pakrac"
+9A-00030,9A-0030,9A,CASTLE KUSEVIC,"KUZMICA, PLETERNICA",,,Castle Kusevic,"Kuzmica, Pleternica"
+9A-00031,9A-0031,9A,KURIJA JANKOVIC CASTLE,"PAKRAC, PAKRAC",,,Kurija Jankovic Castle,"Pakrac, Pakrac"
+9A-00032,9A-0032,9A,TRENKOV CASTLE,"PAKRAC, PAKRAC",,,Trenkov Castle,"Pakrac, Pakrac"
+9A-00033,9A-0033,9A,BELA CASTLE,"NOVI MAROF, NOVI MAROF",,,Bela Castle,"Novi Marof, Novi Marof"
+9A-00034,9A-0034,9A,SAULOVEC CASTLE,"BERETINEC, BERETINEC",,,Saulovec Castle,"Beretinec, Beretinec"
+9A-00035,9A-0035,9A,BISAG CASTLE,"BISAG, BREZNICA",,,Bisag Castle,"Bisag, Breznica"
+9A-00036,9A-0036,9A,CALINEC CASTLE,CALINEC,,,Calinec Castle,Calinec
+9A-00037,9A-0037,9A,CANJEVO FORT,CANJEVO,,,Canjevo Fort,Canjevo
+9A-00038,9A-0038,9A,BAJNSKI DVORI CASTLE,"GORNJE LADANJE, VINICA",,,Bajnski Dvori Castle,"Gornje Ladanje, Vinica"
+9A-00039,9A-0039,9A,IVANEC FORT,"IVANEC, IVANEC",,,Ivanec Fort,"Ivanec, Ivanec"
+9A-00040,9A-0040,9A,JALKOVEC/LEITNER CASTLE,JALKOVEC,,,Jalkovec/Leitner Castle,Jalkovec
+9A-00041,9A-0041,9A,JALZABET CASTLE,"JALZABET, JALZABET",,,Jalzabet Castle,"Jalzabet, Jalzabet"
+9A-00042,9A-0042,9A,KLENOVNIK CASTLE,"KLENOVNIK, KLENOVNIK",,,Klenovnik Castle,"Klenovnik, Klenovnik"
+9A-00043,9A-0043,9A,KRKANEC CASTLE,KRKANEC,,,Krkanec Castle,Krkanec
+9A-00044,9A-0044,9A,ERDOEDY CASTLE,"NOVI MAROF, NOVI MAROF",,,Erdoedy Castle,"Novi Marof, Novi Marof"
+9A-00045,9A-0045,9A,GREBENGRAD FORT,"NOVI MAROF, NOVI MAROF",,,Grebengrad Fort,"Novi Marof, Novi Marof"
+9A-00046,9A-0046,9A,KRIZOVLJAN GRAD FORT,"KRIZOVLJAN RADOVECKI, CESTICA",,,Krizovljan Grad Fort,"Krizovljan Radovecki, Cestica"
+9A-00047,9A-0047,9A,BATTHYANY CASTLE,"LUDBREG, LUDBREG",,,Batthyany Castle,"Ludbreg, Ludbreg"
+9A-00048,9A-0048,9A,MARTIJANEC CASTLE,"MARTIJANEC, MARTIJANEC",,,Martijanec Castle,"Martijanec, Martijanec"
+9A-00049,9A-0049,9A,MARUSEVEC CASTLE,"MARUSEVEC, MARUSEVEC",,,Marusevec Castle,"Marusevec, Marusevec"
+9A-00050,9A-0050,9A,OPEKA CASTLE,"MARCAN, VINICA",,,Opeka Castle,"Marcan, Vinica"
+9A-00051,9A-0051,9A,TRAKOSCAN CASTLE,"TRAKOSCAN, BEDNJA",,,Trakoscan Castle,"Trakoscan, Bednja"
+9A-00052,9A-0052,9A,VARAZDINSKI STARI GRAD CASTLE,"VARAZDIN, VARAZDIN",,,Varazdinski Stari Grad Castle,"Varazdin, Varazdin"
+9A-00053,9A-0053,9A,DVORAC DRASKOVIC CASTLE,"VELIKI BUKOVEC, VELIKI BUKOVEC",,,Dvorac Draskovic Castle,"Veliki Bukovec, Veliki Bukovec"
+9A-00054,9A-0054,9A,VIDOVEC CASTLE,"VIDOVEC, VIDOVEC",,,Vidovec Castle,"Vidovec, Vidovec"
+9A-00055,9A-0055,9A,FORT STARI GRAD,"DJURDJEVAC, DJURDJEVAC",,,Fort Stari Grad,"Djurdjevac, Djurdjevac"
+9A-00056,9A-0056,9A,GORNJA RIJEKA CASTLE,"GORNJA RIJEKA, GORNJA RIJEKA",,,Gornja Rijeka Castle,"Gornja Rijeka, Gornja Rijeka"
+9A-00057,9A-0057,9A,INKEY CASTLE,"RASINJA, RASINJA",,,Inkey Castle,"Rasinja, Rasinja"
+9A-00058,9A-0058,9A,VELIKI KALNIK FORT,KALNIK,,,Veliki Kalnik Fort,Kalnik
+9A-00059,9A-0059,9A,KURIJA ZDENCAJ CASTLE,VELIKI RAVEN,,,Kurija Zdencaj Castle,Veliki Raven
+9A-00060,9A-0060,9A,BEZANEC CASTLE,"VALENTINOVO, PREGRADA",,,Bezanec Castle,"Valentinovo, Pregrada"
+9A-00061,9A-0061,9A,DONJA BEDEKOVCINA CASTLE,"BEDEKOVCINA, BEDEKOVCINA",,,Donja Bedekovcina Castle,"Bedekovcina, Bedekovcina"
+9A-00062,9A-0062,9A,GORNJA BEDEKOVCINA CASTLE,"BEDEKOVCINA, BEDEKOVCINA",,,Gornja Bedekovcina Castle,"Bedekovcina, Bedekovcina"
+9A-00063,9A-0063,9A,SELNICA CASTLE,"BELEC, ZLATAR",,,Selnica Castle,"Belec, Zlatar"
+9A-00064,9A-0064,9A,BRACAK CASTLE,"BRACAK, ZABOK",,,Bracak Castle,"Bracak, Zabok"
+9A-00065,9A-0065,9A,NOVI DVORI KLANJECKI CASTLE,"KLANJEC, KLANJEC",,,Novi Dvori Klanjecki Castle,"Klanjec, Klanjec"
+9A-00066,9A-0066,9A,KLOKOVEC CASTLE,"KLOKOVEC, KRAPINSKE TOPLICE",,,Klokovec Castle,"Klokovec, Krapinske Toplice"
+9A-00067,9A-0067,9A,GORICA CASTLE,"GORICA, PREGRADA",,,Gorica Castle,"Gorica, Pregrada"
+9A-00068,9A-0068,9A,DUBRAVA CASTLE,"PREGRADA, PREGRADA",,,Dubrava Castle,"Pregrada, Pregrada"
+9A-00069,9A-0069,9A,MALI TABOR CASTLE,"PRISLIN, HUM NA SUTLI",,,Mali Tabor Castle,"Prislin, Hum Na Sutli"
+9A-00070,9A-0070,9A,VELIKA HORVATSKA CASTLE,"VELIKA HORVATSKA, DESINIC",,,Velika Horvatska Castle,"Velika Horvatska, Desinic"
+9A-00071,9A-0071,9A,POPOVEC CASTLE,"VELIKA VES, KRAPINA",,,Popovec Castle,"Velika Ves, Krapina"
+9A-00072,9A-0072,9A,GREDICE CASTLE,"ZABOK, ZABOK",,,Gredice Castle,"Zabok, Zabok"
+9A-00073,9A-0073,9A,SCRBINEC CASTLE,"ZLATAR, ZLATAR",,,Scrbinec Castle,"Zlatar, Zlatar"
+9A-00074,9A-0074,9A,ORSIC CASTLE,"GORNJA STUBICA, GONJA STUBICA",,,Orsic Castle,"Gornja Stubica, Gonja Stubica"
+9A-00075,9A-0075,9A,LOBORGRAD FORT,"MARKUS BRIJEG, LOBOR",,,Loborgrad Fort,"Markus Brijeg, Lobor"
+9A-00076,9A-0076,9A,HELLENBACH CASTLE,"MARIJA BISTRICA, MARIJA BISTRICA",,,Hellenbach Castle,"Marija Bistrica, Marija Bistrica"
+9A-00077,9A-0077,9A,MILJANA CASTLE,"MILJANA, ZAGORSKA SELA",,,Miljana Castle,"Miljana, Zagorska Sela"
+9A-00078,9A-0078,9A,OROSLAVLJE DONJE CASTLE,"OROSLAVLJE, OROSLAVLJE",,,Oroslavlje Donje Castle,"Oroslavlje, Oroslavlje"
+9A-00079,9A-0079,9A,POZNANOVEC CASTLE,"POZNANOVEC, BEDEKOVCINA",,,Poznanovec Castle,"Poznanovec, Bedekovcina"
+9A-00080,9A-0080,9A,STUBICKI GOLUBOVEC CASTLE,"DONJA STUBICA, DONJA STUBICA",,,Stubicki Golubovec Castle,"Donja Stubica, Donja Stubica"
+9A-00081,9A-0081,9A,SVETI KRIZ ZACRTJE CASTLE,"SVETI KRIZ ZACRTJE, SVETI KRIZ ZACRTJE",,,Sveti Kriz Zacrtje Castle,"Sveti Kriz Zacrtje, Sveti Kriz Zacrtje"
+9A-00082,9A-0082,9A,VELIKI TABOR CASTLE,"HUM KOSNICKI, DESINIC",,,Veliki Tabor Castle,"Hum Kosnicki, Desinic"
+9A-00083,9A-0083,9A,ZAJEZDA CASTLE,"ZAJEZDA, BUDINSCINA",,,Zajezda Castle,"Zajezda, Budinscina"
+9A-00084,9A-0084,9A,DVORAC JANKOVIC CASTLE,"DARUVAR, DARUVAR",,,Dvorac Jankovic Castle,"Daruvar, Daruvar"
+9A-00085,9A-0085,9A,DIOS CASTLE,"KONCANICA, KONCANICA",,,Dios Castle,"Koncanica, Koncanica"
+9A-00086,9A-0086,9A,CERNIK CASTLE,"CERNIK, NOVA GRADISKA",,,Cernik Castle,"Cernik, Nova Gradiska"
+9A-00087,9A-0087,9A,FORTRESS BROD FORT,"SLAVONSKI BROD, SLAVONSKI BROD",,,Fortress Brod Fort,"Slavonski Brod, Slavonski Brod"
+9A-00088,9A-0088,9A,LOVRIJENAC FORT,"DUBROVNIK, DUBROVNIK",,,Lovrijenac Fort,"Dubrovnik, Dubrovnik"
+9A-00089,9A-0089,9A,RAVELIN FORT,"DUBROVNIK, DUBROVNIK",,,Ravelin Fort,"Dubrovnik, Dubrovnik"
+9A-00090,9A-0090,9A,IMPERIAL FORT,"DUBROVNIK, DUBROVNIK",,,Imperial Fort,"Dubrovnik, Dubrovnik"
+9A-00091,9A-0091,9A,KULA NORINSKA FORT,"METKOVIC, METKOVIC",,,Kula Norinska Fort,"Metkovic, Metkovic"
+9A-00092,9A-0092,9A,STON FORT,"STON, STON",,,Ston Fort,"Ston, Ston"
+9A-00093,9A-0093,9A,BARILOVIC FORT,"BARILOVIC, BARILOVIC",,,Barilovic Fort,"Barilovic, Barilovic"
+9A-00094,9A-0094,9A,CASTLE BOSILJEVO,"BOSILJEVO, BOSILJEVO",,,Castle Bosiljevo,"Bosiljevo, Bosiljevo"
+9A-00095,9A-0095,9A,BRLOG GRAD FORT,"BRLOG OZALJSKI, KAMANJE",,,Brlog Grad Fort,"Brlog Ozaljski, Kamanje"
+9A-00096,9A-0096,9A,CETIN FORT,"PODCETIN, CETINGRAD",,,Cetin Fort,"Podcetin, Cetingrad"
+9A-00097,9A-0097,9A,TURK CASTLE,DONJE POKUPLJE,,,Turk Castle,Donje Pokuplje
+9A-00098,9A-0098,9A,DREZNIK FORT,"DREZNIK GRAD,RAKOVICA",,,Dreznik Fort,"Dreznik Grad,Rakovica"
+9A-00099,9A-0099,9A,DUBOVAC CASTLE,"KARLOVAC, KARLOVAC",,,Dubovac Castle,"Karlovac, Karlovac"
+9A-00100,9A-0100,9A,KLOKOC FORT,"KLOKOC, VOJNIC",,,Klokoc Fort,"Klokoc, Vojnic"
+9A-00101,9A-0101,9A,NOVIGRAD NA DOBRI FORT,"NOVIGRAD NA DOBRI, NERETIC",,,Novigrad Na Dobri Fort,"Novigrad Na Dobri, Neretic"
+9A-00102,9A-0102,9A,OGULIN CASTLE,"OGULIN, OGULIN",,,Ogulin Castle,"Ogulin, Ogulin"
+9A-00103,9A-0103,9A,OZALJ CASTLE,"OZALJ, OZALJ",,,Ozalj Castle,"Ozalj, Ozalj"
+9A-00104,9A-0104,9A,RIBNIK FORT,"RIBNIK, RIBNIK",,,Ribnik Fort,"Ribnik, Ribnik"
+9A-00105,9A-0105,9A,SLUNJ FORT,"SLUNJ, SLUNJ",,,Slunj Fort,"Slunj, Slunj"
+9A-00106,9A-0106,9A,SOKOLAC FORT,"BRINJE, BRINJE",,,Sokolac Fort,"Brinje, Brinje"
+9A-00107,9A-0107,9A,NEHAJ FORT,"SENJ, SENJ",,,Nehaj Fort,"Senj, Senj"
+9A-00108,9A-0108,9A,CAKOVEC CASTLE,"CAKOVEC, CAKOVEC",,,Cakovec Castle,"Cakovec, Cakovec"
+9A-00109,9A-0109,9A,FESTETIC CASTLE,"PRIBISLAVEC, PRIBISLAVEC",,,Festetic Castle,"Pribislavec, Pribislavec"
+9A-00110,9A-0110,9A,BANFI CASTLE,"STRIGOVA, STRIGOVA",,,Banfi Castle,"Strigova, Strigova"
+9A-00111,9A-0111,9A,TKALEC CASTLE,"STRIGOVA, STRIGOVA",,,Tkalec Castle,"Strigova, Strigova"
+9A-00112,9A-0112,9A,ZICHY-TERBOCZ CASTLE,"ZELEZNA GORA, STRIGOVA",,,Zichy-Terbocz Castle,"Zelezna Gora, Strigova"
+9A-00113,9A-0113,9A,ADAMOVIC CASTLE,"ALJMAS, ALJMAS",,,Adamovic Castle,"Aljmas, Aljmas"
+9A-00114,9A-0114,9A,EUGENA SAVOJSKOG CASTLE,"BILJE, BILJE",,,Eugena Savojskog Castle,"Bilje, Bilje"
+9A-00115,9A-0115,9A,TIKVES CASTLE,"BILJE, BILJE",,,Tikves Castle,"Bilje, Bilje"
+9A-00116,9A-0116,9A,NORMAHN-EHRENFELS CASTLE,"BIZOVAC, BIZOVAC",,,Normahn-Ehrenfels Castle,"Bizovac, Bizovac"
+9A-00117,9A-0117,9A,ADAMOVIC CASTLE,"CEPIN, CEPIN",,,Adamovic Castle,"Cepin, Cepin"
+9A-00118,9A-0118,9A,ESTERHAZY CASTLE,"DARDA, DARDA",,,Esterhazy Castle,"Darda, Darda"
+9A-00119,9A-0119,9A,MAILATH CASTLE,"DONJI MIHOLJAC, DONJI MIHOLJAC",,,Mailath Castle,"Donji Miholjac, Donji Miholjac"
+9A-00120,9A-0120,9A,ADAMOVIC CASTLE,"ERDUT, ERDUT",,,Adamovic Castle,"Erdut, Erdut"
+9A-00121,9A-0121,9A,MIHALOVIC CASTLE,"FERICANCI, FERICANCI",,,Mihalovic Castle,"Fericanci, Fericanci"
+9A-00122,9A-0122,9A,PRINCA KARLA LUDWIGA CASTLE,"KNEZEVO, POPOVAC",,,Princa Karla Ludwiga Castle,"Knezevo, Popovac"
+9A-00123,9A-0123,9A,PEJACEVIC CASTLE,"NASICE, NASICE",,,Pejacevic Castle,"Nasice, Nasice"
+9A-00124,9A-0124,9A,PEJACEVIC CASTLE,"OSIJEK – RETFALA, OSIJEK",,,Pejacevic Castle,"Osijek – Retfala, Osijek"
+9A-00125,9A-0125,9A,ADAMOVIC CASTLE,"TENJA, TENJA",,,Adamovic Castle,"Tenja, Tenja"
+9A-00126,9A-0126,9A,HILLEPRAND-PRANDAU CASTLE,"VALPOVO, VALPOVO",,,Hilleprand-Prandau Castle,"Valpovo, Valpovo"
+9A-00127,9A-0127,9A,FRANKOPANSKI CASTLE,"BROD NA KUPI, DELNICE",,,Frankopanski Castle,"Brod Na Kupi, Delnice"
+9A-00128,9A-0128,9A,NOVA KRALJEVICA CASTLE,"KRALJEVICA, KRALJEVICA",,,Nova Kraljevica Castle,"Kraljevica, Kraljevica"
+9A-00129,9A-0129,9A,STARA KRALJEVICA CASTLE,"KRALJEVICA, KRALJEVICA",,,Stara Kraljevica Castle,"Kraljevica, Kraljevica"
+9A-00130,9A-0130,9A,TRSAT FORT,"RIJEKA, RIJEKA",,,Trsat Fort,"Rijeka, Rijeka"
+9A-00131,9A-0131,9A,FRANKOPANSKI CASTLE,"SEVERIN NA KUPI, VRBOVSKO",,,Frankopanski Castle,"Severin Na Kupi, Vrbovsko"
+9A-00132,9A-0132,9A,PREKOVRSAC FORT,"DONJI KUKURUZARI, DONJI KUKURUZARI",,,Prekovrsac Fort,"Donji Kukuruzari, Donji Kukuruzari"
+9A-00133,9A-0133,9A,KLINAC GRAD FORT,"KLINAC, PETRINJA",,,Klinac Grad Fort,"Klinac, Petrinja"
+9A-00134,9A-0134,9A,ERDODY CASTLE,"KUTINA, KUTINA",,,Erdody Castle,"Kutina, Kutina"
+9A-00135,9A-0135,9A,ERDODY CASTLE,"POPOVACA, POPOVACA",,,Erdody Castle,"Popovaca, Popovaca"
+9A-00136,9A-0136,9A,JELENGRAD FORT,"POPOVACA, POPOVACA",,,Jelengrad Fort,"Popovaca, Popovaca"
+9A-00137,9A-0137,9A,KLISKA TVRDZAVA FORT,"KLIS, KLIS",,,Kliska Tvrdzava Fort,"Klis, Klis"
+9A-00138,9A-0138,9A,MIRABELA FORT,"OMIS, OMIS",,,Mirabela Fort,"Omis, Omis"
+9A-00139,9A-0139,9A,STARI GRAD FORT,"OMIS, OMIS",,,Stari Grad Fort,"Omis, Omis"
+9A-00140,9A-0140,9A,POTRAVNIK (BICIN GRAD),"POTRAVLJE, HRVACE",,,Potravnik (Bicin Grad),"Potravlje, Hrvace"
+9A-00141,9A-0141,9A,STARI GRAD FORT,"SINJ, SINJ",,,Stari Grad Fort,"Sinj, Sinj"
+9A-00142,9A-0142,9A,KAMICAK FORT,"SINJ, SINJ",,,Kamicak Fort,"Sinj, Sinj"
+9A-00143,9A-0143,9A,MLETACKA KULA FORT,"SPLIT, SPLIT",,,Mletacka Kula Fort,"Split, Split"
+9A-00144,9A-0144,9A,GRIPE FORT,"SPLIT, SPLIT",,,Gripe Fort,"Split, Split"
+9A-00145,9A-0145,9A,TVRDALJ CASTLE,"STARI GRAD (HVAR), STARI GRAD",,,Tvrdalj Castle,"Stari Grad (Hvar), Stari Grad"
+9A-00146,9A-0146,9A,KAMERLENGO FORT,"TROGIR, TROGIR",,,Kamerlengo Fort,"Trogir, Trogir"
+9A-00147,9A-0147,9A,NUTJAK FORT,"TRILJ, TRILJ",,,Nutjak Fort,"Trilj, Trilj"
+9A-00148,9A-0148,9A,CACVINA FORT,"VELIC, TRILJ",,,Cacvina Fort,"Velic, Trilj"
+9A-00149,9A-0149,9A,VISUC FORT,"RADMANOVE MLINICE, OMIS",,,Visuc Fort,"Radmanove Mlinice, Omis"
+9A-00150,9A-0150,9A,PROZOR FORT,"VRLIKA, VRLIKA",,,Prozor Fort,"Vrlika, Vrlika"
+9A-00151,9A-0151,9A,ZADVARJE FORT,"ZADVARJE, ZADVARJE",,,Zadvarje Fort,"Zadvarje, Zadvarje"
+9A-00152,9A-0152,9A,VILINI GRAD FORT,BOGOCIN,,,Vilini Grad Fort,Bogocin
+9A-00153,9A-0153,9A,TROSENJ,CUCEVO,,,Trosenj,Cucevo
+9A-00154,9A-0154,9A,GRADIN,"DRNIS, DRNIS",,,Gradin,"Drnis, Drnis"
+9A-00155,9A-0155,9A,KAMICAC FORT,,,,Kamicac Fort,
+9A-00156,9A-0156,9A,GLAVAS FORT,"KIJEVO, KIJEVO",,,Glavas Fort,"Kijevo, Kijevo"
+9A-00157,9A-0157,9A,KLJUC FORT,KLJUCICA,,,Kljuc Fort,Kljucica
+9A-00158,9A-0158,9A,KNIN FORT,"KNIN, KNIN",,,Knin Fort,"Knin, Knin"
+9A-00159,9A-0159,9A,NECVEN FORT,,,,Necven Fort,
+9A-00160,9A-0160,9A,SVETOG IVANA FORT,"SIBENIK, SIBENIK",,,Svetog Ivana Fort,"Sibenik, Sibenik"
+9A-00161,9A-0161,9A,SUBICEVAC FORT,"SIBENIK, SIBENIK",,,Subicevac Fort,"Sibenik, Sibenik"
+9A-00162,9A-0162,9A,JANKOVIC CASTLE,CABUNA,,,Jankovic Castle,Cabuna
+9A-00163,9A-0163,9A,DVOR CASTLE,"LUKAC, LUKAC",,,Dvor Castle,"Lukac, Lukac"
+9A-00164,9A-0164,9A,RUZICA GRAD CASTLE,"ORAHOVICA, ORAHOVICA",,,Ruzica Grad Castle,"Orahovica, Orahovica"
+9A-00165,9A-0165,9A,STARI GRAD FORT,"ORAHOVICA, ORAHOVICA",,,Stari Grad Fort,"Orahovica, Orahovica"
+9A-00166,9A-0166,9A,JANKOVIC CASTLE,"SUHOPOLJE, SUHOPOLJE",,,Jankovic Castle,"Suhopolje, Suhopolje"
+9A-00167,9A-0167,9A,SPISIC CASTLE,"SPISIC BUKOVICA, SPISIC BUKOVICA",,,Spisic Castle,"Spisic Bukovica, Spisic Bukovica"
+9A-00168,9A-0168,9A,PEJACEVIC CASTLE,"VIROVITICA, VIROVITICA",,,Pejacevic Castle,"Virovitica, Virovitica"
+9A-00169,9A-0169,9A,VOCIN FORT,"VOCIN, VOCIN",,,Vocin Fort,"Vocin, Vocin"
+9A-00170,9A-0170,9A,ODESCALCHI CASTLE,"ILOK, ILOK",,,Odescalchi Castle,"Ilok, Ilok"
+9A-00171,9A-0171,9A,BRNJAKOVIC CASTLE,"ILOK, ILOK",,,Brnjakovic Castle,"Ilok, Ilok"
+9A-00172,9A-0172,9A,ELTZ CASTLE,"VUKOVAR, VUKOVAR",,,Eltz Castle,"Vukovar, Vukovar"
+9A-00173,9A-0173,9A,GOSSEAU-SANDOR-KHUEN CASTLE,"NUSTAR, NUSTAR",,,Gosseau-Sandor-Khuen Castle,"Nustar, Nustar"
+9A-00174,9A-0174,9A,SV. MIHOVILA FORT,"PREKO, PREKO (UGLJAN)",,,Sv. Mihovila Fort,"Preko, Preko (Ugljan)"
+9A-00175,9A-0175,9A,LANTANA CASTLE,"SUTOMISCICA, UGLJAN",,,Lantana Castle,"Sutomiscica, Ugljan"
+9A-00176,9A-0176,9A,BREZOVICA CASTLE,"BREZOVICA, ZAGREB",,,Brezovica Castle,"Brezovica, Zagreb"
+9A-00177,9A-0177,9A,MEDVEDGRAD FORT,"ZAGREB, ZAGREB",,,Medvedgrad Fort,"Zagreb, Zagreb"
+9A-00178,9A-0178,9A,KULMEROVI DVORI CASTLE,"SESTINE (ZAGREB), ZAGREB",,,Kulmerovi Dvori Castle,"Sestine (Zagreb), Zagreb"
+9A-00179,9A-0179,9A,BELAJ CASTLE,BELAJ,,,Belaj Castle,Belaj
+9A-00180,9A-0180,9A,WALDERSTEIN CASTLE,"BUZET, RACICE",,,Walderstein Castle,"Buzet, Racice"
+9A-00181,9A-0181,9A,KASTEL FORT,"PULA, PULA",,,Kastel Fort,"Pula, Pula"
+9A-00182,9A-0182,9A,SIRAC FORTRESS,"SIRAC, SIRAC",,,Sirac Fortress,"Sirac, Sirac"
+9A-00183,9A-0183,9A,HRVATSKA KOSTAJNICA CASTLE,"HRVATSKA KOSTAJNICA, HRVATSKA,KOSTAJNICA",,,Hrvatska Kostajnica Castle,"Hrvatska Kostajnica, Hrvatska,Kostajnica"
+9A-00184,9A-0184,9A,FORTICA FORTRESS,OTOG PAG,,,Fortica Fortress,Otog Pag
+9A-00185,9A-0185,9A,BADANJ FORTRESS,"CRIKVENICA, CRIKVNICA",,,Badanj Fortress,"Crikvenica, Crikvnica"
+9A-00186,9A-0186,9A,DOLAC FORTRESS,"DOLAC, BRESTOVAC",,,Dolac Fortress,"Dolac, Brestovac"
+9A-00187,9A-0187,9A,ZEVECO FORTRESS,"ZEVECO, KNIN",,,Zeveco Fortress,"Zeveco, Knin"
+9A-00188,9A-0188,9A,OBROVAC/MUSKOVCI FORTRESS,"MUSKOVCI, OBRONAC",,,Obrovac/Muskovci Fortress,"Muskovci, Obronac"
+9A-00189,9A-0189,9A,ILOK FORTRESS,"ILOK, ILOK",,,Ilok Fortress,"Ilok, Ilok"
+9A-00190,9A-0190,9A,DRIVENIK FORTRESS,"VINODOL, CRIKVENICA",,,Drivenik Fortress,"Vinodol, Crikvenica"
+9A-00191,9A-0191,9A,PAZINSKI KASTEL,"PAZIN, PAZIN",,,Pazinski Kastel,"Pazin, Pazin"
+9A-00192,9A-0192,9A,MOTOVUN FORTRESS,"MOTOVUN, MOTOVUN",,,Motovun Fortress,"Motovun, Motovun"
+9A-00193,9A-0193,9A,GRIMANI-MOROSINI FORTRESS,"SVETVINCEVAT, SVETVINCEVAT",,,Grimani-Morosini Fortress,"Svetvincevat, Svetvincevat"
+9A-00194,9A-0194,9A,SUMBER FORTRESS,"SUMBER, LABIN",,,Sumber Fortress,"Sumber, Labin"
+9A-00195,9A-0195,9A,PLASKI FORTRESS,"PLASKI, OGULIN",,,Plaski Fortress,"Plaski, Ogulin"
+9A-00196,9A-0196,9A,MIODRAG FORTRESS,"DONJI KARIN, BENKOVAC",,,Miodrag Fortress,"Donji Karin, Benkovac"
+9A-00197,9A-0197,9A,PERUSIC FORTRESS,"PERUSIC, PERUSIC",,,Perusic Fortress,"Perusic, Perusic"
+9A-00198,9A-0198,9A,VECKA KULA FORTRESS,"STARIGRAD PAKLENICA, STARIGRAD PAKLENICA",,,Vecka Kula Fortress,"Starigrad Paklenica, Starigrad Paklenica"
+9A-00199,9A-0199,9A,ERDUT FORTRESS,"ERDUT, ERDUT",,,Erdut Fortress,"Erdut, Erdut"
+9A-00200,9A-0200,9A,PECKI FORTRESS,"PECKI, PECKI",,,Pecki Fortress,"Pecki, Pecki"
+9A-00201,9A-0201,9A,CUNTIC GRAD,"CUNTIC, PETRINJA",,,Cuntic Grad,"Cuntic, Petrinja"
+9A-00202,9A-0202,9A,HRASTOVICA FORTRESS,"HRASTOVICA, PETRINJA",,,Hrastovica Fortress,"Hrastovica, Petrinja"
+9A-00203,9A-0203,9A,KRSTINJA FORTRESS,"KRSTINJA, VOJNIC",,,Krstinja Fortress,"Krstinja, Vojnic"
+9A-00204,9A-0204,9A,GVOZDANSKO,"GVOZDANSKO, GLINA",,,Gvozdansko,"Gvozdansko, Glina"
+9A-00205,9A-0205,9A,PEDALJ FORTRESS,"PEDALJ, HRVATSKA KOSTAJNICA",,,Pedalj Fortress,"Pedalj, Hrvatska Kostajnica"
+9A-00206,9A-0206,9A,GRACANICA FORTRESS,"BACIN DOL, NOVA GRADISKA",,,Gracanica Fortress,"Bacin Dol, Nova Gradiska"
+9A-00207,9A-0207,9A,SARENGRAD FORTRESS,"SARENGRAD, SARENGRAD",,,Sarengrad Fortress,"Sarengrad, Sarengrad"
+9A-00208,9A-0208,9A,VRHOVACKI GRAD,"GRADSKI VRHOVCI, POZEGA",,,Vrhovacki Grad,"Gradski Vrhovci, Pozega"
+9A-00209,9A-0209,9A,KAMENGRAD CASTLE,"VRHOVCI, VELIKA",,,Kamengrad Castle,"Vrhovci, Velika"
+9A-00210,9A-0210,9A,ZVONIGRAD CASTLE,"HRVATSKA PALANKA, GRACAC",,,Zvonigrad Castle,"Hrvatska Palanka, Gracac"
+9A-00211,9A-0211,9A,MIRKOVEC CASTLE,ZABOK,,,Mirkovec Castle,Zabok
+9A-00212,9A-0212,9A,OROSLAVLJE GORNJE CASTLE,"DONJA STUBICA, DONJA STUBICA",,,Oroslavlje Gornje Castle,"Donja Stubica, Donja Stubica"
+9A-00213,9A-0213,9A,FORT OKIC,"KLAKE, SAMOBOR",,,Fort Okic,"Klake, Samobor"
+9A-00214,9A-0214,9A,VINICA CASTLE,VINICA,,,Vinica Castle,Vinica
+9A-00215,9A-0215,9A,ZELENDVOR CASTLE,VINICA,,,Zelendvor Castle,Vinica
+9A-00216,9A-0216,9A,BLAHIMIR CASTLE,"BOZJAKOVINA, BRCKOVLJANI",,,Blahimir Castle,"Bozjakovina, Brckovljani"
+9A-00217,9A-0217,9A,KURIJA DVORISCE CASTLE,"BOZJAKOVINA, BRCKOVLJANI",,,Kurija Dvorisce Castle,"Bozjakovina, Brckovljani"
+9A-00218,9A-0218,9A,KNEZEVO CASTLE,"KNEZEVO, POPOVAC",,,Knezevo Castle,"Knezevo, Popovac"
+9A-00219,9A-0219,9A,KURIJA MIHALOVIC CASTLE,"ORAHOVICA, ORAHOVICA",,,Kurija Mihalovic Castle,"Orahovica, Orahovica"
+9A-00220,9A-0220,9A,ADAMOVIC-HELLENBACH-MIKSIC CASTLE,"SVETA HELENA, SV. IVAN ZELINA",,,Adamovic-Hellenbach-Miksic Castle,"Sveta Helena, Sv. Ivan Zelina"
+9A-00221,9A-0221,9A,KURIJA SKARICEVO CASTLE,"SKARIVECO DONJE, KRAPINSKE TOPLICE",,,Kurija Skaricevo Castle,"Skariveco Donje, Krapinske Toplice"
+9A-00222,9A-0222,9A,KURIJA TRNOVEC CASTLE,"PACETINA GORNJA, KRAPIN",,,Kurija Trnovec Castle,"Pacetina Gornja, Krapin"
+9A-00223,9A-0223,9A,KURIJA MIHANOVIC CASTLE,"TUHELJSKE TOPLICE, TUHELJSKE TOPLICE",,,Kurija Mihanovic Castle,"Tuheljske Toplice, Tuheljske Toplice"
+9A-00224,9A-0224,9A,KURIJA DONJA BATINA CASTLE,"DONJA BATINA, ZLATAR",,,Kurija Donja Batina Castle,"Donja Batina, Zlatar"
+9A-00225,9A-0225,9A,KURIJA VIZOVLJE CASTLE,VELIKO TRGOVISCE,,,Kurija Vizovlje Castle,Veliko Trgovisce
+9A-00226,9A-0226,9A,KURIJA RAZVOR CASTLE,"RAZVOR, KUMROVEC",,,Kurija Razvor Castle,"Razvor, Kumrovec"
+9A-00227,9A-0227,9A,KURIJA DOLANSKI CASTLE,VINICA,,,Kurija Dolanski Castle,Vinica
+9A-00228,9A-0228,9A,GARIC GRAD,"KUTINA, KUTINA",,,Garic Grad,"Kutina, Kutina"
+9A-00229,9A-0229,9A,KORODZGRAD,"CEPIN, OSIJEK",,,Korodzgrad,"Cepin, Osijek"
+9A-00230,9A-0230,9A,TVRDA,"OSIJEK – RETFALA, OSIJEK",,,Tvrda,"Osijek – Retfala, Osijek"
+9A-00231,9A-0231,9A,FORTRESS SV. MIHOVILA,SIBENIK,,,Fortress Sv. Mihovila,Sibenik
+9A-00232,9A-0232,9A,FORTRESS SV. NIKOLE,SIBENIK,,,Fortress Sv. Nikole,Sibenik
+9A-00233,9A-0233,9A,SV. NIKOLE,KOMIZA,,,Sv. Nikole,Komiza
+9A-00234,9A-0234,9A,SV. MARIJE,"VRBOVSKA, Island HVAR",,,Sv. Marije,"Vrbovska, Island Hvar"
+9A-00235,9A-0235,9A,SV.FABIJANA I SEBASTIJANA,"JELSA, island HVAR",,,Sv.Fabijana I Sebastijana,"Jelsa, Island Hvar"
+9A-00236,9A-0236,9A,LOPUD,island LOPUD,,,Lopud,Island Lopud
+9A-00237,9A-0237,9A,KLANA,KLANA,,,Klana,Klana
+9A-00238,9A-0238,9A,BAG,KARLOBAG,,,Bag,Karlobag
+9A-00239,9A-0239,9A,CASTLE BARNAGOR,"CELEPOVAC, DZURDZEVAC",,,Castle Barnagor,"Celepovac, Dzurdzevac"
+9A-00240,9A-0240,9A,CASTLE DRASKOVIC,SLATINA,,,Castle Draskovic,Slatina
+9A-00241,9A-0241,9A,KASTEL FORT,ISLAND OLIB,,,Kastel Fort,Island Olib
+9A-00242,9A-0242,9A,CASTLE PODOLJE,"SAMOBOR, SAMOBOR",,,Castle Podolje,"Samobor, Samobor"
+9A-00243,9A-0243,9A,CASTLE RAKOVEC,"VARAZDIN, VARAZDIN",,,Castle Rakovec,"Varazdin, Varazdin"
+9A-00244,9A-0244,9A,CASTLE REISER,"SAMOBOR, SAMOBOR",,,Castle Reiser,"Samobor, Samobor"
+9A-00245,9A-0245,9A,CASTLE SEKETIN,"SEKETIN, VARAZDIN BREG",,,Castle Seketin,"Seketin, Varazdin Breg"
+9A-00246,9A-0246,9A,CASTLE SODERINI,"DUBROVNIK, DUBROVNIK",,,Castle Soderini,"Dubrovnik, Dubrovnik"
+9A-00247,9A-0247,9A,CASTLE STARA SUSICA,"STARA SUSICA, RAVNA GORA",Link1,,Castle Stara Susica,"Stara Susica, Ravna Gora"
+9A-00248,9A-0248,9A,CASTLE TOPOLOVAC,"TOPOLOVAC, SISAK",,,Castle Topolovac,"Topolovac, Sisak"
+9A-00249,9A-0249,9A,FORTRESS FORTICA,"SV. PETAR, LOSINJ",,,Fortress Fortica,"Sv. Petar, Losinj"
+9A-00250,9A-0250,9A,FORTRESS NEREZINE,"NEREZINE, LOSINJ",,,Fortress Nerezine,"Nerezine, Losinj"
+9A-00251,9A-0251,9A,CASTLE HRASCE,"SVETICKO HRASCE, KARLOVAC",,,Castle Hrasce,"Sveticko Hrasce, Karlovac"
+9A-00252,9A-0252,9A,CASTLE JASKOVO,"OZALJ, OZALJ",,,Castle Jaskovo,"Ozalj, Ozalj"
+9A-00253,9A-0253,9A,CASTLE KIEPACH,"LUG, SAMOBOR",,,Castle Kiepach,"Lug, Samobor"
+9A-00254,9A-0254,9A,CASTLE LOVINCIC,"LIPA, ZVECAJ",,,Castle Lovincic,"Lipa, Zvecaj"
+9A-00255,9A-0255,9A,CASTLE ORSIC,JURKETINEC,,,Castle Orsic,Jurketinec
+9A-00256,9A-0256,9A,CASTLE TUERK-MAZURANIC,"GORNJE POKUPJE, KARLOVAC",,,Castle Tuerk-Mazuranic,"Gornje Pokupje, Karlovac"
+9A-00257,9A-0257,9A,CASTLE ZORKOVAC,"ZORKOVAC, KARLOVAC",,,Castle Zorkovac,"Zorkovac, Karlovac"
+9A-00258,9A-0258,9A,CASTLE ZRINSKI,CABAR,,,Castle Zrinski,Cabar
+9A-00259,9A-0259,9A,KNEZEV DVOR,"CAVTAT, DUBROVNIK",,,Knezev Dvor,"Cavtat, Dubrovnik"
+9A-00260,9A-0260,9A,FORTRESS SOKOL-GRAD,CAVTATA,,,Fortress Sokol-Grad,Cavtata
+9A-00261,9A-0261,9A,KNEZEV DVOR,"PRIDVORJE, KONAVLE, DUBROVNIK",,,Knezev Dvor,"Pridvorje, Konavle, Dubrovnik"
+9A-00262,9A-0262,9A,KNEZEV DVOR,"SLANO, DUBROVNIK",,,Knezev Dvor,"Slano, Dubrovnik"
+9A-00263,9A-0263,9A,KNEZEV DVOR,"STON, DUBROVNIK",,,Knezev Dvor,"Ston, Dubrovnik"
+9A-00264,9A-0264,9A,KNEZEV DVOR,"PAG, PAG",,,Knezev Dvor,"Pag, Pag"
+9A-00265,9A-0265,9A,CASTLE ALAPIC,"VUKOVINA, VELIKA GORICA",,,Castle Alapic,"Vukovina, Velika Gorica"
+9A-00266,9A-0266,9A,CASTLE BELI FRATRI,"MALI VRH, VARAZDIN",,,Castle Beli Fratri,"Mali Vrh, Varazdin"
+9A-00267,9A-0267,9A,CASTLE BISTRAC,"SAMOBOR, SAMOBOR",,,Castle Bistrac,"Samobor, Samobor"
+9A-00268,9A-0268,9A,CASTLE BREZJE,"SAMOBOR, SAMOBOR",,,Castle Brezje,"Samobor, Samobor"
+9A-00269,9A-0269,9A,CASTLE PLEPELIC,"VRHOVAC, KARLOVAC",,,Castle Plepelic,"Vrhovac, Karlovac"
+9A-00270,9A-0270,9A,CASTLE HAMOR,"SAMOBOR, SAMOBOR",,,Castle Hamor,"Samobor, Samobor"
+9A-00271,9A-0271,9A,CASTLE JUNKOVIC,"PODSUSED, ZAGREB",,,Castle Junkovic,"Podsused, Zagreb"
+9A-00272,9A-0272,9A,CASTLE KALLAY,ZLATAR BISTRICA,,,Castle Kallay,Zlatar Bistrica
+9A-00273,9A-0273,9A,CASTLE KANIZA/KANIZJA,"MOKRICE, ZLATAR",,,Castle Kaniza/Kanizja,"Mokrice, Zlatar"
+9A-00274,9A-0274,9A,FORTRESS VISKOVACKI GRAD,"VISKOVCI, PLETERNICA",,,Fortress Viskovacki Grad,"Viskovci, Pleternica"
+9A-00275,9A-0275,9A,CASTLE LABAS,"LOVRECAN, ZLATAR",,,Castle Labas,"Lovrecan, Zlatar"
+9A-00276,9A-0276,9A,CASTLE MIRNOVEC,"VELIKA RAKOVICA, SAMOBOR",,,Castle Mirnovec,"Velika Rakovica, Samobor"
+9A-00277,9A-0277,9A,CASTLE MODIC-BEDEKOVIC,"DONJA LOMNICA, VELIKA GORICA",,,Castle Modic-Bedekovic,"Donja Lomnica, Velika Gorica"
+9A-00278,9A-0278,9A,CASTLE NOVAKI,"ORATJE, KRAPINA",,,Castle Novaki,"Oratje, Krapina"
+9A-00279,9A-0279,9A,CASTLE PESCENO/JAKOPEC,"PESCENO, ZLATAR",,,Castle Pesceno/Jakopec,"Pesceno, Zlatar"
+9A-00280,9A-0280,9A,CASTLE POKLEK,"ZAGORSKA SELA, KRAPINA",,,Castle Poklek,"Zagorska Sela, Krapina"
+9A-00281,9A-0281,9A,CASTLE ZAKMANDI,"BUDINSCINA, ZLATAR",,,Castle Zakmandi,"Budinscina, Zlatar"
+9A-00282,9A-0282,9A,LIVADICEV CASTLE,"SAMOBOR, SAMOBOR",,,Livadicev Castle,"Samobor, Samobor"
+9A-00283,9A-0283,9A,ZELINGRAD,"SV. IVAN ZELINA, SV. IVAN ZELINA",,,Zelingrad,"Sv. Ivan Zelina, Sv. Ivan Zelina"
+9A-00284,9A-0284,9A,UTVRDA (KASTEL) KOTISINA,MAKARSKA,,,Utvrda (Kastel) Kotisina,Makarska
+9A-00285,9A-0285,9A,CASTRUM NOVUM-FORTICA,NOVIGRAD (ZADAR),,,Castrum Novum-Fortica,Novigrad (Zadar)
+9A-00286,9A-0286,9A,FORT GEORGE,VIS,,,Fort George,Vis
+9A-00287,9A-0287,9A,FORT GROBNIK,"GROBNIK, RIJEKA",,,Fort Grobnik,"Grobnik, Rijeka"
+9A-00288,9A-0288,9A,GROZNJAN,"GROZNJAN, BUJE",,,Groznjan,"Groznjan, Buje"
+9A-00289,9A-0289,9A,MOMJAN,"MOMJAN, BUJE",,,Momjan,"Momjan, Buje"
+9A-00290,9A-0290,9A,DVIGRAD,KANFANAR,,,Dvigrad,Kanfanar
+9A-00291,9A-0291,9A,HUM,"HUM, BUZET",,,Hum,"Hum, Buzet"
+9A-00292,9A-0291,9A,LUPOGLAV,LUPOGLAV,,,Lupoglav,Lupoglav
+9A-00293,9A-0293,9A,PETRA PILOSA,"OPATIJA, BUZET (ISTARSKE TOPLICE)",,,Petra Pilosa,"Opatija, Buzet (Istarske Toplice)"
+9A-00294,9A-0294,9A,SV. MARTIN / POSERT,"PAZ,LETAJ",,,Sv. Martin / Posert,"Paz,Letaj"
+9A-00295,9A-0295,9A,BARBAN,BARBAN,,,Barban,Barban
+9A-00296,9A-0296,9A,KRSAN,KRSAN,,,Krsan,Krsan
+9A-00297,9A-0297,9A,VRSAR,VRSAR,,,Vrsar,Vrsar
+9A-00298,9A-0298,9A,UMAG,UMAG,,,Umag,Umag
+9A-00299,9A-0299,9A,MUTVORAN,"MUTVORAN, MARCANA",,,Mutvoran,"Mutvoran, Marcana"
+9A-00300,9A-300,9A,VELIKA STANCIJA,SAVUDRIJA,,,Velika Stancija,Savudrija
 9A-00301,9A-301,9A,KASTEL SOKOL,"DUNAVE, KONAVLE",,,Kastel Sokol,"Dunave, Konavle"
 9A-00302,9A-0302,9A,UTVRDA KORUNA,MALI STON,,,Utvrda Koruna,Mali Ston
 9A-00303,9A-0303,9A,PREVLAKA,PREVLAKA,,,Prevlaka,Prevlaka
@@ -2533,6 +2833,7 @@ CT-02074,LX-289,CT,FORTE DA RIBALDEIRA,PORTELA DA RIBALDEIRA (T.VEDRAS),,,Forte 
 CT-02075,LX-290,CT,FORTE DA PATARATA,POCO DA SERRA (MAFRA),,,Forte Da Patarata,Poco Da Serra (Mafra)
 CT-02076,LX-291,CT,FORTE DO CURRAL DO LINHO,MURGEIRA (MAFRA),,,Forte Do Curral Do Linho,Murgeira (Mafra)
 CT-02077,LX-292,CT,FORTE 2º DA SUBSERRA,DOS SACOS (V.FRANCA XIRA),,,Forte 2º Da Subserra,Dos Sacos (V.Franca Xira)
+CT-02078,LX-292,CT,FORTE 2º DA SUBSERRA,DOS SACOS (V.FRANCA XIRA),,,Forte 2º Da Subserra,Dos Sacos (V.Franca Xira)
 CX-00001,,CX,FORTALEZA GRAL. ARTIGAS,MONTEVIDEO,,,Fortaleza Gral. Artigas,Montevideo
 CX-00002,,CX,FORTALEZA DE SANTA TERESA,NR CHUY,,,Fortaleza De Santa Teresa,Nr Chuy
 CX-00003,,CX,FUERTE DE SAN MIGUEL,LAGUNA MERIN,,,Fuerte De San Miguel,Laguna Merin
@@ -7788,6 +8089,44 @@ DL-05541,FBN-411,DL,Altes und Neues Schloss Lorenzreuth,Marktredwitz-Lorenzreuth
 DL-05542,BOB-238,DL,Wasserschloss Kofering,Koefering,,,Wasserschloss Kofering,Koefering
 DL-05543,,DL,Burg Maienburg (Burg Eigenberg),Mengerskirchen-Winkels,,,Burg Maienburg (Burg Eigenberg),Mengerskirchen-Winkels
 DL-05544,,DL,Schloss Mengerskirchen,Mengerskirchen,,,Schloss Mengerskirchen,Mengerskirchen
+DL-05545,OBB-???,DL,Burg Gruenwald,Gruenwald,,"48.043056, 11.519306",Burg Gruenwald,Gruenwald
+DL-05546,BOB-239,DL,Burgruine Winzer (Burg Oberwinzer),Winzer,,"48.728339, 13.068067",Burgruine Winzer (Burg Oberwinzer),Winzer
+DL-05547,BOB-240,DL,Schloss Himmelberg,Offenberg/Metten,,"48.857968, 12.899887",Schloss Himmelberg,Offenberg/Metten
+DL-05548,BOB-241,DL,Schloss Fuersteneck,Fuersteneck,,"48.714877, 13.461181",Schloss Fuersteneck,Fuersteneck
+DL-05549,BOB-242,DL,Schloss Offenberg,Offenberg,,"48.862916, 12.861942",Schloss Offenberg,Offenberg
+DL-05550,FBN-412,DL,Schloss Goeppmannsbuehl,Goeppmannsbuehl am Berg,,"49.88602, 11.81458",Schloss Goeppmannsbuehl,Goeppmannsbuehl Am Berg
+DL-05551,HBN-195,DL,Jagdschloss Platte,Wiesbaden,,"50.134317, 8.220202",Jagdschloss Platte,Wiesbaden
+DL-05552,HBN-196,DL,Burgruine Adolfseck,Bad Schwalbach-Adolfseck,,"50.158803, 8.080267",Burgruine Adolfseck,Bad Schwalbach-Adolfseck
+DL-05553,BBN-???,DL,Burgruine Triberg,Triberg,,"48.129629, 8.232256",Burgruine Triberg,Triberg
+DL-05554,FBN-086,DL,Schloss Syburg,Bergen-Syburg,,"49.06517, 11.1353",Schloss Syburg,Bergen-Syburg
+DL-05555,FBN-413,DL,Schloss Fahrenbach,Troestau,,"50.00597, 11.95798",Schloss Fahrenbach,Troestau
+DL-05556,WNB-108,DL,Jagdschloss Sirksfeld,Coesfeld-Sirksfeld,,"51.969833, 7.126042",Jagdschloss Sirksfeld,Coesfeld-Sirksfeld
+DL-05557,HBN-197,DL,Burg Fuerstenstein,Eschwege-Albungen,,"51.2255, 9.9991",Burg Fuerstenstein,Eschwege-Albungen
+DL-05558,THB-???,DL,Burgruine Altenstein (Eichsfeld),Asbach-Sickenberg,,"51.2855, 10.056722",Burgruine Altenstein (Eichsfeld),Asbach-Sickenberg
+DL-05559,THB-???,DL,Schloss (Burganlage) Volkerode,Volkerode,,"51.258872, 10.076692",Schloss (Burganlage) Volkerode,Volkerode
+DL-05560,OBB-???,DL,Schloss Poering,Landsberg/Lech OT Poering,,"48.018448, 10.883695",Schloss Poering,Landsberg/Lech Ot Poering
+DL-05561,SAX-???,DL,Rittergut Otzdorf,Rosswein OT Otzdorf,,"51.066084, 13.100241",Rittergut Otzdorf,Rosswein Ot Otzdorf
+DL-05562,SAB-260,DL,Herrenhaus Muldenstein,Muldenstein,,"51.666044, 12.336048",Herrenhaus Muldenstein,Muldenstein
+DL-05563,WNB-109,DL,Haus Vortlage,Lengerich,,"52.175911, 7.841156",Haus Vortlage,Lengerich
+DL-05564,BRB-250,DL,Schloss Neuhausen (Spree-Neisse),Neuhausen/Spree,,"51.68038, 14.41092",Schloss Neuhausen (Spree-Neisse),Neuhausen/Spree
+DL-05565,BRB-251,DL,Schloss Repten,Vetschau/Spreewald-Repten,,"51.759398, 14.055424",Schloss Repten,Vetschau/Spreewald-Repten
+DL-05566,BRB-252,DL,Schloss Luisenruh,Peitz,,"51.8539, 14.40465",Schloss Luisenruh,Peitz
+DL-05567,SAX-???,DL,Schloss Posseck,Triebel/OT Posseck,,"50.33343, 12.07348",Schloss Posseck,Triebel/Ot Posseck
+DL-05568,SAB-261,DL,Schloss Altjessnitz,Altjessnitz,,"51.693303, 12.321371",Schloss Altjessnitz,Altjessnitz
+DL-05569,FBN-087,DL,Burg Burgthann,Burgthann,,"49.354995, 11.316193",Burg Burgthann,Burgthann
+DL-05570,WBB-13023,DL,Schloss Wendlingen (Unterboihingen),Wendlingen,,"48.66967, 9.37217",Schloss Wendlingen (Unterboihingen),Wendlingen
+DL-05571,FBN-088,DL,Schloss (Burg) Gruensberg,Altdorf,,"49.371389, 11.327222",Schloss (Burg) Gruensberg,Altdorf
+DL-05572,BRB-253,DL,Parkschloesschen Montplaisir,Schwedt,,"53.071882, 14.270537",Parkschloesschen Montplaisir,Schwedt
+DL-05573,BRB-254,DL,Rittergut Laubsdorf,Neuhausen,,"51.671717, 14.445003",Rittergut Laubsdorf,Neuhausen
+DL-05574,BRB-255,DL,Herrenhaus Waltersdorf,Heideblick-Waltersdorf,,"51.819424, 13.650836",Herrenhaus Waltersdorf,Heideblick-Waltersdorf
+DL-05575,NSB-177,DL,Rittergut Stellichte,Walsrode-Stellichte,,"52.940153, 9.533811",Rittergut Stellichte,Walsrode-Stellichte
+DL-05576,HBN-198,DL,Schloss Sickendorf,Lauterbach-Sickendorf,,"50.639089, 9.350174",Schloss Sickendorf,Lauterbach-Sickendorf
+DL-05577,SAX-323,DL,Schloss Schadendorf,Boxberg OT Kringelsdorf,,"51.398002, 14.642123",Schloss Schadendorf,Boxberg Ot Kringelsdorf
+DL-05578,SAB-262,DL,Herrenhaus (Rittergut) Stoetterlingenburg,Osterwieck,,"51.967065, 10.668015",Herrenhaus (Rittergut) Stoetterlingenburg,Osterwieck
+DL-05579,KAB-437,DL,Festungsguertel Koeln (alle Forts),Koeln,,"50.960403, 6.96058",Festungsguertel Koeln (Alle Forts),Koeln
+DL-05580,SAB-???,DL,Festungsguertel Magdeburg (alle Forts),Magdeburg,,"52.149606, 11.626733",Festungsguertel Magdeburg (Alle Forts),Magdeburg
+DL-05581,KAB-438,DL,Burgruine Burgvey,Mechernich,,"50.599499, 6.669255",Burgruine Burgvey,Mechernich
+DL-05582,HBN-???,DL,Schloss Ramholz,Schluechtern-Vollmerz,,"50.33242, 9.61232",Schloss Ramholz,Schluechtern-Vollmerz
 DU-00001,,DU,BONIFACIO FORT,TAGUIG CITY,,,Bonifacio Fort,Taguig City
 DU-00002,,DU,CORREGIDOR ISLAND BATTERY,CORREGIDOR ISLAND,,,Corregidor Island Battery,Corregidor Island
 DU-00003,,DU,CUYO FORT,"CUYO ISLAND, PALAWAN",,,Cuyo Fort,"Cuyo Island, Palawan"
@@ -18405,6 +18744,15 @@ EK-00011,,EK,TAVUSHSKAYA FORTRESS,,,,Tavushskaya Fortress,
 EK-00012,,EK,TEISHEBAINI FORTRESS,YEREVAN,,,Teishebaini Fortress,Yerevan
 EK-00013,,EK,GEGARD MONASTERY,,,,Gegard Monastery,
 EK-00014,,EK,TATEV MONASTERY,,,,Tatev Monastery,
+EP-00001,,EP,FORT BABAK,KALIBAR,,,Fort Babak,Kalibar
+EP-00002,,EP,PORTUGUESE CASTLE,HORMUZ ISLAND,,,Portuguese Castle,Hormuz Island
+EP-00003,,EP,NARIN GKHALEH,NARIN,,,Narin Gkhaleh,Narin
+EP-00004,,EP,ARG-E BAME,BAM,,,Arg-E Bame,Bam
+EP-00005,,EP,ALAMUT,GHAZVIN,,,Alamut,Ghazvin
+EP-00006,,EP,SHUSH,SHUSH,,,Shush,Shush
+EP-00007,,EP,"FALAK-OL-AFLAK (DEZBAR, SHAPURA-KHVAST)",KHORRAMABAD,,,"Falak-Ol-Aflak (Dezbar, Shapura-Khvast)",Khorramabad
+EP-00008,,EP,RUD KHAN,FOMAN,,,Rud Khan,Foman
+EP-00009,,EP,RAYEN,KERMAN PROVINCE,,,Rayen,Kerman Province
 EP-00010,,EP,GHALE DOKHTAR (MAIDEN CASTLE),FIROOZABAD,,,Ghale Dokhtar (Maiden Castle),Firoozabad
 EP-00011,,EP,ATASHGAH,ESFAHAN,,,Atashgah,Esfahan
 EP-00012,,EP,TALL-I TAKHT CITADEL,PASARGADAE,,,Tall-I Takht Citadel,Pasargadae
@@ -18584,6 +18932,7 @@ EX-00006,,EX,SHOROBASHAT,NR UZGEN,,,Shorobashat,Nr Uzgen
 EX-00007,,EX,AK-BESHIM,TOKMAK,,,Ak-Beshim,Tokmak
 EX-00008,,EX,TASH-RABAT,AT-BASHI,,,Tash-Rabat,At-Bashi
 EX-00009,,EX,SHISH-DEBE,KARA-BALTA,,,Shish-Debe,Kara-Balta
+EY-00001,,EY,GISSARSKAYA FORTRESSES,GISSARSKIY REGION,,,Gissarskaya Fortresses,Gissarskiy Region
 EY-00002,,EY,ISTRAVSHAN,ISTRAVSHAN,,,Istravshan,Istravshan
 EY-00003,,EY,KAAKHA FORTRESSES,ISHKAMINSKIY REGION,,,Kaakha Fortresses,Ishkaminskiy Region
 EY-00004,,EY,KALAI-BOLO FORTRESSES,ISFARA,,,Kalai-Bolo Fortresses,Isfara
@@ -25931,6 +26280,253 @@ F-07403,73-255,F,CHATEAU EPINE,DEPARTEMENT DE LA SAVOIE,,,Chateau Epine,Departem
 F-07404,74-104,F,CHATEAU DES ROSES,DEPARTEMENT DE LA HAUTE SAVOIE,,,Chateau Des Roses,Departement De La Haute Savoie
 F-07405,73-256,F,CHATEAU DE BORNESSANT,DEPARTEMENT DE LA SAVOIE,,,Chateau De Bornessant,Departement De La Savoie
 F-07406,01-042,F,CHATEAU DU TAVOLLET,DEPARTEMENT DE L'AIN,,,Chateau Du Tavollet,Departement De L'Ain
+F-07407,38-082,F,CHATEAU DES VERNES,DEPARTEMENT DE L'ISERE,F5NLX/P,,Chateau Des Vernes,Departement De L'Isere
+F-07641,34-211,F,TOUR DE GASCAGNE,DEPARTEMENT DE L’HERAULT,F5NLX/P,,Tour De Gascagne,Departement De L’Herault
+F-07642,11-072,F,CHATEAU DE LAQUIROU,DEPARTEMENT DE L’AUDE,F5NLX/P,,Chateau De Laquirou,Departement De L’Aude
+F-07643,11-073,F,CHATEAU ST MARTIN DE LA TOQUE,DEPARTEMENT DE L’AUDE,F5NLX/P,,Chateau St Martin De La Toque,Departement De L’Aude
+F-07644,11-074,F,ANCIENNE TOUR DE DEFENSE,DEPARTEMENT DE L’AUDE,F5NLX/P,,Ancienne Tour De Defense,Departement De L’Aude
+F-07675,56-417,F,MANOIR DE ROCHEFORT,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Manoir De Rochefort,Departement Du Morbihan
+F-07676,56-418,F,MANOIR DE COET DALY,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Manoir De Coet Daly,Departement Du Morbihan
+F-07677,56-419,F,MANOIR DE BODREVAN,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Manoir De Bodrevan,Departement Du Morbihan
+F-07678,56-420,F,MANOIR CARCADO,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Manoir Carcado,Departement Du Morbihan
+F-07679,56-421,F,CHATEAU TALHOUET,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Chateau Talhouet,Departement Du Morbihan
+F-07680,56-423,F,MANOIR LA FONTAINE,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Manoir La Fontaine,Departement Du Morbihan
+F-07681,56-424,F,CHATEAU DU PLESSIS RIVAULT,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Chateau Du Plessis Rivault,Departement Du Morbihan
+F-07682,56-425,F,CHATEAU VAU DE QUIP,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Chateau Vau De Quip,Departement Du Morbihan
+F-07693,88-024,F,LE CHATEAU ROBERT,DEPARTEMENT DES VOSGES,F4GVO/P,,Le Chateau Robert,Departement Des Vosges
+F-07694,11-075,F,CHATEAU DE VILLEROUGE LA CREMADE,DEPARTEMENT DE L’AUDE,F5NLX/P,,Chateau De Villerouge La Cremade,Departement De L’Aude
+F-07695,34-212,F,CHATEAU DE MOUREZE,DEPARTEMENT DE L’HERAULT,F5NLX/P,,Chateau De Moureze,Departement De L’Herault
+F-07696,11-076,F,CHATEAU DU HAMEAU DU LAC,DEPARTEMENT DE L’AUDE,F5NLX/P,,Chateau Du Hameau Du Lac,Departement De L’Aude
+F-07697,11-077,F,TOUR DE L’HORLOGE,DEPARTEMENT DE L’AUDE,F5NLX/P,,Tour De L’Horloge,Departement De L’Aude
+F-07698,11-078,F,CHATEAU DU MONTSERET,DEPARTEMENT DE L’AUDE,F5NLX/P,,Chateau Du Montseret,Departement De L’Aude
+F-07699,34-213,F,CHATEAU DE VAIHLAN,DEPARTEMENT DE L’HERAULT,F5NLX/P,,Chateau De Vaihlan,Departement De L’Herault
+F-07700,34-214,F,CHATEAU DE VEYRAC,DEPARTEMENT DE L’HERAULT,F5NLX/P,,Chateau De Veyrac,Departement De L’Herault
+F-07701,34-215,F,CHATEAU DE LAUZIERES,DEPARTEMENT DE L’HERAULT,F5NLX/P,,Chateau De Lauzieres,Departement De L’Herault
+F-07702,34-216,F,CHATEAU LES EVEQUES,DEPARTEMENT DE L’HERAULT,F5NLX/P,,Chateau Les Eveques,Departement De L’Herault
+F-07703,34-217,F,CHATEAU DE MARCOUINE,DEPARTEMENT DE L’HERAULT,F5NLX/P,,Chateau De Marcouine,Departement De L’Herault
+F-07704,54-042,F,CHATEAU DE CHARMOIS,DEPARTEMENT DE LA MEURTHE ET MOZELLE,TM20KGZ,,Chateau De Charmois,Departement De La Meurthe Et Mozelle
+F-07705,54-043,F,CHATEAU DE BOUCQ,DEPARTEMENT DE LA MEURTHE ET MOZELLE,TM20KGZ,,Chateau De Boucq,Departement De La Meurthe Et Mozelle
+F-07706,42-056,F,CHATEAU DE ST PIERRE LA NOAILLE,DEPARTEMENT DE LA LOIRE,F4HZR/P,,Chateau De St Pierre La Noaille,Departement De La Loire
+F-07707,56-422,F,FORT SAINT JULIEN,DEPARTEMENT DU MORBIHAN,F4GYM/P,,Fort Saint Julien,Departement Du Morbihan
+F-07708,93-008,F,CHATEAU DE VAUJOURS,DEPARTEMENT DE SEINE SAINT DENIS,F4GYM/P,,Chateau De Vaujours,Departement De Seine Saint Denis
+F-07709,77-286,F,LE FORT DE CHELLES,DEPARTEMENT DE LA SEINE ET MARNE,F4GYM/P,,Le Fort De Chelles,Departement De La Seine Et Marne
+F-07710,79-160,F,CHATEAU DE TOURNELAY,DEPARTEMENT DES DEUX SEVRES,F8GGZ/P,,Chateau De Tournelay,Departement Des Deux Sevres
+F-07711,37-113,F,CHATEAU DE CANDES,DEPARTEMENT DE L’INDRE ET LOIRE,F8GGZ/P,,Chateau De Candes,Departement De L’Indre Et Loire
+F-07712,88-024,F,CHATEAU ROBERT,DEPARTEMENT DES VOSGES,F4GVO/P,,Chateau Robert,Departement Des Vosges
+F-07713,27-100,F,LE CHATEAU DES TOURELLES,DEPARTEMENT DE L’EURE,F8KOH/P,,Le Chateau Des Tourelles,Departement De L’Eure
+F-07714,94-005,F,CHATEAU DES RETS,DEPARTEMENT DU VAL DE MARNE,F4GYM/P,,Chateau Des Rets,Departement Du Val De Marne
+F-07715,94-018,F,CHATEAU DE HAUTE MAISON,DEPARTEMENT DU VAL DE MARNE,F4GYM/P,,Chateau De Haute Maison,Departement Du Val De Marne
+F-07716,94-019,F,CHATEAU DE VALENTON,DEPARTEMENT DU VAL DE MARNE,F4GYM/P,,Chateau De Valenton,Departement Du Val De Marne
+F-07717,94-020,F,CHATEAU DE LA TOURELLE,DEPARTEMENT DU VAL DE MARNE,F4GYM/P,,Chateau De La Tourelle,Departement Du Val De Marne
+F-07718,94-021,F,CHATEAU DE LA PIPLE,DEPARTEMENT DU VAL DE MARNE,F4GYM/P,,Chateau De La Piple,Departement Du Val De Marne
+F-07719,94-022,F,CHATEAU DE BREVANNES,DEPARTEMENT DU VAL DE MARNE,F4GYM/P,,Chateau De Brevannes,Departement Du Val De Marne
+F-07720,94-023,F,FORT DE VILLENEUVE,DEPARTEMENT DU VAL DE MARNE,F4GYM/P,,Fort De Villeneuve,Departement Du Val De Marne
+F-07721,60-093,F,CHATEAU DE NANTEUIL LE HAUDOUIN,DEPARTEMENT DE L’OISE,F4GYM/P,,Chateau De Nanteuil Le Haudouin,Departement De L’Oise
+F-07722,60-094,F,CHATEAU DE LA GRANDE FERME,DEPARTEMENT DE L’OISE,F4GYM/P,,Chateau De La Grande Ferme,Departement De L’Oise
+F-07723,60-095,F,CHATEAU DE VERSIGNY,DEPARTEMENT DE L’OISE,F4GYM/P,,Chateau De Versigny,Departement De L’Oise
+F-07724,60-096,F,CHATEAU DE BARON,DEPARTEMENT DE L’OISE,F4GYM/P,,Chateau De Baron,Departement De L’Oise
+F-07725,60-097,F,MANOIR DE BEAULIEU-LE-VIEUX,DEPARTEMENT DE L’OISE,F4GYM/P,,Manoir De Beaulieu-Le-Vieux,Departement De L’Oise
+F-07726,60-098,F,CHATEAU DES DROIZELLES,DEPARTEMENT DE L’OISE,F4GYM/P,,Chateau Des Droizelles,Departement De L’Oise
+F-07727,77-287,F,CHATEAU DE BERNAY-VILBERT,DEPARTEMENT DE LA SEINE ET MARNE,F4GYM/P,,Chateau De Bernay-Vilbert,Departement De La Seine Et Marne
+F-07728,77-288,F,CHATEAU DE LA GRANGE BLENEAU,DEPARTEMENT DE LA SEINE ET MARNE,F4GYM/P,,Chateau De La Grange Bleneau,Departement De La Seine Et Marne
+F-07729,34-218,F,CHATEAU DE SAINT MARTIN GUARRIGUE,DEPARTEMENT DE L’HERAULT,F5NLX/P,,Chateau De Saint Martin Guarrigue,Departement De L’Herault
+F-07730,34-219,F,CHATEAU DE NEFFIES,DEPARTEMENT DE L’HERAULT,F5NLX/P,,Chateau De Neffies,Departement De L’Herault
+F-07731,34-220,F,TOUR DU CASRELLAS,DEPARTEMENT DE L’HERAULT,F5NLX/P,,Tour Du Casrellas,Departement De L’Herault
+F-07732,34-221,F,TOUR CARRE,DEPARTEMENT DE L’HERAULT,F5NLX/P,,Tour Carre,Departement De L’Herault
+F-07733,34-222,F,CHATEAU DE FELINE,DEPARTEMENT DE L’HERAULT,F5NLX/P,,Chateau De Feline,Departement De L’Herault
+F-07734,34-223,F,CHATEAU DE MONTPEYROUX,DEPARTEMENT DE L’HERAULT,F5NLX/P,,Chateau De Montpeyroux,Departement De L’Herault
+F-07735,34-224,F,TOUR DE L’HORLOGE,DEPARTEMENT DE L’HERAULT,F5NLX/P,,Tour De L’Horloge,Departement De L’Herault
+F-07736,34-225,F,CHATEAU DE BRIGNAC,DEPARTEMENT DE L’HERAULT,F5NLX/P,,Chateau De Brignac,Departement De L’Herault
+F-07737,34-226,F,CHATEAU PEYRAT,DEPARTEMENT DE L’HERAULT,F5NLX/P,,Chateau Peyrat,Departement De L’Herault
+F-07738,11-079,F,CHATEAU DE JONCQUIERES,DEPARTEMENT DE L’AUDE,F5NLX/P,,Chateau De Joncquieres,Departement De L’Aude
+F-07739,56-426,F,MANOIR DE DEIL,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Manoir De Deil,Departement Du Morbihan
+F-07740,56-427,F,MANOIR DE LA SENECHAUSSEE,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Manoir De La Senechaussee,Departement Du Morbihan
+F-07741,56-428,F,MANOIR DE NOY,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Manoir De Noy,Departement Du Morbihan
+F-07742,56-429,F,MANOIR DE LA VIEILLE ROCHE,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Manoir De La Vieille Roche,Departement Du Morbihan
+F-07743,56-430,F,MANOIR DE SILZ,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Manoir De Silz,Departement Du Morbihan
+F-07744,56-431,F,MANOIR DE BARNIQUEL,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Manoir De Barniquel,Departement Du Morbihan
+F-07745,56-432,F,CHATEAU HELIGAIE,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Chateau Heligaie,Departement Du Morbihan
+F-07746,56-433,F,MANOIR DE NORBRAT,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Manoir De Norbrat,Departement Du Morbihan
+F-07747,56-434,F,MANOIR DE KERDOUZ,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Manoir De Kerdouz,Departement Du Morbihan
+F-07748,56-435,F,MANOIR DE TREMELGON,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Manoir De Tremelgon,Departement Du Morbihan
+F-07749,60-099,F,CHATEAU DU DOMAINE SAINT CLAIRE,DEPARTEMENT DE L’OISE,F8GGZ/P,,Chateau Du Domaine Saint Claire,Departement De L’Oise
+F-07750,78-022,F,CHATEAU DE L’ALLEU,DEPARTEMENT DES YVELINES,F4GYM/P,,Chateau De L’Alleu,Departement Des Yvelines
+F-07751,91-091,F,CHATEAU ROUILLON,DEPARTEMENT DE L’ESSONNE,F4GYM/P,,Chateau Rouillon,Departement De L’Essonne
+F-07752,02-064,F,CHATEAU DE MARIGNY EN ORXOIS,DEPARTEMENT DE L’AISNE,F4GYM/P,,Chateau De Marigny En Orxois,Departement De L’Aisne
+F-07753,02-065,F,CHATEAU DE SILLY LA POTERIE,DEPARTEMENT DE L’AISNE,F4GYM/P,,Chateau De Silly La Poterie,Departement De L’Aisne
+F-07754,94-023,F,CHATEAU DE REGHAT,DEPARTEMENT DU VAL DE MARNE,F5LGW,,Chateau De Reghat,Departement Du Val De Marne
+F-07755,68-072,F,CHATEAU DE KUPPELE,DEPARTEMENT DU HAUT RHIN,TM68KUP,,Chateau De Kuppele,Departement Du Haut Rhin
+F-07756,71-062,F,CHATEAU DE LA VILLENEUVE,DEPARTEMENT DE SAONE ET LOIRE,F8GGZ/P,,Chateau De La Villeneuve,Departement De Saone Et Loire
+F-07757,34-051,F,CHATEAU DE PUISSERGUIER,DEPARTEMENT DE L’HERAULT,F5NLX/P,,Chateau De Puisserguier,Departement De L’Herault
+F-07758,34-052,F,CHATEAU DE MAZERS,DEPARTEMENT DE L’HERAULT,F5NLX/P,,Chateau De Mazers,Departement De L’Herault
+F-07759,34-053,F,CHATEAU DE FONTES,DEPARTEMENT DE L’HERAULT,F5NLX/P,,Chateau De Fontes,Departement De L’Herault
+F-07760,34-054,F,CHATEAU DE L’ESTANG,DEPARTEMENT DE L’HERAULT,F5NLX/P,,Chateau De L’Estang,Departement De L’Herault
+F-07761,34-055,F,CHATEAU DE MOURCAIROL,DEPARTEMENT DE L’HERAULT,F5NLX/P,,Chateau De Mourcairol,Departement De L’Herault
+F-07762,34-056,F,CHATEAU DE CAUSSINIOJOULS,DEPARTEMENT DE L’HERAULT,F5NLX/P,,Chateau De Caussiniojouls,Departement De L’Herault
+F-07763,34-057,F,CHATEAU DE MURVIEL LES BEZIERS,DEPARTEMENT DE L’HERAULT,F5NLX/P,,Chateau De Murviel Les Beziers,Departement De L’Herault
+F-07764,34-058,F,CHATEAU D’OLARGUES,DEPARTEMENT DE L’HERAULT,F5NLX/P,,Chateau D’Olargues,Departement De L’Herault
+F-07765,34-059,F,CHATEAU DE COLOMBIERS,DEPARTEMENT DE L’HERAULT,F5NLX/P,,Chateau De Colombiers,Departement De L’Herault
+F-07766,34-060,F,CHATEAU D’ADISSAN,DEPARTEMENT DE L’HERAULT,F5NLX/P,,Chateau D’Adissan,Departement De L’Herault
+F-07767,02-066,F,CHATEAU DE LA MUETTE,DEPARTEMENT DE LAISNE,F4GYM/P,,Chateau De La Muette,Departement De Laisne
+F-07768,14-052,F,CHATEAU DE CAMPANDRE,DEPARTEMENT DU CALVADOS,F4FMU/P,,Chateau De Campandre,Departement Du Calvados
+F-07769,14-053,F,CHATEAU DE VALGONCRAIN,DEPARTEMENT DU CALVADOS,F4FMU/P,,Chateau De Valgoncrain,Departement Du Calvados
+F-07770,71-070,F,CHATEAU DE MOLAISE,DEPARTEMENT DE SAONE ET LOIRE,F8GGZ/P,,Chateau De Molaise,Departement De Saone Et Loire
+F-07771,34-227,F,CHATEAU VULLIOT,DEPARTEMENT DE L’HERAULT,F5NLX/P,,Chateau Vulliot,Departement De L’Herault
+F-07772,34-228,F,CHATEAU DE FOZIERES,DEPARTEMENT DE L’HERAULT,F5NLX/P,,Chateau De Fozieres,Departement De L’Herault
+F-07773,11-080,F,TOUR DE BOUSSECOS,DEPARTEMENT DE L’AUDE,F5NLX/P,,Tour De Boussecos,Departement De L’Aude
+F-07774,11-081,F,CHATEAU LE PECH,DEPARTEMENT DE L’AUDE,F5NLX/P,,Chateau Le Pech,Departement De L’Aude
+F-07775,11-082,F,CHATEAU PIECE D’AZAM,DEPARTEMENT DE L’AUDE,F5NLX/P,,Chateau Piece D’Azam,Departement De L’Aude
+F-07776,34-229,F,TOUR D’ASSIGNAN,DEPARTEMENT DE L’HERAULT,F5NLX/P,,Tour D’Assignan,Departement De L’Herault
+F-07777,11-083,F,CHATEAU DE FONDELON,DEPARTEMENT DE L’AUDE,F5NLX/P,,Chateau De Fondelon,Departement De L’Aude
+F-07778,34-230,F,CHATEAU DE GRANOUPIAC,DEPARTEMENT DE L’HERAULT,F5NLX/P,,Chateau De Granoupiac,Departement De L’Herault
+F-07779,34-231,F,CHATEAU DE MALMONT,DEPARTEMENT DE L’HERAULT,F5NLX/P,,Chateau De Malmont,Departement De L’Herault
+F-07780,34-232,F,CHATEAU DE CABRIERES,DEPARTEMENT DE L’HERAULT,F5NLX/P,,Chateau De Cabrieres,Departement De L’Herault
+F-07781,71-071,F,CHATEAU DE L’AMBUTELIERE,DEPARTEMENT DE SAONE ET LOIRE,F8GGZ/P,,Chateau De L’Ambuteliere,Departement De Saone Et Loire
+F-07782,77-289,F,TOUR DU CHATEAU DE FORTY,DEPARTEMENT DE LA SEINE ET MARNE,F4GYM/P,,Tour Du Chateau De Forty,Departement De La Seine Et Marne
+F-07783,77-290,F,CHATEAU DU GENITOY,DEPARTEMENT DE LA SEINE ET MARNE,F4GYM/P,,Chateau Du Genitoy,Departement De La Seine Et Marne
+F-07784,51-027,F,CHATEAU DE ST JUST EN SAUVAGE,DEPARTEMENT DES YVELINES,F4GYM/P,,Chateau De St Just En Sauvage,Departement Des Yvelines
+F-07785,51-028,F,CHATEAU BARBENTHALL,DEPARTEMENT DE LA MARNE,F4GYM/P,,Chateau Barbenthall,Departement De La Marne
+F-07786,10-050,F,CHATEAU DU PARACLET,DEPARTEMENT DE L’AUBE,F4GYM/P,,Chateau Du Paraclet,Departement De L’Aube
+F-07787,10-051,F,CHATEAU DE ST AUBIN,DEPARTEMENT DE L’AUBE,F4GYM/P,,Chateau De St Aubin,Departement De L’Aube
+F-07788,78-023,F,CHATEAU DE GRISY SUR SEINE,DEPARTEMENT DES YVELINES,F4GYM/P,,Chateau De Grisy Sur Seine,Departement Des Yvelines
+F-07789,78-024,F,CHATEAU DE MAULETTE,DEPARTEMENT DES YVELINES,F4GYM/P,,Chateau De Maulette,Departement Des Yvelines
+F-07790,28-096,F,LE MANOIR DE MONTREUIL,DEPARTEMENT DE L’EURE ET LOIR,F4GYM/P,,Le Manoir De Montreuil,Departement De L’Eure Et Loir
+F-07791,12-049,F,TOUR DE PEYREBRUNE,DEPARTEMENT DE L’AVEYRON,F4HCG/P,,Tour De Peyrebrune,Departement De L’Aveyron
+F-07792,11-032,F,CHATEAU DE JOUARRES,DEPARTEMENT DE L’AUDE,F5NLX/P,,Chateau De Jouarres,Departement De L’Aude
+F-07793,11-033,F,CHATEAU DE FLANDRY,DEPARTEMENT DE L’AUDE,F5NLX/P,,Chateau De Flandry,Departement De L’Aude
+F-07794,11-034,F,CHATEAU DE TRUILHAS,DEPARTEMENT DE L’AUDE,F5NLX/P,,Chateau De Truilhas,Departement De L’Aude
+F-07795,11-035,F,CHATEAU DE LA ROQUE,DEPARTEMENT DE L’AUDE,F5NLX/P,,Chateau De La Roque,Departement De L’Aude
+F-07796,11-036,F,PALAIS DES ARCHEVEQUES,DEPARTEMENT DE L’AUDE,F5NLX/P,,Palais Des Archeveques,Departement De L’Aude
+F-07797,91-092,F,CHATEAU DE CROSNE,DEPARTEMENT DE L’ESSONNE,F4GYM/P,,Chateau De Crosne,Departement De L’Essonne
+F-07798,91-093,F,CHATEAU DU BEL AIR EMIS,DEPARTEMENT DE L’ESSONNE,F4GYM/P,,Chateau Du Bel Air Emis,Departement De L’Essonne
+F-07799,02-067,F,CHATEAU DE LAGNY SUR L’AUTOMNE,DEPARTEMENT DE L’AISNE,F4GYM/P,,Chateau De Lagny Sur L’Automne,Departement De L’Aisne
+F-07800,60-100,F,CHATEAU DE LA VICTOIRE,DEPARTEMENT DE L’OISE,F4GYM/P,,Chateau De La Victoire,Departement De L’Oise
+F-07801,60-101,F,CHATEAU DE VALGENSEUSE,DEPARTEMENT DE L’OISE,F4GYM/P,,Chateau De Valgenseuse,Departement De L’Oise
+F-07802,56-436,F,MANOIR DE BEL AIR,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Manoir De Bel Air,Departement Du Morbihan
+F-07803,56-437,F,MANOIR LE MENE,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Manoir Le Mene,Departement Du Morbihan
+F-07804,56-438,F,MANOIR DE KERLANN,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Manoir De Kerlann,Departement Du Morbihan
+F-07805,56-439,F,CHATEAU D'AURAY,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Chateau D'Auray,Departement Du Morbihan
+F-07806,56-440,F,MANOIR DE KERLO'CH,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Manoir De Kerlo'Ch,Departement Du Morbihan
+F-07807,56-441,F,MANOIR DE KERDROGUEN,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Manoir De Kerdroguen,Departement Du Morbihan
+F-07808,56-442,F,MANOIR FLEURIOT,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Manoir Fleuriot,Departement Du Morbihan
+F-07809,56-443,F,MANOIR DE COUET COURZO,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Manoir De Couet Courzo,Departement Du Morbihan
+F-07810,56-444,F,CHATEAU KERIGUER,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Chateau Keriguer,Departement Du Morbihan
+F-07811,56-445,F,MANOIR BRENEGUY,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Manoir Breneguy,Departement Du Morbihan
+F-07812,27-101,F,CHATEAU D’ACON,DEPARTEMENT DE L’EURE,F4GYM/P,,Chateau D’Acon,Departement De L’Eure
+F-07813,27-102,F,CHATEAU DU HAUT MESNIL,DEPARTEMENT DE L’EURE,F4GYM/P,,Chateau Du Haut Mesnil,Departement De L’Eure
+F-07814,27-103,F,CHATEAU DU BAS MESNIL,DEPARTEMENT DE L’EURE,F4GYM/P,,Chateau Du Bas Mesnil,Departement De L’Eure
+F-07815,28-095,F,CHATEAU D’ABONDANT,DEPARTEMENT DE L’EURE ET LOIR,F4GYM/P,,Chateau D’Abondant,Departement De L’Eure Et Loir
+F-07816,28-096,F,MANOIR DE MONTREUIL,DEPARTEMENT DE L’EURE ET LOIR,F4GYM/P,,Manoir De Montreuil,Departement De L’Eure Et Loir
+F-07817,28-097,F,CHATEAU DE TARDAIS,DEPARTEMENT DE L’EURE ET LOIR,F4GYM/P,,Chateau De Tardais,Departement De L’Eure Et Loir
+F-07818,28-098,F,TOUR DE LA FERME DU ROUVRAY,DEPARTEMENT DE L’EURE ET LOIR,F4GYM/P,,Tour De La Ferme Du Rouvray,Departement De L’Eure Et Loir
+F-07819,78-024,F,CHATEAU DE NEUVILLE,DEPARTEMENT DES YVELINES,F4GYM/P,,Chateau De Neuville,Departement Des Yvelines
+F-07820,11-084,F,CHATEAU DE DONOS,DEPARTEMENT DE L’AUDE,F5NLX/P,,Chateau De Donos,Departement De L’Aude
+F-07821,34-232,F,CHATEAU DE CAZILHAC,DEPARTEMENT DE L'HERAULT,F5NLX/P,,Chateau De Cazilhac,Departement De L'Herault
+F-07822,11-024,F,CHATEAU GAUSSAN,DEPARTEMENT DE L’AUDE,F5NLX/P,,Chateau Gaussan,Departement De L’Aude
+F-07823,34-234,F,CHATEAU STE MARGUERITTE,DEPARTEMENT DE L'HERAULT,F5NLX/P,,Chateau Ste Margueritte,Departement De L'Herault
+F-07824,34-235,F,CHATEAU D'HORTES,DEPARTEMENT DE L'HERAULT,F5NLX/P,,Chateau D'Hortes,Departement De L'Herault
+F-07825,11-085,F,ANCIEN CHATEAU DE LA PALME,DEPARTEMENT DE L’AUDE,F5NLX/P,,Ancien Chateau De La Palme,Departement De L’Aude
+F-07826,34-236,F,ANCIEN PALAIS EPISCOPAL (LODEVE),DEPARTEMENT DE L'HERAULT,F5NLX/P,,Ancien Palais Episcopal (Lodeve),Departement De L'Herault
+F-07827,11-086,F,CHATEAU DE VILLENOUVETTE,DEPARTEMENT DE L’AUDE,F5NLX/P,,Chateau De Villenouvette,Departement De L’Aude
+F-07828,34-237,F,TOUR OCTOGONALE DE MINERVE,DEPARTEMENT DE L'HERAULT,F5NLX/P,,Tour Octogonale De Minerve,Departement De L'Herault
+F-07829,11-087,F,CHATEAU DE LANDURE,DEPARTEMENT DE L’AUDE,F5NLX/P,,Chateau De Landure,Departement De L’Aude
+F-07830,61-171,F,CHATAU DE LA LOUVIERES,DEPARTEMENT DE L’ORNE,F5NEP/P,,Chatau De La Louvieres,Departement De L’Orne
+F-07831,57-040,F,CHATEAU DE BOULAY,DEPARTEMENT DE LA MOSELLE,F4GMZ/P,,Chateau De Boulay,Departement De La Moselle
+F-07832,19-026,F,CHATEAU DE LA FAGE,DEPARTEMENT DE LA CORREZE,F4HYT,,Chateau De La Fage,Departement De La Correze
+F-07833,71-060,F,CHATEAU DE SERRE,DEPARTEMENT DE SAONE ET LOIRE,F8GGZ/P,,Chateau De Serre,Departement De Saone Et Loire
+F-07834,14-054,F,LE CHATEAU DE LA LANDELLE,DEPARTEMENT DU CALVADOS,F4FMU/P,,Le Chateau De La Landelle,Departement Du Calvados
+F-07835,14-055,F,MANOIR DE PLACY,DEPARTEMENT DU CALVADOS,F4FMU/P,,Manoir De Placy,Departement Du Calvados
+F-07836,14-056,F,MANOIR DE CONDE EN NORMANDIE,DEPARTEMENT DU CALVADOS,F4FMU/P,,Manoir De Conde En Normandie,Departement Du Calvados
+F-07837,14-057,F,CHATEAU D’ORBIGNY,DEPARTEMENT DU CALVADOS,F4FMU/P,,Chateau D’Orbigny,Departement Du Calvados
+F-07838,76-104,F,CHATEAU DE ST AUBIN SUR MER,DEPARTEMENT DE LA SEINE MARITIME,F4GYM/P,,Chateau De St Aubin Sur Mer,Departement De La Seine Maritime
+F-07839,76-077,F,MANOIR D’ARCHELLES,DEPARTEMENT DE LA SEINE MARITIME,F4GYM/P,,Manoir D’Archelles,Departement De La Seine Maritime
+F-07840,93-011,F,FORT DE ROMAINVILLE,DEPARTEMENT DE LA SEINE SAINT DENIS,F4GYM/P,,Fort De Romainville,Departement De La Seine Saint Denis
+F-07841,71-062,F,CHATEAU DE TERRANGEOT,DEPARTEMENT DE LA SAONE ET LOIRE,F8GGZ/P,,Chateau De Terrangeot,Departement De La Saone Et Loire
+F-07842,71-075,F,CHATEAU DES ESSARTEAUX,DEPARTEMENT DE LA SAONE ET LOIRE,F8GGZ/P,,Chateau Des Essarteaux,Departement De La Saone Et Loire
+F-07843,11-088,F,CHATEAU DE COURSAN,DEPARTEMENT DE L’AUDE,F5NLX/P,,Chateau De Coursan,Departement De L’Aude
+F-07844,11-089,F,CHATEAU DE SAINT ESTEVE,DEPARTEMENT DE L’AUDE,F5NLX/P,,Chateau De Saint Esteve,Departement De L’Aude
+F-07845,34-238,F,CHATEAU DE LIGNON,DEPARTEMENT DE L'HERAULT,F5NLX/P,,Chateau De Lignon,Departement De L'Herault
+F-07846,34-239,F,CHATEAU D'OUPIA,DEPARTEMENT DE L'HERAULT,F5NLX/P,,Chateau D'Oupia,Departement De L'Herault
+F-07847,34-240,F,CHATEAU DE QUARANTE,DEPARTEMENT DE L'HERAULT,F5NLX/P,,Chateau De Quarante,Departement De L'Herault
+F-07848,11-090,F,CHATEAU DE NEVIAN,DEPARTEMENT DE L’AUDE,F5NLX/P,,Chateau De Nevian,Departement De L’Aude
+F-07849,11-091,F,CHATEAU DE DONOS,DEPARTEMENT DE L’AUDE,F5NLX/P,,Chateau De Donos,Departement De L’Aude
+F-07850,12-050,F,CHATEAU DE SCIPIONE,DEPARTEMENT DE L'AVEYRON,F5NLX/P,,Chateau De Scipione,Departement De L'Aveyron
+F-07851,11-092,F,CHATEAU DE BOUTENAC,DEPARTEMENT DE L’AUDE,F5NLX/P,,Chateau De Boutenac,Departement De L’Aude
+F-07852,11-093,F,CHATEAU DE POUZOLS,DEPARTEMENT DE L’AUDE,F5NLX/P,,Chateau De Pouzols,Departement De L’Aude
+F-07853,14-058,F,CHATEAU D'OLIVET,DEPARTEMENT DU CALVADOS,F4FMU/P,,Chateau D'Olivet,Departement Du Calvados
+F-07854,71-076,F,LE MANOIR DE BEAUREPAIRE,DEPARTEMENT DE LA SAONE ET LOIRE,F8GGZ/P,,Le Manoir De Beaurepaire,Departement De La Saone Et Loire
+F-07855,13-076,F,LA TOUR DE LA DENT,BOUCHE DU RHONE,F6EPT/P,,La Tour De La Dent,Bouche Du Rhone
+F-07856,89-463,F,MANOIR DES ARTS,DEPARTEMENT DE L'YONNE,F6FNA/P,,Manoir Des Arts,Departement De L'Yonne
+F-07857,34-241,F,CHATEAU DE RIEUTORD,DEPARTEMENT DE L'HERAULT,F5NLX/P,,Chateau De Rieutord,Departement De L'Herault
+F-07858,34-242,F,ANCIEN CHATEAU SEGNEURIAL,DEPARTEMENT DE L'HERAULT,F5NLX/P,,Ancien Chateau Segneurial,Departement De L'Herault
+F-07859,34-243,F,CHATEAU DE BALARUC,DEPARTEMENT DE L'HERAULT,F5NLX/P,,Chateau De Balaruc,Departement De L'Herault
+F-07860,34-244,F,CHATEAU DE COURGAS,DEPARTEMENT DE L'HERAULT,F5NLX/P,,Chateau De Courgas,Departement De L'Herault
+F-07861,11-094,F,CHATEAU DE ST PIERRE DES CLARS,DEPARTEMENT DE L’AUDE,F5NLX/P,,Chateau De St Pierre Des Clars,Departement De L’Aude
+F-07862,34-245,F,CHATEAU FEODAL DE CRUZY,DEPARTEMENT DE L'HERAULT,F5NLX/P,,Chateau Feodal De Cruzy,Departement De L'Herault
+F-07863,11-095,F,CHATEAU DE LUC SUR ORBIEU,DEPARTEMENT DE L’AUDE,F5NLX/P,,Chateau De Luc Sur Orbieu,Departement De L’Aude
+F-07864,34-246,F,CHATEAU DE SOUBES,DEPARTEMENT DE L'HERAULT,F5NLX/P,,Chateau De Soubes,Departement De L'Herault
+F-07865,34-247,F,TOUR DE LENEYRAC,DEPARTEMENT DE L'HERAULT,F5NLX/P,,Tour De Leneyrac,Departement De L'Herault
+F-07866,34-248,F,MANOIR TOULOUSE LAUTREC,DEPARTEMENT DE L'HERAULT,F5NLX/P,,Manoir Toulouse Lautrec,Departement De L'Herault
+F-07867,56-446,F,MANOIR DE KERGOFF,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Manoir De Kergoff,Departement Du Morbihan
+F-07868,56-447,F,MANOIR DE CLEISSE,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Manoir De Cleisse,Departement Du Morbihan
+F-07869,56-448,F,MANOIR LESTY,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Manoir Lesty,Departement Du Morbihan
+F-07870,56-449,F,MANOIR KERAUFFRET,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Manoir Kerauffret,Departement Du Morbihan
+F-07871,56-450,F,FORT DE BEG LANN,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Fort De Beg Lann,Departement Du Morbihan
+F-07872,56-451,F,MANOIR DE KEVOREN,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Manoir De Kevoren,Departement Du Morbihan
+F-07873,56-452,F,MANOIR KERMARIE,DEPARTEMENT DU MORBIHAN,F5JNE/P,,Manoir Kermarie,Departement Du Morbihan
+F-07877,94-024,F,CHATEAU DE REGHAT,DEPARTEMENT DU VAL DE MARNE,F5LGW,,Chateau De Reghat,Departement Du Val De Marne
+F-07878,39-075,F,CHATEAU DE MAISON,DEPARTEMENT DU JURA,F8GGZ/P,,Chateau De Maison,Departement Du Jura
+F-07879,24-128,F,CHATEAU DE VILLAMBLARD,DEPARTEMENT DE LA DORDOGNE,F6KHS/P,,Chateau De Villamblard,Departement De La Dordogne
+F-07880,61-172,F,LE MANOIR DE LA FENDERIE,DEPARTEMENT DE L'ORNE,F5NEP/P,,Le Manoir De La Fenderie,Departement De L'Orne
+F-07881,41-167,F,CHATEAU DE CHISSAY EN TOURAINE,DEPARTEMENT DU LOIR ET CHER,F4ILN,,Chateau De Chissay En Touraine,Departement Du Loir Et Cher
+F-07882,34-249,F,CHATEAU DE MONTOULIERS,DEPARTEMENT DE L'HERAULT,F5NLX/P,,Chateau De Montouliers,Departement De L'Herault
+F-07883,34-251,F,CHATEAU DES CONTES DE THEZAN,DEPARTEMENT DE L'HERAULT,F5NLX/P,,Chateau Des Contes De Thezan,Departement De L'Herault
+F-07884,34-250,F,ANCIEN CHATEAU DE VIEUSSAN,DEPARTEMENT DE L'HERAULT,F5NLX/P,,Ancien Chateau De Vieussan,Departement De L'Herault
+F-07885,34-252,F,CHATEAU DES COLLONADES,DEPARTEMENT DE L'HERAULT,F5NLX/P,,Chateau Des Collonades,Departement De L'Herault
+F-07886,34-253,F,CHATEAU DE FONT DOUCE,DEPARTEMENT DE L'HERAULT,F5NLX/P,,Chateau De Font Douce,Departement De L'Herault
+F-07887,71-073,F,CHATEAU DE VILLENEUVE,DEPARTEMENT DE LA SAONE ET LOIRE,F8GGZ/P,,Chateau De Villeneuve,Departement De La Saone Et Loire
+F-07888,71-074,F,CHATEAU DE LAMOTTE,DEPARTEMENT DE LA SAONE ET LOIRE,F8GGZ/P,,Chateau De Lamotte,Departement De La Saone Et Loire
+F-07889,01-052,F,CHATEAU DE DOMSURE,DEPARTEMENT DE L’AIN,F8GGZ/P,,Chateau De Domsure,Departement De L’Ain
+F-07890,51-029,F,CHATEAU DE CONGY,DEPARTEMENT DE LA MARNE,F4ILK/P,,Chateau De Congy,Departement De La Marne
+F-07891,54-045,F,CHATEAU DE MADAME DE GRAFFIGNY,DEPARTEMENT DE MEURTHE ET MOSELLE,F8KGZ/P,,Chateau De Madame De Graffigny,Departement De Meurthe Et Moselle
+F-07892,50-047,F,MANOIR DU TOURP,DEPARTEMENT DE LA MANCHE,F4GYM/P,,Manoir Du Tourp,Departement De La Manche
+F-07893,50-048,F,CHATEAU DE QUINEVILLE,DEPARTEMENT DE LA MANCHE,F4GYM/P,,Chateau De Quineville,Departement De La Manche
+F-07894,50-049,F,CHATEAU DE VAUVILLE,DEPARTEMENT DE LA MANCHE,F4GYM/P,,Chateau De Vauville,Departement De La Manche
+F-07895,01-053,F,CHATEAU DE MONTSYMOND,DEPARTEMENT DE L'AIN,F8GGZ/P,,Chateau De Montsymond,Departement De L'Ain
+F-07896,34-254,F,CHATEAU DE LA MANDOUNE,DEPARTEMENT DE L'HERAULT,F5NLX/P,,Chateau De La Mandoune,Departement De L'Herault
+F-07897,34-255,F,CHATEAU DE MUJOLAN LE NEUF,DEPARTEMENT DE L'HERAULT,F5NLX/P,,Chateau De Mujolan Le Neuf,Departement De L'Herault
+F-07898,34-256,F,ANCIENNE TOUR ROQUEBRUN,DEPARTEMENT DE L'HERAULT,F5NLX/P,,Ancienne Tour Roquebrun,Departement De L'Herault
+F-07899,34-257,F,CHATEAU DU GEANT,DEPARTEMENT DE L'HERAULT,F5NLX/P,,Chateau Du Geant,Departement De L'Herault
+F-07900,34-258,F,CHATEAU DE MILHAU,DEPARTEMENT DE L'HERAULT,F5NLX/P,,Chateau De Milhau,Departement De L'Herault
+F-07901,34-259,F,CHATEAU DE BEAUFORT,DEPARTEMENT DE L'HERAULT,F5NLX/P,,Chateau De Beaufort,Departement De L'Herault
+F-07902,11-096,F,TOUR RUINEE DE PORT LA NAUTIQUE,DEPARTEMENT DE L’AUDE,F5NLX/P,,Tour Ruinee De Port La Nautique,Departement De L’Aude
+F-07903,34-260,F,CHATEAU SAINT LOUIS,DEPARTEMENT DE L'HERAULT,F5NLX/P,,Chateau Saint Louis,Departement De L'Herault
+F-07904,11-097,F,CHATEAU FEODAL DE VINASSAN,DEPARTEMENT DE L’AUDE,F5NLX/P,,Chateau Feodal De Vinassan,Departement De L’Aude
+F-07905,11-098,F,CHATEAU D'ARGENS MINERVOIS,DEPARTEMENT DE L’AUDE,F5NLX/P,,Chateau D'Argens Minervois,Departement De L’Aude
+F-07906,34-261,F,CHATEAU LA DOURNIE,DEPARTEMENT DE L'HERAULT,F5NLX/P,,Chateau La Dournie,Departement De L'Herault
+F-07907,11-099,F,TOUR ATTILA,DEPARTEMENT DE L’AUDE,F5NLX/P,,Tour Attila,Departement De L’Aude
+F-07908,11-100,F,CHATEAU DE ROUBIA,DEPARTEMENT DE L’AUDE,F5NLX/P,,Chateau De Roubia,Departement De L’Aude
+F-07909,34-262,F,TOUR DU COMTE PONS,DEPARTEMENT DE L'HERAULT,F5NLX/P,,Tour Du Comte Pons,Departement De L'Herault
+F-07910,34-263,F,CHATEAU CAPION,DEPARTEMENT DE L'HERAULT,F5NLX/P,,Chateau Capion,Departement De L'Herault
+F-07911,32-253,F,CHATEAU DE PREIGNAN,DEPARTEMENT DE HAUTE GARONNE,F4FYU,,Chateau De Preignan,Departement De Haute Garonne
+F-07912,78-025,F,CHATEAU LE MESNIL,DEPARTEMENT DES YVELINES,F4GYM/P,,Chateau Le Mesnil,Departement Des Yvelines
+F-07913,78-026,F,MANOIR MELIER,DEPARTEMENT DES YVELINES,F4GYM/P,,Manoir Melier,Departement Des Yvelines
+F-07914,27-104,F,CHATEAU DE CAHAIGNES,DEPARTEMENT DE L'EURE,F4GYM/P,,Chateau De Cahaignes,Departement De L'Eure
+F-07917,21-187,F,CHATEAU DE ROMAGNE,DEPARTEMENT DE LA COTE D'OR,F8GGZ/P,,Chateau De Romagne,Departement De La Cote D'Or
+F-07918,38-109,F,CHATEAU DE FASSION,DEPARTEMENT DE L'ISERE,F8NUH/P,,Chateau De Fassion,Departement De L'Isere
+F-07919,71-077,F,MANOIR MADAME,DEPARTEMENT DE LA SAONE ET LOIRE,F8GGZ/P,,Manoir Madame,Departement De La Saone Et Loire
+F-07920,71-078,F,CHATEAU DU PORT,DEPARTEMENT DE LA SAONE ET LOIRE,F8GGZ/P,,Chateau Du Port,Departement De La Saone Et Loire
+F-07922,34-264,F,TOUR BASSHOLE,DEPARTEMENT DE L'HERAULT,F5NLX/P,,Tour Basshole,Departement De L'Herault
+F-07943,71-079,F,FERME-MANOIR DE JUIF,DEPARTEMENT DE LA SAONE ET LOIRE,F8GGZ/P,,Ferme-Manoir De Juif,Departement De La Saone Et Loire
+F-07944,71-080,,CHATEAU DE GRANNOD,DEPARTEMENT DE LA SAONE ET LOIRE,F8GGZ/P,,Chateau De Grannod,Departement De La Saone Et Loire
+F-07945,71-081,,CHATEAU DU BAS REDY,DEPARTEMENT DE LA SAONE ET LOIRE,F8GGZ/P,,Chateau Du Bas Redy,Departement De La Saone Et Loire
+F-07946,71-082,,CHATEAU DE LUZIGNY,DEPARTEMENT DE LA SAONE ET LOIRE,F8GGZ/P,,Chateau De Luzigny,Departement De La Saone Et Loire
+F-07947,71-083,,CHATEAU DE SAINT CLAUDE,DEPARTEMENT DE LA SAONE ET LOIRE,F8GGZ/P,,Chateau De Saint Claude,Departement De La Saone Et Loire
+F-07948,71-084,,TOUR SAINT PIERRE,DEPARTEMENT DE LA SAONE ET LOIRE,F8GGZ/P,,Tour Saint Pierre,Departement De La Saone Et Loire
+F-07949,71-085,,CHATEAU CHARANGEROUX,DEPARTEMENT DE LA SAONE ET LOIRE,F8GGZ/P,,Chateau Charangeroux,Departement De La Saone Et Loire
+F-07950,71-086,,CHATEAU DE LESSARD,DEPARTEMENT DE LA SAONE ET LOIRE,F8GGZ/P,,Chateau De Lessard,Departement De La Saone Et Loire
+F-07951,71-087,,MANOIR BRESSAN,DEPARTEMENT DE LA SAONE ET LOIRE,F8GGZ/P,,Manoir Bressan,Departement De La Saone Et Loire
+F-07952,71-088,,TOUR SAINT PAUL,DEPARTEMENT DE LA SAONE ET LOIRE,F8GGZ/P,,Tour Saint Paul,Departement De La Saone Et Loire
 f-07407,38-082,F,CHATEAU DES VERNES,DEPARTEMENT DE L'ISERE,,,Chateau Des Vernes,Departement De L'Isere
 F-07408,38-083,F,CHATEAU DU VIVIER,DEPARTEMENT DE L'ISERE,,,Chateau Du Vivier,Departement De L'Isere
 F-07409,73-257,F,MANOIR DE LA PEROUSE,DEPARTEMENT DE LA SAVOIE,,,Manoir De La Perouse,Departement De La Savoie
@@ -30498,6 +31094,7 @@ GJ-00002,GJ002,GJ,MONT ORGUEIL CASTLE,GOREY,,"49.19961, -2.01911",Mont Orgueil C
 GJ-00003,GJ003,GJ,GROSNEZ CASTLE,GROSNEZ,,"49.25762, -2.24661",Grosnez Castle,Grosnez
 GJ-00004,GJ004,GJ,ST AUBIN'S FORT,ST AUBIN,,"49.184452, -2.161296",St Aubin'S Fort,St Aubin
 GJ-00005,,GJ,FORT REGENT,ST HELIER,,"49.180395, -2.106422",Fort Regent,St Helier
+GJ-00006,,GJ,SAINT AUBIN'S FORT,,,"49.18438, -2.16166",Saint Aubin'S Fort,
 GJ-00007,,GJ,LE CATEL DE ROZEL,,,"49.238661, -2.054631",Le Catel De Rozel,
 GJ-00008,,GJ,SAMARES MANOR,,,"49.173862, -2.077726",Samares Manor,
 GJ-00009,,GJ,LES CATIEAUX,,,"49.22724, -2.08030",Les Catieaux,
@@ -30719,6 +31316,9 @@ GM-00230,GM230,GM,FLOORS,KELSO,"WAB: NT73, LOCATOR:",,Floors,Kelso
 GM-00231,GM231,GM,INVERGORDON,ROSS-SHIRE,"WAB: NH66, LOCATOR:",,Invergordon,Ross-Shire
 GM-00232,GM232,GM,LOCH LEVEN,KINROSS-SHIRE,"WAB: NO10, LOCATOR:",,Loch Leven,Kinross-Shire
 GM-00233,GM233,GM,MUCHALLS,KINCARDINESHIRE,"WAB: NO89, LOCATOR:",,Muchalls,Kincardineshire
+GM-00234,GM231,GM,INVERGORDON,ROSS-SHIRE,"WAB: NH66, LOCATOR:",,Invergordon,Ross-Shire
+GM-00235,GM232,GM,LOCH LEVEN,KINROSS-SHIRE,"WAB: NO10, LOCATOR:",,Loch Leven,Kinross-Shire
+GM-00236,GM233,GM,MUCHALLS,KINCARDINESHIRE,"WAB: NO89, LOCATOR:",,Muchalls,Kincardineshire
 GM-00300,GM234,GM,ACHALLADER CASTLE,ARGYLL AND BUTE,,,Achallader Castle,Argyll And Bute
 GM-00301,GM235,GM,AIKET CASTLE,"NEAR DUNLOP, EAST AYRSHIRE",,,Aiket Castle,"Near Dunlop, East Ayrshire"
 GM-00302,GM236,GM,AMHUINNSUIDHE CASTLE,"HARRIS,",,,Amhuinnsuidhe Castle,"Harris,"
@@ -31164,6 +31764,7 @@ GW-00086,GW086,GW,TROGGY CASTLE,MONMOUTHSHIRE,"WAB: ST49, LOCATOR: IO81NP",,Trog
 GW-00087,GW087,GW,CEFNLLYS CASTLE,POWYS,"WAB: SO06, LOCATOR: IO82HF",,Cefnllys Castle,Powys
 GW-00088,GW088,GW,CHIRK CASTLE,WREXHAM,"WAB: SJ23, LOCATOR: IO82KW",,Chirk Castle,Wrexham
 GW-00089,GW089,GW,CILGERRAN CASTLE,PEMBROKESHIRE,"WAB: SN14, LOCATOR: IO72QB",,Cilgerran Castle,Pembrokeshire
+GW-00090,GW089,GW,CILGERRAN CASTLE,PEMBROKESHIRE,"WAB: SN14, LOCATOR: IO72QB",,Cilgerran Castle,Pembrokeshire
 GW-00091,GW091,GW,COITY CASTLE,BRIDGEND,"WAB: SS98, LOCATOR: IO81FM",,Coity Castle,Bridgend
 GW-00092,GW092,GW,CRICKHOWELL CASTLE,POWYS,"WAB: SO21, LOCATOR: IO81KU",,Crickhowell Castle,Powys
 GW-00093,GW093,GW,CRUG ERYR CASTLE,POWYS,"WAB: SO15, LOCATOR: IO82JF",,Crug Eryr Castle,Powys
@@ -31228,6 +31829,7 @@ GW-00152,GW152,GW,PENTRE IFAN DOLMEN,PEMBROKESHIRE,"WAB: SN03, LOCATOR: IO71OX",
 GW-00153,GW153,GW,PEN Y CLAWDD CASTLE,MONMOUTHSHIRE,"WAB: SO32, LOCATOR: IO81LV",,Pen Y Clawdd Castle,Monmouthshire
 GW-00154,GW154,GW,PEN Y CLAWDD COURT,MONMOUTHSHIRE,"WAB: SO32, LOCATOR: IO81LV",,Pen Y Clawdd Court,Monmouthshire
 GW-00155,GW155,GW,PLAS MAWR TOWN HOUSE,CONWY,"WAB: SH77, LOCATOR: IO83CG",,Plas Mawr Town House,Conwy
+GW-00156,GW155,GW,PLAS MAWR TOWN HOUSE,CONWY,"WAB: SH77, LOCATOR: IO83CG",,Plas Mawr Town House,Conwy
 GW-00157,GW157,GW,RHAYADER CASTLE,POWYS,"WAB: SN96, LOCATOR: IO82FH",,Rhayader Castle,Powys
 GW-00158,GW158,GW,ROCHE CASTLE,PEMBROKESHIRE,"WAB: SM82, LOCATOR: IO71LU",,Roche Castle,Pembrokeshire
 GW-00159,GW159,GW,RUTHIN CASTLE,DENBIGHSHIRE,"WAB: SJ15, LOCATOR: IO83IC",,Ruthin Castle,Denbighshire
@@ -31253,6 +31855,7 @@ GW-00178,GW178,GW,WOLFSCASTLE,PEMBROKESHIRE,"WAB: SM92, LOCATOR: IO71MV",,Wolfsc
 GW-00179,GW179,GW,WRINSTONE CASTLE,VALE OF GLAMORGAN,"WAB: ST17, LOCATOR: IO81JK",,Wrinstone Castle,Vale Of Glamorgan
 GW-00180,GW180,GW,YSTRAD MEURIG MOTTE & BAILEY,CEREDIGION,"WAB: SN76, LOCATOR: IO82BG",,Ystrad Meurig Motte & Bailey,Ceredigion
 GW-00181,GW181,GW,YSTRAD PEITHYLL MOTTE & BAILY,CEREDIGION,"WAB: SN68, LOCATOR: IO82AK",,Ystrad Peithyll Motte & Baily,Ceredigion
+GW-00182,GW181,GW,YSTRAD PEITHYLL MOTTE & BAILY,CEREDIGION,"WAB: SN68, LOCATOR: IO82AK",,Ystrad Peithyll Motte & Baily,Ceredigion
 GW-00183,GW183,GW,ABERDYFI CASTLE,CEREDIGION,"WAB: SN69, LOCATOR: IO82AN",,Aberdyfi Castle,Ceredigion
 GW-00184,GW184,GW,ABEREDW CASTLE,POWYS,"WAB: SO04, LOCATOR: IO82HC",,Aberedw Castle,Powys
 GW-00185,GW185,GW,ABER CAFWY CASTLE,CARMARTHENSHIRE,"WAB: SN21, LOCATOR: IO71ST",,Aber Cafwy Castle,Carmarthenshire
@@ -32025,6 +32628,7 @@ GW-00951,GW951,GW,"YNYSAWDRE MOUND, ST BRIDES MINOR",BRIDGEND,"WAB: SS88, LOCATO
 GW-00952,GW952,GW,YNYSCRUG CASTLE,RHONDDA CYNON TAFF,"WAB: SS92, LOCATOR: IO81GO",,Ynyscrug Castle,Rhondda Cynon Taff
 GW-00953,GW953,GW,YSGUBOR GAER CASTLE,PEMBROKESHIRE,"WAB: SM83, LOCATOR: IO72LA",,Ysgubor Gaer Castle,Pembrokeshire
 GW-00954,GW954,GW,YSGUBOR WEN MOTTE,CARDIFF,"WAB: ST18, LOCATOR: IO81JM",,Ysgubor Wen Motte,Cardiff
+GW-00955,GW954,GW,YSGUBOR WEN MOTTE,CARDIFF,"WAB: ST18, LOCATOR: IO81JM",,Ysgubor Wen Motte,Cardiff
 GW-01000,,GW,ABERAERON CASTELL,CEREDIGION,,,Aberaeron Castell,Ceredigion
 GW-01001,,GW,ABERDYFI CASTLE,CEREDIGION,,,Aberdyfi Castle,Ceredigion
 GW-01002,,GW,ABEREDW CASTLE,POWYS,,,Aberedw Castle,Powys
@@ -42816,6 +43420,60 @@ I-09684,DCI-SV219,I1,Torre della Marina di Noli,Savona,Liguria,,Torre Della Mari
 I-09685,DCI-SV220,I1,Torre di Piazza Mariconi di Noli,Savona,Liguria,,Torre Di Piazza Mariconi Di Noli,Savona
 I-09686,DCI-SV221,I1,Torre Pagliano di Noli,Savona,Liguria,,Torre Pagliano Di Noli,Savona
 I-09687,DCI-SV222,I1,Torre Peluffo di Noli,Savona,Liguria,,Torre Peluffo Di Noli,Savona
+I-09688,DCI-TA001,I7,Castello Sant'Angelo o Aragonese di Taranto,Taranto,Puglia,,Castello Sant'Angelo O Aragonese Di Taranto,Taranto
+I-09689,DCI-TA002,I7,Castello di Mutunato a Avetrana,Taranto,Puglia,,Castello Di Mutunato A Avetrana,Taranto
+I-14566,DCI-MC157,I6,Porta de Moscи o Damascata di Monte San Giusto,Macerata,Marche,,Porta De Moscи O Damascata Di Monte San Giusto,Macerata
+I-14567,DCI-MC158,I6,Cinta Muraria di Urbisaglia,Macerata,Marche,,Cinta Muraria Di Urbisaglia,Macerata
+I-14580,DCI-PR142,I4,Porta San Francesco di Parma,Parma,Emilia Romagna,,Porta San Francesco Di Parma,Parma
+I-14581,DCI-PR143,I4,Bastione San Giovanni Battista di Parma,Parma,Emilia Romagna,,Bastione San Giovanni Battista Di Parma,Parma
+I-14582,DCI-PR144,I4,Bastione San Francesco di Parma,Parma,Emilia Romagna,,Bastione San Francesco Di Parma,Parma
+I-14583,DCI-PR145,I4,Bastione San Pietro di Parma,Parma,Emilia Romagna,,Bastione San Pietro Di Parma,Parma
+I-14584,DCI-PR146,I4,Bastione Sant' Alessandro di Parma,Parma,Emilia Romagna,,Bastione Sant' Alessandro Di Parma,Parma
+I-14585,DCI-PR147,I4,Bastione Santa Maria di Parma,Parma,Emilia Romagna,,Bastione Santa Maria Di Parma,Parma
+I-14586,DCI-PT228,I5,Torre Campanaria della Chiesa di Santo Stefano di Serravalle Pistoiese,Pistoia,Toscana,,Torre Campanaria Della Chiesa Di Santo Stefano Di Serravalle Pistoiese,Pistoia
+I-14587,DCI-PT229,I5,Porta della Gabella di Serravalle Pistoiese,Pistoia,Toscana,,Porta Della Gabella Di Serravalle Pistoiese,Pistoia
+I-14588,DCI-PU127,I6,Castello di Pietralata ad Acqualagna,Pesaro-Urbino,Marche,,Castello Di Pietralata Ad Acqualagna,Pesaro-Urbino
+I-14589,DCI-VR154,I3,Bastione San Zeno di Verona,Verona,Veneto,,Bastione San Zeno Di Verona,Verona
+I-14590,DCI-MC159,I6,Porta Vittorio Emanuele II o del Gioco di Appignano,Macerata,Marche,,Porta Vittorio Emanuele Ii O Del Gioco Di Appignano,Macerata
+I-14591,DCI-BA155,I7,Torre di Belmonte a Gravina In Puglia,Bari,Puglia,,Torre Di Belmonte A Gravina In Puglia,Bari
+I-14592,DCI-CI018,IS0,Torre Sant'Isidoro di Teulada,Carbonia-Iglesias,Sardegna,,Torre Sant'Isidoro Di Teulada,Carbonia-Iglesias
+I-14593,DCI-CI019,IS0,Torre del Budello di Teulada,Carbonia-Iglesias,Sardegna,,Torre Del Budello Di Teulada,Carbonia-Iglesias
+I-14594,DCI-CI020,IS0,Torre Malfatano di Teulada,Carbonia-Iglesias,Sardegna,,Torre Malfatano Di Teulada,Carbonia-Iglesias
+I-14595,DCI-CI021,IS0,Torre Porto Scudo di Teulada,Carbonia-Iglesias,Sardegna,,Torre Porto Scudo Di Teulada,Carbonia-Iglesias
+I-14596,DCI-CI022,IS0,Torre Cala Piombo di Teulada,Carbonia-Iglesias,Sardegna,,Torre Cala Piombo Di Teulada,Carbonia-Iglesias
+I-14597,DCI-CN393,I1,Castello di Bolleris a Roccasparvera,Cuneo,Piemonte,,Castello Di Bolleris A Roccasparvera,Cuneo
+I-14598,DCI-CN394,I1,Mura di Cinta di Bolleris a Roccasparvera,Cuneo,Piemonte,,Mura Di Cinta Di Bolleris A Roccasparvera,Cuneo
+I-14599,DCI-CN395,I1,Torre Nord di Bolleris a Roccasparvera,Cuneo,Piemonte,,Torre Nord Di Bolleris A Roccasparvera,Cuneo
+I-14600,DCI-CN396,I1,Torre Sud di Bolleris a Roccasparvera,Cuneo,Piemonte,,Torre Sud Di Bolleris A Roccasparvera,Cuneo
+I-14601,DCI-CN397,I1,Torre Centrale di Bolleris a Roccasparvera,Cuneo,Piemonte,,Torre Centrale Di Bolleris A Roccasparvera,Cuneo
+I-14602,DCI-CO113,I2,Torre di Guardia o Clementina di Camerlata a Como,Como,Lombardia,,Torre Di Guardia O Clementina Di Camerlata A Como,Como
+I-14603,DCI-FI772,I5,Mura di Capraia a Capraia e Limite,Firenze,Toscana,,Mura Di Capraia A Capraia E Limite,Firenze
+I-14604,DCI-FI773,I5,Torre-Porta o Castelluccio dei Nocentini di Terrafino ad Empoli,Firenze,Toscana,,Torre-Porta O Castelluccio Dei Nocentini Di Terrafino Ad Empoli,Firenze
+I-14605,DCI-FI774,I5,Mura di Montelupo Fiorentino,Firenze,Toscana,,Mura Di Montelupo Fiorentino,Firenze
+I-14606,DCI-FI775,I5,Prima Cerchia Muraria di Vinci,Firenze,Toscana,,Prima Cerchia Muraria Di Vinci,Firenze
+I-14607,DCI-FI776,I5,Seconda Cerchia Muraria di Vinci,Firenze,Toscana,,Seconda Cerchia Muraria Di Vinci,Firenze
+I-14608,DCI-FM064,I6,Torrione del Chienti di Montegranaro,Fermo,Marche,,Torrione Del Chienti Di Montegranaro,Fermo
+I-14609,DCI-IM265,I1,Torre Romana del Parasio di Porto Maurizio ad Imperia,Imperia,Liguria,,Torre Romana Del Parasio Di Porto Maurizio Ad Imperia,Imperia
+I-14610,DCI-PO040,I5,Torre Castellare di Javello a Montemurlo,Prato,Toscana,,Torre Castellare Di Javello A Montemurlo,Prato
+I-14611,DCI-PO041,I5,Castello di Javello a Montemurlo,Prato,Toscana,,Castello Di Javello A Montemurlo,Prato
+I-14612,DCI-PO042,I5,Mura di Montemurlo,Prato,Toscana,,Mura Di Montemurlo,Prato
+I-14613,DCI-PO043,I5,Torre di Reticaia a Montemurlo,Prato,Toscana,,Torre Di Reticaia A Montemurlo,Prato
+I-14614,DCI-PO044,I5,Porta della Ripa di Montemurlo,Prato,Toscana,,Porta Della Ripa Di Montemurlo,Prato
+I-14615,DCI-PO045,I5,Portaccia di Montemurlo,Prato,Toscana,,Portaccia Di Montemurlo,Prato
+I-14616,DCI-PO046,I5,Torre Colombaiotto di Montemurlo,Prato,Toscana,,Torre Colombaiotto Di Montemurlo,Prato
+I-14617,DCI-PR148,I4,Casa-Torre di Careno a Pellegrino Parmense,Parma,Emilia Romagna,,Casa-Torre Di Careno A Pellegrino Parmense,Parma
+I-14618,DCI-PU128,I6,Porta della Mandria di Fano,Pesaro-Urbino,Marche,,Porta Della Mandria Di Fano,Pesaro-Urbino
+I-14619,DCI-SI247,I5,Bastione Madonna di Siena,Siena,Toscana,,Bastione Madonna Di Siena,Siena
+I-14620,DCI-SI248,I5,Bastione San Domenico di Siena,Siena,Toscana,,Bastione San Domenico Di Siena,Siena
+I-14621,DCI-SI249,I5,Bastione San Filippo di Siena,Siena,Toscana,,Bastione San Filippo Di Siena,Siena
+I-14622,DCI-SI250,I5,Bastione Scuola di Siena,Siena,Toscana,,Bastione Scuola Di Siena,Siena
+I-14623,DCI-AN135,I6,Porta Castellana di Sirolo,Ancona,Marche,,Porta Castellana Di Sirolo,Ancona
+I-14625,DCI-PC127,I4,Casa Torre Via Villa di Mezzo di San Lorenzo a Castell'Arquato,Piacenza,Emilia Romagna,,Casa Torre Via Villa Di Mezzo Di San Lorenzo A Castell'Arquato,Piacenza
+I-14626,DCI-PC128,I4,Casa Torre Via Val di Sturla 3 di San Lorenzo a Castell'Arquato,Piacenza,Emilia Romagna,,Casa Torre Via Val Di Sturla 3 Di San Lorenzo A Castell'Arquato,Piacenza
+I-14627,DCI-PC129,I4,Casa Torre Via Val di Sturla 38 di San Lorenzo a Castell'Arquato,Piacenza,Emilia Romagna,,Casa Torre Via Val Di Sturla 38 Di San Lorenzo A Castell'Arquato,Piacenza
+I-14628,DCI-PO047,I5,Torri delle Badie di Grignano a Prato,Prato,Toscana,,Torri Delle Badie Di Grignano A Prato,Prato
+I-14629,DCI-BL036,I3,Castello di Bongaio di Lamosano a Chies D'Alpago,Belluno,Veneto,,Castello Di Bongaio Di Lamosano A Chies D'Alpago,Belluno
+I-14630,DCI-MC160,I6,Porta Cavour di Appignano,Macerata,Marche,,Porta Cavour Di Appignano,Macerata
 i-09688,DCI-TA001,I7,Castello Sant'Angelo o Aragonese di Taranto,Taranto,Puglia,,Castello Sant'Angelo O Aragonese Di Taranto,Taranto
 i-09689,DCI-TA002,I7,Castello di Mutunato a Avetrana,Taranto,Puglia,,Castello Di Mutunato A Avetrana,Taranto
 I-09690,DCI-TA003,I7,Castello Feudale o Palazzo D'Ayala di Carosino,Taranto,Puglia,,Castello Feudale O Palazzo D'Ayala Di Carosino,Taranto
@@ -49036,6 +49694,7 @@ K-01087,,K2,FORT CLINTON,"BEAR MOUNTAIN, NEW YORK",,,Fort Clinton,"Bear Mountain
 K-01088,,K2,FORT STONY POINT,"STONY POINT, NEW YORK",,,Fort Stony Point,"Stony Point, New York"
 K-01089,,K1,FORT BURNSIDE,"JAMESTOWN, RHODE ISLAND",,,Fort Burnside,"Jamestown, Rhode Island"
 K-01090,,K4,FORT PICKENS,"GULF BREEZE, FLORIDA",,,Fort Pickens,"Gulf Breeze, Florida"
+K-01091,,K4,FORT JEFFERSON,"DRY TORTUGAS NATIONAL PARK (WWFF: K-0023, POTA: US-0023), FLORIDA",,,Fort Jefferson,"Dry Tortugas National Park (Wwff: K-0023, Pota: Us-0023), Florida"
 KH2-00001,,KH2,FORT NUESTRA SENORA DE LA SOLEDAD,UMATAC,https://en.wikipedia.org/wiki/Fort_Nuestra_Senora_de_la_Soledad,"13.295043, 144.660274",Fort Nuestra Senora De La Soledad,Umatac
 KH2-00002,,KH2,FORT SANTA AGUEDA (APUGAN),HAGATNA (AGANA),https://en.wikipedia.org/wiki/Fort_Santa_Agueda,"13.473249, 144.747781",Fort Santa Agueda (Apugan),Hagatna (Agana)
 KH6-00001,,KH6,ARMSTRONG FORT,"KAAKAUKUKUI REEF, HAWAII",,,Armstrong Fort,"Kaakaukukui Reef, Hawaii"
@@ -56714,6 +57373,7 @@ ON-01783,ON-01783,ON,Chateau de la Tombe,7540 Kain (Tournai),,"50.626416, 3.3817
 ON-01784,ON-01784,ON,Chateau de la Solitude (chateau Destrieux),7540 Rimillies (Tournai),,"50.618052, 3.428696",Chateau De La Solitude (Chateau Destrieux),7540 Rimillies (Tournai)
 ON-01785,ON-01785,ON,Manoir Saint-Aubert,7542 Mont-Saint-Aubert (Tournai),,"50.643791, 3.401327",Manoir Saint-Aubert,7542 Mont-Saint-Aubert (Tournai)
 ON-01786,ON-01786,ON,Chateau de l'Espinette,7180 Seneffe,,"50.534313, 4.258578",Chateau De L'Espinette,7180 Seneffe
+ON-01789,ON-01789,ON,Chateau de Braffe,7604 Braffe (Peruwelz),,,Chateau De Braffe,7604 Braffe (Peruwelz)
 ON-01790,ON-01790,ON,Chateau Poulette,7730 Estaimbourg (Estaimpuis),,"50.675699, 3.310045",Chateau Poulette,7730 Estaimbourg (Estaimpuis)
 ON-01791,ON-01791,ON,Chateau Gevenois,7332 Sirault (Saint-Ghislain),,"50.519793, 3.769821",Chateau Gevenois,7332 Sirault (Saint-Ghislain)
 ON-01792,ON-01792,ON,Chateau de Merlin,7620 Jollain-Merlin (Brunehaut),,"50.552696, 3.402004",Chateau De Merlin,7620 Jollain-Merlin (Brunehaut)
@@ -64087,6 +64747,8 @@ SP-03919,AMJ089,SP,ODCINEK BURKARTY II,LIDZBARK WARMINSKI,,,Odcinek Burkarty Ii,
 SP-03920,AMJ090,SP,ODCINEK RODNOWO I,BARTOSZYCE,SPFF-1742,,Odcinek Rodnowo I,Bartoszyce
 SP-03921,AMJ091,SP,ODCINEK RODNOWO II,BARTOSZYCE,SPFF-1742,,Odcinek Rodnowo Ii,Bartoszyce
 SP-03922,AMJ092,SP,PUNKT OPORU WEZEWO,ORZYSZ,,,Punkt Oporu Wezewo,Orzysz
+SP-03923,AMJ091,SP,ODCINEK RODNOWO II,BARTOSZYCE,SPFF-1742,,Odcinek Rodnowo Ii,Bartoszyce
+SP-03924,AMJ092,SP,PUNKT OPORU WEZEWO,ORZYSZ,,,Punkt Oporu Wezewo,Orzysz
 SP-05001,GRB001,SP,BIEDRZYCHOWICE DOLNE,ZARY,,,Biedrzychowice Dolne,Zary
 SP-05002,GRB002,SP,BOCZOW,TORZYM,,,Boczow,Torzym
 SP-05003,GRB003,SP,BYTOM ODRZANSKI,BYTOM ODRZANSKI,,,Bytom Odrzanski,Bytom Odrzanski
@@ -66306,188 +66968,189 @@ SU-00041,,SU,WALLS OF THE PRINCE FORT,EASTERN DELTA,,,Walls Of The Prince Fort,E
 SU-00042,,SU,WAY OF HORUS COASTAL FORT,SINAI,,,Way Of Horus Coastal Fort,Sinai
 SU-00043,,SU,ZAMAN CASTLE,SINAI,,,Zaman Castle,Sinai
 SU-00044,,SU,AIN UMM DABADIB,KHARGA OASIS,http://www.touregypt.net/featurestories/dabadib.htm,,Ain Umm Dabadib,Kharga Oasis
-SV-0001,TS001,SV2,CASTLES THESSALONIKI,THESSALONIKI,CENTRAL MAKEDONIA,,Castles Thessaloniki,Thessaloniki
-SV-0002,TS002,SV2,HEPTAPYRGIO THESSALONIKI,THESSALONIKI,CENTRAL MAKEDONIA,,Heptapyrgio Thessaloniki,Thessaloniki
-SV-0003,TS003,SV2,FORTRESS VARDARI,THESSALONIKI,CENTRAL MAKEDONIA,,Fortress Vardari,Thessaloniki
-SV-0004,TS004,SV2,LEFKOS PYRGOS,THESSALONIKI,CENTRAL MAKEDONIA,,Lefkos Pyrgos,Thessaloniki
-SV-0005,TS005,SV2,BYZANTINE TOWER(Agios Vasileios),THESSALONIKI,CENTRAL MAKEDONIA,,Byzantine Tower(Agios Vasileios),Thessaloniki
-SV-0006,TS006,SV2,TOWER OF VASILIKA,THESSALONIKI,CENTRAL MAKEDONIA,,Tower Of Vasilika,Thessaloniki
-SV-0007,TS007,SV2,TOWER OF VRASNA,THESSALONIKI,CENTRAL MAKEDONIA,,Tower Of Vrasna,Thessaloniki
-SV-0008,TS008,SV2,RENTINA CASTLE,THESSALONIKI,CENTRAL MAKEDONIA,,Rentina Castle,Thessaloniki
-SV-0009,CH009,SV2,TOWER AMMOUDAS or AGIOS NIKOLAOS,CHALKIDIKI,CENTRAL MAKEDONIA,,Tower Ammoudas Or Agios Nikolaos,Chalkidiki
-SV-0010,CH010,SV2,TOWER OF GALATISTA,CHALKIDIKI,CENTRAL MAKEDONIA,,Tower Of Galatista,Chalkidiki
-SV-0011,CH011,SV2,TOWER OF ZOGRAFOU,CHALKIDIKI,CENTRAL MAKEDONIA,,Tower Of Zografou,Chalkidiki
-SV-0012,CH012,SV2,ANCIENT FORTRESS OF TORONI,CHALKIDIKI,CENTRAL MAKEDONIA,,Ancient Fortress Of Toroni,Chalkidiki
-SV-0013,CH013,SV2,TOWER OF FOKEA,CHALKIDIKI,CENTRAL MAKEDONIA,,Tower Of Fokea,Chalkidiki
-SV-0014,CH014,SV2,TOWER OF SANI,CHALKIDIKI,CENTRAL MAKEDONIA,,Tower Of Sani,Chalkidiki
-SV-0015,CH015,SV2,TOWER OF OURANOUPOLI,CHALKIDIKI,CENTRAL MAKEDONIA,,Tower Of Ouranoupoli,Chalkidiki
-SV-0016,CH016,SV2,TOWER OF KROUNA,CHALKIDIKI,CENTRAL MAKEDONIA,,Tower Of Krouna,Chalkidiki
-SV-0017,PR017,SV2,CASTLE OF PLATAMONAS,PIERIA,CENTRAL MAKEDONIA,,Castle Of Platamonas,Pieria
-SV-0018,PR018,SV2,CASTLE OF KITROS (Pydna),PIERIA,CENTRAL MAKEDONIA,,Castle Of Kitros (Pydna),Pieria
-SV-0019,KL019,SV2,GYNAIKOCASTRO CASTLE,KILKIS,CENTRAL MAKEDONIA,,Gynaikocastro Castle,Kilkis
-SV-0020,VR020,SV2,WALL OF VEROIA,VEROIA,WEST MAKEDONIA,,Wall Of Veroia,Veroia
-SV-0021,KZ021,SV2,CASTLE OF SERVIA,KOZANI,WEST MAKEDONIA,,Castle Of Servia,Kozani
-SV-0022,SR022,SV7,SIDIROKASTRO CASTLE,SERRES,EAST MAKEDONIA-THRACE,,Sidirokastro Castle,Serres
-SV-0023,SR023,SV7,TOWER OF AGISTRO,SERRES,EAST MAKEDONIA-THRACE,,Tower Of Agistro,Serres
-SV-0024,KV024,SV7,FORTRESS OF KAVALA,KAVALA,EAST MAKEDONIA-THRACE,,Fortress Of Kavala,Kavala
-SV-0025,KV025,SV7,TOWER OF YPERKALOS,KAVALA,EAST MAKEDONIA-THRACE,,Tower Of Yperkalos,Kavala
-SV-0026,DR026,SV7,BYZANTINE WALLS OF DRAMA,DRAMA,EAST MAKEDONIA-THRACE,,Byzantine Walls Of Drama,Drama
-SV-0027,KM027,SV7,BYZANTINE WALLS OF KOMOTINI,KOMOTINI,EAST MAKEDONIA-THRACE,,Byzantine Walls Of Komotini,Komotini
-SV-0028,RP028,SV7,CASTLE OF PERITHEORION,KOMOTINI,EAST MAKEDONIA-THRACE,,Castle Of Peritheorion,Komotini
-SV-0029,DD029,SV7,PYTHION CASTLE,EVROS,EAST MAKEDONIA-THRACE,,Pythion Castle,Evros
-SV-0030,DD030,SV7,DIDIMOTEICHO CASTLE,DIDIMOTEICHO,EAST MAKEDONIA-THRACE,,Didimoteicho Castle,Didimoteicho
-SV-0031,NP031,SV1,CASTLE OF NAFPAKTOS,AITOLOAKARNANIA,WEST GREECE,,Castle Of Nafpaktos,Aitoloakarnania
-SV-0032,AR032,SV1,FORTRESS OF ANTIRIO,AITOLOAKARNANIA,WEST GREECE,,Fortress Of Antirio,Aitoloakarnania
-SV-0033,MS033,SV1,FORT OF MESOLOGI,MESOLOGI,WEST GREECE,,Fort Of Mesologi,Mesologi
-SV-0034,AC034,SV3,RIO CASTLE-FORTRESS,ACHAEA,PELOPONNESE,,Rio Castle-Fortress,Achaea
-SV-0035,PT035,SV3,CASTLE OF PATRA,PATRA,PELOPONNESE,,Castle Of Patra,Patra
-SV-0036,KL036,SV3,TOWER OF PETIMZAS,KALAVRITA,PELOPONNESE,,Tower Of Petimzas,Kalavrita
-SV-0037,ZR037,SV3,TOWER OF AGIA TRIADA,ZAROUCHLA,PELOPONNESE,,Tower Of Agia Triada,Zarouchla
-SV-0038,MN038,SV3,MONEMVASIA CASTLE,MONENVASIA,PELOPONNESE,,Monemvasia Castle,Monenvasia
-SV-0039,KF039,SV3,KELEFA CASTLE,KELEFA,PELOPONNESE,,Kelefa Castle,Kelefa
-SV-0040,MN040,SV3,GRIGORAKIDES CASTLE,MANI,PELOPONNESE,,Grigorakides Castle,Mani
-SV-0041,MN041,SV3,TOWER OF PANTELEAKOS,MANI,PELOPONNESE,,Tower Of Panteleakos,Mani
-SV-0042,MN042,SV3,TOWER OF TZANETAKIS,MANI,PELOPONNESE,,Tower Of Tzanetakis,Mani
-SV-0043,MN043,SV3,CASTLE OF GOULADES,MANI,PELOPONNESE,,Castle Of Goulades,Mani
-SV-0044,MN044,SV3,TOWER OF KOSONAKOS,MANI,PELOPONNESE,,Tower Of Kosonakos,Mani
-SV-0045,LC045,SV3,TOWER OF ELEA,LAKONIA,PELOPONNESE,,Tower Of Elea,Lakonia
-SV-0046,VL046,SV3,FORTRESS OF VALTAKI,GYTHIO,PELOPONNESE,,Fortress Of Valtaki,Gythio
-SV-0047,LC047,SV3,TOWER OF SKLAVOUNAKOS,LAKONIA,PELOPONNESE,,Tower Of Sklavounakos,Lakonia
-SV-0048,LC048,SV3,TOWER OF LAGOUDIS,LAKONIA,PELOPONNESE,,Tower Of Lagoudis,Lakonia
-SV-0049,MN046,SV3,CASTLE OF LOUKADIKA,MANI,PELOPONNESE,,Castle Of Loukadika,Mani
-SV-0050,MN050,SV3,TOWER OF TSIKOURIOS,MANI,PELOPONNESE,,Tower Of Tsikourios,Mani
-SV-0051,AC051,SV3,TOWER OF MATZOUROGIANNIS,ARCADIA,PELOPONNESE,,Tower Of Matzourogiannis,Arcadia
-SV-0052,AC052,SV3,TOWER OF TRIKALITIS,ARCADIA,PELOPONNESE,,Tower Of Trikalitis,Arcadia
-SV-0053,AC053,SV3,TOWER OF CHIONIS,ARCADIA,PELOPONNESE,,Tower Of Chionis,Arcadia
-SV-0054,AC054,SV3,TOWER OF EVAGELISTRIA,ARCADIA,PELOPONNESE,,Tower Of Evagelistria,Arcadia
-SV-0055,KR055,SV3,AKROKORINTHOS CASTLE,KORINTHOS,PELOPONNESE,,Akrokorinthos Castle,Korinthos
-SV-0056,NF056,SV3,CASTLE OF PALAMIDI,NAFPLIO,PELOPONNESE,,Castle Of Palamidi,Nafplio
-SV-0057,NF057,SV3,CASTLE OF BOURTZI,NAFPLIO,PELOPONNESE,,Castle Of Bourtzi,Nafplio
-SV-0058,NF058,SV3,AKRONAFPLIA FORTRESS,NAFPLIO,PELOPONNESE,,Akronafplia Fortress,Nafplio
-SV-0059,NF059,SV3,TOWER OF AGIOS ANDRIANOS,NAFPLIO,PELOPONNESE,,Tower Of Agios Andrianos,Nafplio
-SV-0060,AG060,SV3,ANCIENT CASTLE OF ARGOS,ARGOS,PELOPONNESE,,Ancient Castle Of Argos,Argos
-SV-0061,MT061,SV3,CASTLE OF METHONI,METHONI,PELOPONNESE,,Castle Of Methoni,Methoni
-SV-0062,NV062,SV3,CASTLE OF NAVARINO,PYLOS,PELOPONNESE,,Castle Of Navarino,Pylos
-SV-0063,KR063,SV3,CASTLE OF KORONI,KORONI,PELOPONNESE,,Castle Of Koroni,Koroni
-SV-0064,KD064,SV3,TOWER OF MOURTZINOS,OLD KARDAMILI,PELOPONNESE,,Tower Of Mourtzinos,Old Kardamili
-SV-0065,AD065,SV3,CASTLE OF ANDROUSA,ANDROUSA,PELOPONNESE,,Castle Of Androusa,Androusa
-SV-0066,AD066,SV3,TOWER OF CAPETAN CHRISTEAS,MANI,PELOPONNESE,,Tower Of Capetan Christeas,Mani
-SV-0067,LG067,SV3,WAR TOWER OF KAPITSINOS,LAGADA,PELOPONNESE,,War Tower Of Kapitsinos,Lagada
-SV-0068,MT068,SV3,CASTLE OF FAVIEROS,METHANA,PELOPONNESE,,Castle Of Favieros,Methana
-SV-0069,PR069,SV6,CASTLE OF PANTOKRATOR,PREVEZA,EPEIRUS,,Castle Of Pantokrator,Preveza
-SV-0070,PG070,SV6,CASTLE OF PARGA,PARGA,EPEIRUS,,Castle Of Parga,Parga
-SV-0071,AN071,SV6,CASTLE OF ANTHOUSA,PARGA,EPEIRUS,,Castle Of Anthousa,Parga
-SV-0072,PP072,SV6,CASTLE PENTE PIGADIA,PREVEZA,EPEIRUS,,Castle Pente Pigadia,Preveza
-SV-0073,PR073,SV6,FORTRESS OF AGIOS ANDREAS,PREVEZA,EPEIRUS,,Fortress Of Agios Andreas,Preveza
-SV-0074,PG074,SV6,FORTRESS OF PANAGIA,PARGA,EPEIRUS,,Fortress Of Panagia,Parga
-SV-0075,PR075,SV6,FORTRESS OF AGIOS GEORGIOS,PREVEZA,EPEIRUS,,Fortress Of Agios Georgios,Preveza
-SV-0076,AR076,SV6,CASTLE OF ARTA,ARTA,EPEIRUS,,Castle Of Arta,Arta
-SV-0077,AR077,SV6,CLOCK TOWER OF ARTA,ARTA,EPEIRUS,,Clock Tower Of Arta,Arta
-SV-0078,AR078,SV6,CASTLE OF KORONISIA,ARTA,EPEIRUS,,Castle Of Koronisia,Arta
-SV-0079,PM079,SV6,TOWER OF KOULIA,THESPROTIA,EPEIRUS,,Tower Of Koulia,Thesprotia
-SV-0080,IO080,SV6,FORTRESS OF LITHARITSIA,IOANNINA,EPEIRUS,,Fortress Of Litharitsia,Ioannina
-SV-0081,KN081,SV6,TOWER OF KOULIA,IOANNINA,EPEIRUS,,Tower Of Koulia,Ioannina
-SV-0082,IO082,SV6,CASTLE OF IOANNINA,IOANNINA,EPEIRUS,,Castle Of Ioannina,Ioannina
-SV-0083,ZK083,SV8,FORTRESS OF ZAKYNTHO,ZAKYNTHO,IONIAN SEA,,Fortress Of Zakyntho,Zakyntho
-SV-0084,LF084,SV8,CASTLE OF AGIA MAVRA,LEFKADA,IONIAN SEA,,Castle Of Agia Mavra,Lefkada
-SV-0085,KF085,SV8,CASTLE OF KEFALONIA,KEFALONIA,IONIAN SEA,,Castle Of Kefalonia,Kefalonia
-SV-0086,KR086,SV8,ANGELOKASTRO CASTLE,KERKYRA,IONIAN SEA,,Angelokastro Castle,Kerkyra
-SV-0087,KR087,SV8,OLD FORTRESS OF CORFU,KERKYRA,IONIAN SEA,,Old Fortress Of Corfu,Kerkyra
-SV-0088,KR088,SV8,NEW FORTRESS OF CORFU,KERKYRA,IONIAN SEA,,New Fortress Of Corfu,Kerkyra
-SV-0089,KR089,SV8,CASTLE OF GARDIKI,KERKYRA,IONIAN SEA,,Castle Of Gardiki,Kerkyra
-SV-0090,KR090,SV8,FORTRESS OF KASSIOPI,KERKYRA,IONIAN SEA,,Fortress Of Kassiopi,Kerkyra
-SV-0091,PX091,SV8,CASTLE OF AGIOS NIKOLAOS OF GAIOS,PAXOI ISLAND,IONIAN SEA,,Castle Of Agios Nikolaos Of Gaios,Paxoi Island
-SV-0092,AG088,SV4,TOWER OF AGIOI ANARGYROI,LARISSA,THESSALIA,,Tower Of Agioi Anargyroi,Larissa
-SV-0093,LR089,SV4,FORTRESS OF LARISSA,LARISSA,THESSALIA,,Fortress Of Larissa,Larissa
-SV-0094,VL090,SV4,CASTLE OF VELIKA,LARISSA,THESSALIA,,Castle Of Velika,Larissa
-SV-0095,TK091,SV4,CASTLE OF TRIKALA,TRIKALA,THESSALIA,,Castle Of Trikala,Trikala
-SV-0096,TK092,SV4,FORTRESS OF GRIZANO,TRIKALA,THESSALIA,,Fortress Of Grizano,Trikala
-SV-0097,MG093,SV4,TOWER OF KOKOSLIS,MAGNESIA,THESSALIA,,Tower Of Kokoslis,Magnesia
-SV-0098,KR094,SV4,CASTLE OF FANARI,KARDITSA,THESSALIA,,Castle Of Fanari,Karditsa
-SV-0099,FT099,SV1,CASTLE OF MENDENITSA,FTHIOTIDA,CENTRAL GREECE,,Castle Of Mendenitsa,Fthiotida
-SV-0100,LM100,SV1,CASTLE OF LAMIA,FTHIOTIDA,CENTRAL GREECE,,Castle Of Lamia,Fthiotida
-SV-0101,DM101,SV1,CASTLE OF DOMOKOS,FTHIOTIDA,CENTRAL GREECE,,Castle Of Domokos,Fthiotida
-SV-0102,LV102,SV1,CASTLE OF LIVADIA,VEOTIA,CENTRAL GREECE,,Castle Of Livadia,Veotia
-SV-0103,VO103,SV1,CASTLE OF KARAISKAKIS,VEOTIA,CENTRAL GREECE,,Castle Of Karaiskakis,Veotia
-SV-0104,CK104,SV8,KANETHOS FORTRESS,CHALKIDA,CENTRAL GREECE,,Kanethos Fortress,Chalkida
-SV-0105,KR105,SV8,FORTRESS OF KARYSTOS,EVIA,CENTRAL GREECE,,Fortress Of Karystos,Evia
-SV-0106,CK106,SV8,TOWER OF VASILIKO,CHALKIDA,CENTRAL GREECE,,Tower Of Vasiliko,Chalkida
-SV-0107,AN107,SV8,TOWER OF AVLONARI,EVIA,CENTRAL GREECE,,Tower Of Avlonari,Evia
-SV-0108,KR108,SV8,CASTLE OF BOURTZI,EVIA,CENTRAL GREECE,,Castle Of Bourtzi,Evia
-SV-0109,PL109,SV8,TOWER OF POLITIKA,EVIA,CENTRAL GREECE,,Tower Of Politika,Evia
-SV-0110,MT110,SV8,TWO TOWERS OF MYTIKAS,EVIA,CENTRAL GREECE,,Two Towers Of Mytikas,Evia
-SV-0111,GN111,SV8,TOWER OF GYMNO,EVIA,CENTRAL GREECE,,Tower Of Gymno,Evia
-SV-0112,TC112,SV8,TOWER OF TRACHILI,EVIA,CENTRAL GREECE,,Tower Of Trachili,Evia
-SV-0113,RV113,SV8,TOWER OF ROVIES,EVIA,CENTRAL GREECE,,Tower Of Rovies,Evia
-SV-0114,KT114,SV8,CASTLE OF KAPSALI,KYTHIRA,PIRAEUS & ISLANDS,,Castle Of Kapsali,Kythira
-SV-0115,KT115,SV8,CASTLE OF AVLEMON,KYTHIRA,PIRAEUS & ISLANDS,,Castle Of Avlemon,Kythira
-SV-0116,AG116,SV8,TOWER OF MARCELLOS,AIGINA,PIRAEUS & ISLANDS,,Tower Of Marcellos,Aigina
-SV-0117,AT117,SV1,ANCIENT FORTRESS OF AIGOSTHENA,WEST ATTIKA,ATHENS,,Ancient Fortress Of Aigosthena,West Attika
-SV-0118,MG118,SV1,CASTLE OF AGIA TRIADA,WEST ATTIKA,ATHENS,,Castle Of Agia Triada,West Attika
-SV-0119,VT119,SV1,ROUND TOWER OF VATHYCHORI,WEST ATTIKA,ATHENS,,Round Tower Of Vathychori,West Attika
-SV-0120,VT120,SV1,SQUARE TOWER OF VATHYCHORI,WEST ATTIKA,ATHENS,,Square Tower Of Vathychori,West Attika
-SV-0121,PL121,SV1,TOWER OF LEVIDIS HILL,EAST ATTIKA,ATHENS,,Tower Of Levidis Hill,East Attika
-SV-0122,ON122,SV1,TOWER OF OINOE,EAST ATTIKA,ATHENS,,Tower Of Oinoe,East Attika
-SV-0123,LD123,SV1,TOWER OF LIADA,EAST ATTIKA,ATHENS,,Tower Of Liada,East Attika
-SV-0124,VR124,SV1,TOWER OF VRAVRONA,EAST ATTIKA,ATHENS,,Tower Of Vravrona,East Attika
-SV-0125,CH125,SV8,CASTLE OF CHIOS,CENTRAL AEGEAN,CHIOS,,Castle Of Chios,Central Aegean
-SV-0126,CH126,SV8,CASTLE OF VOLISSOS,CENTRAL AEGEAN,CHIOS,,Castle Of Volissos,Central Aegean
-SV-0127,VL127,SV8,TOWER OF PITYOUS,CENTRAL AEGEAN,CHIOS,,Tower Of Pityous,Central Aegean
-SV-0128,PT128,SV8,FORTRESS OF MESTA,CENTRAL AEGEAN,CHIOS,,Fortress Of Mesta,Central Aegean
-SV-0129,MT129,SV8,CASTLE OF MYTILINI,CENTRAL AEGEAN,MYTILINI,,Castle Of Mytilini,Central Aegean
-SV-0130,MT130,SV8,CASTLE OF MYTHIMNA,CENTRAL AEGEAN,MYTILINI,,Castle Of Mythimna,Central Aegean
-SV-0131,SG131,SV8,CASTLE OF SIGRI,CENTRAL AEGEAN,MYTILINI,,Castle Of Sigri,Central Aegean
-SV-0132,AB132,SV8,TOWER OF AMBELIKO,CENTRAL AEGEAN,MYTILINI,,Tower Of Ambeliko,Central Aegean
+SV-00001,TS001,SV2,CASTLES THESSALONIKI,THESSALONIKI,CENTRAL MAKEDONIA,,Castles Thessaloniki,Thessaloniki
+SV-00002,TS002,SV2,HEPTAPYRGIO THESSALONIKI,THESSALONIKI,CENTRAL MAKEDONIA,,Heptapyrgio Thessaloniki,Thessaloniki
+SV-00003,TS003,SV2,FORTRESS VARDARI,THESSALONIKI,CENTRAL MAKEDONIA,,Fortress Vardari,Thessaloniki
+SV-00004,TS004,SV2,LEFKOS PYRGOS,THESSALONIKI,CENTRAL MAKEDONIA,,Lefkos Pyrgos,Thessaloniki
+SV-00005,TS005,SV2,BYZANTINE TOWER(Agios Vasileios),THESSALONIKI,CENTRAL MAKEDONIA,,Byzantine Tower(Agios Vasileios),Thessaloniki
+SV-00006,TS006,SV2,TOWER OF VASILIKA,THESSALONIKI,CENTRAL MAKEDONIA,,Tower Of Vasilika,Thessaloniki
+SV-00007,TS007,SV2,TOWER OF VRASNA,THESSALONIKI,CENTRAL MAKEDONIA,,Tower Of Vrasna,Thessaloniki
+SV-00008,TS008,SV2,RENTINA CASTLE,THESSALONIKI,CENTRAL MAKEDONIA,,Rentina Castle,Thessaloniki
+SV-00009,CH009,SV2,TOWER AMMOUDAS or AGIOS NIKOLAOS,CHALKIDIKI,CENTRAL MAKEDONIA,,Tower Ammoudas Or Agios Nikolaos,Chalkidiki
+SV-00010,CH010,SV2,TOWER OF GALATISTA,CHALKIDIKI,CENTRAL MAKEDONIA,,Tower Of Galatista,Chalkidiki
+SV-00011,CH011,SV2,TOWER OF ZOGRAFOU,CHALKIDIKI,CENTRAL MAKEDONIA,,Tower Of Zografou,Chalkidiki
+SV-00012,CH012,SV2,ANCIENT FORTRESS OF TORONI,CHALKIDIKI,CENTRAL MAKEDONIA,,Ancient Fortress Of Toroni,Chalkidiki
+SV-00013,CH013,SV2,TOWER OF FOKEA,CHALKIDIKI,CENTRAL MAKEDONIA,,Tower Of Fokea,Chalkidiki
+SV-00014,CH014,SV2,TOWER OF SANI,CHALKIDIKI,CENTRAL MAKEDONIA,,Tower Of Sani,Chalkidiki
+SV-00015,CH015,SV2,TOWER OF OURANOUPOLI,CHALKIDIKI,CENTRAL MAKEDONIA,,Tower Of Ouranoupoli,Chalkidiki
+SV-00016,CH016,SV2,TOWER OF KROUNA,CHALKIDIKI,CENTRAL MAKEDONIA,,Tower Of Krouna,Chalkidiki
+SV-00017,PR017,SV2,CASTLE OF PLATAMONAS,PIERIA,CENTRAL MAKEDONIA,,Castle Of Platamonas,Pieria
+SV-00018,PR018,SV2,CASTLE OF KITROS (Pydna),PIERIA,CENTRAL MAKEDONIA,,Castle Of Kitros (Pydna),Pieria
+SV-00019,KL019,SV2,GYNAIKOCASTRO CASTLE,KILKIS,CENTRAL MAKEDONIA,,Gynaikocastro Castle,Kilkis
+SV-00020,VR020,SV2,WALL OF VEROIA,VEROIA,WEST MAKEDONIA,,Wall Of Veroia,Veroia
+SV-00021,KZ021,SV2,CASTLE OF SERVIA,KOZANI,WEST MAKEDONIA,,Castle Of Servia,Kozani
+SV-00022,SR022,SV7,SIDIROKASTRO CASTLE,SERRES,EAST MAKEDONIA-THRACE,,Sidirokastro Castle,Serres
+SV-00023,SR023,SV7,TOWER OF AGISTRO,SERRES,EAST MAKEDONIA-THRACE,,Tower Of Agistro,Serres
+SV-00024,KV024,SV7,FORTRESS OF KAVALA,KAVALA,EAST MAKEDONIA-THRACE,,Fortress Of Kavala,Kavala
+SV-00025,KV025,SV7,TOWER OF YPERKALOS,KAVALA,EAST MAKEDONIA-THRACE,,Tower Of Yperkalos,Kavala
+SV-00026,DR026,SV7,BYZANTINE WALLS OF DRAMA,DRAMA,EAST MAKEDONIA-THRACE,,Byzantine Walls Of Drama,Drama
+SV-00027,KM027,SV7,BYZANTINE WALLS OF KOMOTINI,KOMOTINI,EAST MAKEDONIA-THRACE,,Byzantine Walls Of Komotini,Komotini
+SV-00028,RP028,SV7,CASTLE OF PERITHEORION,KOMOTINI,EAST MAKEDONIA-THRACE,,Castle Of Peritheorion,Komotini
+SV-00029,DD029,SV7,PYTHION CASTLE,EVROS,EAST MAKEDONIA-THRACE,,Pythion Castle,Evros
+SV-00030,DD030,SV7,DIDIMOTEICHO CASTLE,DIDIMOTEICHO,EAST MAKEDONIA-THRACE,,Didimoteicho Castle,Didimoteicho
+SV-00031,NP031,SV1,CASTLE OF NAFPAKTOS,AITOLOAKARNANIA,WEST GREECE,,Castle Of Nafpaktos,Aitoloakarnania
+SV-00032,AR032,SV1,FORTRESS OF ANTIRIO,AITOLOAKARNANIA,WEST GREECE,,Fortress Of Antirio,Aitoloakarnania
+SV-00033,MS033,SV1,FORT OF MESOLOGI,MESOLOGI,WEST GREECE,,Fort Of Mesologi,Mesologi
+SV-00034,AC034,SV3,RIO CASTLE-FORTRESS,ACHAEA,PELOPONNESE,,Rio Castle-Fortress,Achaea
+SV-00035,PT035,SV3,CASTLE OF PATRA,PATRA,PELOPONNESE,,Castle Of Patra,Patra
+SV-00036,KL036,SV3,TOWER OF PETIMZAS,KALAVRITA,PELOPONNESE,,Tower Of Petimzas,Kalavrita
+SV-00037,ZR037,SV3,TOWER OF AGIA TRIADA,ZAROUCHLA,PELOPONNESE,,Tower Of Agia Triada,Zarouchla
+SV-00038,MN038,SV3,MONEMVASIA CASTLE,MONENVASIA,PELOPONNESE,,Monemvasia Castle,Monenvasia
+SV-00039,KF039,SV3,KELEFA CASTLE,KELEFA,PELOPONNESE,,Kelefa Castle,Kelefa
+SV-00040,MN040,SV3,GRIGORAKIDES CASTLE,MANI,PELOPONNESE,,Grigorakides Castle,Mani
+SV-00041,MN041,SV3,TOWER OF PANTELEAKOS,MANI,PELOPONNESE,,Tower Of Panteleakos,Mani
+SV-00042,MN042,SV3,TOWER OF TZANETAKIS,MANI,PELOPONNESE,,Tower Of Tzanetakis,Mani
+SV-00043,MN043,SV3,CASTLE OF GOULADES,MANI,PELOPONNESE,,Castle Of Goulades,Mani
+SV-00044,MN044,SV3,TOWER OF KOSONAKOS,MANI,PELOPONNESE,,Tower Of Kosonakos,Mani
+SV-00045,LC045,SV3,TOWER OF ELEA,LAKONIA,PELOPONNESE,,Tower Of Elea,Lakonia
+SV-00046,VL046,SV3,FORTRESS OF VALTAKI,GYTHIO,PELOPONNESE,,Fortress Of Valtaki,Gythio
+SV-00047,LC047,SV3,TOWER OF SKLAVOUNAKOS,LAKONIA,PELOPONNESE,,Tower Of Sklavounakos,Lakonia
+SV-00048,LC048,SV3,TOWER OF LAGOUDIS,LAKONIA,PELOPONNESE,,Tower Of Lagoudis,Lakonia
+SV-00049,MN046,SV3,CASTLE OF LOUKADIKA,MANI,PELOPONNESE,,Castle Of Loukadika,Mani
+SV-00050,MN050,SV3,TOWER OF TSIKOURIOS,MANI,PELOPONNESE,,Tower Of Tsikourios,Mani
+SV-00051,AC051,SV3,TOWER OF MATZOUROGIANNIS,ARCADIA,PELOPONNESE,,Tower Of Matzourogiannis,Arcadia
+SV-00052,AC052,SV3,TOWER OF TRIKALITIS,ARCADIA,PELOPONNESE,,Tower Of Trikalitis,Arcadia
+SV-00053,AC053,SV3,TOWER OF CHIONIS,ARCADIA,PELOPONNESE,,Tower Of Chionis,Arcadia
+SV-00054,AC054,SV3,TOWER OF EVAGELISTRIA,ARCADIA,PELOPONNESE,,Tower Of Evagelistria,Arcadia
+SV-00055,KR055,SV3,AKROKORINTHOS CASTLE,KORINTHOS,PELOPONNESE,,Akrokorinthos Castle,Korinthos
+SV-00056,NF056,SV3,CASTLE OF PALAMIDI,NAFPLIO,PELOPONNESE,,Castle Of Palamidi,Nafplio
+SV-00057,NF057,SV3,CASTLE OF BOURTZI,NAFPLIO,PELOPONNESE,,Castle Of Bourtzi,Nafplio
+SV-00058,NF058,SV3,AKRONAFPLIA FORTRESS,NAFPLIO,PELOPONNESE,,Akronafplia Fortress,Nafplio
+SV-00059,NF059,SV3,TOWER OF AGIOS ANDRIANOS,NAFPLIO,PELOPONNESE,,Tower Of Agios Andrianos,Nafplio
+SV-00060,AG060,SV3,ANCIENT CASTLE OF ARGOS,ARGOS,PELOPONNESE,,Ancient Castle Of Argos,Argos
+SV-00061,MT061,SV3,CASTLE OF METHONI,METHONI,PELOPONNESE,,Castle Of Methoni,Methoni
+SV-00062,NV062,SV3,CASTLE OF NAVARINO,PYLOS,PELOPONNESE,,Castle Of Navarino,Pylos
+SV-00063,KR063,SV3,CASTLE OF KORONI,KORONI,PELOPONNESE,,Castle Of Koroni,Koroni
+SV-00064,KD064,SV3,TOWER OF MOURTZINOS,OLD KARDAMILI,PELOPONNESE,,Tower Of Mourtzinos,Old Kardamili
+SV-00065,AD065,SV3,CASTLE OF ANDROUSA,ANDROUSA,PELOPONNESE,,Castle Of Androusa,Androusa
+SV-00066,AD066,SV3,TOWER OF CAPETAN CHRISTEAS,MANI,PELOPONNESE,,Tower Of Capetan Christeas,Mani
+SV-00067,LG067,SV3,WAR TOWER OF KAPITSINOS,LAGADA,PELOPONNESE,,War Tower Of Kapitsinos,Lagada
+SV-00068,MT068,SV3,CASTLE OF FAVIEROS,METHANA,PELOPONNESE,,Castle Of Favieros,Methana
+SV-00069,PR069,SV6,CASTLE OF PANTOKRATOR,PREVEZA,EPEIRUS,,Castle Of Pantokrator,Preveza
+SV-00070,PG070,SV6,CASTLE OF PARGA,PARGA,EPEIRUS,,Castle Of Parga,Parga
+SV-00071,AN071,SV6,CASTLE OF ANTHOUSA,PARGA,EPEIRUS,,Castle Of Anthousa,Parga
+SV-00072,PP072,SV6,CASTLE PENTE PIGADIA,PREVEZA,EPEIRUS,,Castle Pente Pigadia,Preveza
+SV-00073,PR073,SV6,FORTRESS OF AGIOS ANDREAS,PREVEZA,EPEIRUS,,Fortress Of Agios Andreas,Preveza
+SV-00074,PG074,SV6,FORTRESS OF PANAGIA,PARGA,EPEIRUS,,Fortress Of Panagia,Parga
+SV-00075,PR075,SV6,FORTRESS OF AGIOS GEORGIOS,PREVEZA,EPEIRUS,,Fortress Of Agios Georgios,Preveza
+SV-00076,AR076,SV6,CASTLE OF ARTA,ARTA,EPEIRUS,,Castle Of Arta,Arta
+SV-00077,AR077,SV6,CLOCK TOWER OF ARTA,ARTA,EPEIRUS,,Clock Tower Of Arta,Arta
+SV-00078,AR078,SV6,CASTLE OF KORONISIA,ARTA,EPEIRUS,,Castle Of Koronisia,Arta
+SV-00079,PM079,SV6,TOWER OF KOULIA,THESPROTIA,EPEIRUS,,Tower Of Koulia,Thesprotia
+SV-00080,IO080,SV6,FORTRESS OF LITHARITSIA,IOANNINA,EPEIRUS,,Fortress Of Litharitsia,Ioannina
+SV-00081,KN081,SV6,TOWER OF KOULIA,IOANNINA,EPEIRUS,,Tower Of Koulia,Ioannina
+SV-00082,IO082,SV6,CASTLE OF IOANNINA,IOANNINA,EPEIRUS,,Castle Of Ioannina,Ioannina
+SV-00083,ZK083,SV8,FORTRESS OF ZAKYNTHO,ZAKYNTHO,IONIAN SEA,,Fortress Of Zakyntho,Zakyntho
+SV-00084,LF084,SV8,CASTLE OF AGIA MAVRA,LEFKADA,IONIAN SEA,,Castle Of Agia Mavra,Lefkada
+SV-00085,KF085,SV8,CASTLE OF KEFALONIA,KEFALONIA,IONIAN SEA,,Castle Of Kefalonia,Kefalonia
+SV-00086,KR086,SV8,ANGELOKASTRO CASTLE,KERKYRA,IONIAN SEA,,Angelokastro Castle,Kerkyra
+SV-00087,KR087,SV8,OLD FORTRESS OF CORFU,KERKYRA,IONIAN SEA,,Old Fortress Of Corfu,Kerkyra
+SV-00088,KR088,SV8,NEW FORTRESS OF CORFU,KERKYRA,IONIAN SEA,,New Fortress Of Corfu,Kerkyra
+SV-00089,KR089,SV8,CASTLE OF GARDIKI,KERKYRA,IONIAN SEA,,Castle Of Gardiki,Kerkyra
+SV-00090,KR090,SV8,FORTRESS OF KASSIOPI,KERKYRA,IONIAN SEA,,Fortress Of Kassiopi,Kerkyra
+SV-00091,PX091,SV8,CASTLE OF AGIOS NIKOLAOS OF GAIOS,PAXOI ISLAND,IONIAN SEA,,Castle Of Agios Nikolaos Of Gaios,Paxoi Island
+SV-00092,AG088,SV4,TOWER OF AGIOI ANARGYROI,LARISSA,THESSALIA,,Tower Of Agioi Anargyroi,Larissa
+SV-00093,LR089,SV4,FORTRESS OF LARISSA,LARISSA,THESSALIA,,Fortress Of Larissa,Larissa
+SV-00094,VL090,SV4,CASTLE OF VELIKA,LARISSA,THESSALIA,,Castle Of Velika,Larissa
+SV-00095,TK091,SV4,CASTLE OF TRIKALA,TRIKALA,THESSALIA,,Castle Of Trikala,Trikala
+SV-00096,TK092,SV4,FORTRESS OF GRIZANO,TRIKALA,THESSALIA,,Fortress Of Grizano,Trikala
+SV-00097,MG093,SV4,TOWER OF KOKOSLIS,MAGNESIA,THESSALIA,,Tower Of Kokoslis,Magnesia
+SV-00098,KR094,SV4,CASTLE OF FANARI,KARDITSA,THESSALIA,,Castle Of Fanari,Karditsa
+SV-00099,FT099,SV1,CASTLE OF MENDENITSA,FTHIOTIDA,CENTRAL GREECE,,Castle Of Mendenitsa,Fthiotida
+SV-00100,LM100,SV1,CASTLE OF LAMIA,FTHIOTIDA,CENTRAL GREECE,,Castle Of Lamia,Fthiotida
+SV-00101,DM101,SV1,CASTLE OF DOMOKOS,FTHIOTIDA,CENTRAL GREECE,,Castle Of Domokos,Fthiotida
+SV-00102,LV102,SV1,CASTLE OF LIVADIA,VEOTIA,CENTRAL GREECE,,Castle Of Livadia,Veotia
+SV-00103,VO103,SV1,CASTLE OF KARAISKAKIS,VEOTIA,CENTRAL GREECE,,Castle Of Karaiskakis,Veotia
+SV-00104,CK104,SV8,KANETHOS FORTRESS,CHALKIDA,CENTRAL GREECE,,Kanethos Fortress,Chalkida
+SV-00105,KR105,SV8,FORTRESS OF KARYSTOS,EVIA,CENTRAL GREECE,,Fortress Of Karystos,Evia
+SV-00106,CK106,SV8,TOWER OF VASILIKO,CHALKIDA,CENTRAL GREECE,,Tower Of Vasiliko,Chalkida
+SV-00107,AN107,SV8,TOWER OF AVLONARI,EVIA,CENTRAL GREECE,,Tower Of Avlonari,Evia
+SV-00108,KR108,SV8,CASTLE OF BOURTZI,EVIA,CENTRAL GREECE,,Castle Of Bourtzi,Evia
+SV-00109,PL109,SV8,TOWER OF POLITIKA,EVIA,CENTRAL GREECE,,Tower Of Politika,Evia
+SV-00110,MT110,SV8,TWO TOWERS OF MYTIKAS,EVIA,CENTRAL GREECE,,Two Towers Of Mytikas,Evia
+SV-00111,GN111,SV8,TOWER OF GYMNO,EVIA,CENTRAL GREECE,,Tower Of Gymno,Evia
+SV-00112,TC112,SV8,TOWER OF TRACHILI,EVIA,CENTRAL GREECE,,Tower Of Trachili,Evia
+SV-00113,RV113,SV8,TOWER OF ROVIES,EVIA,CENTRAL GREECE,,Tower Of Rovies,Evia
+SV-00114,KT114,SV8,CASTLE OF KAPSALI,KYTHIRA,PIRAEUS & ISLANDS,,Castle Of Kapsali,Kythira
+SV-00115,KT115,SV8,CASTLE OF AVLEMON,KYTHIRA,PIRAEUS & ISLANDS,,Castle Of Avlemon,Kythira
+SV-00116,AG116,SV8,TOWER OF MARCELLOS,AIGINA,PIRAEUS & ISLANDS,,Tower Of Marcellos,Aigina
+SV-00117,AT117,SV1,ANCIENT FORTRESS OF AIGOSTHENA,WEST ATTIKA,ATHENS,,Ancient Fortress Of Aigosthena,West Attika
+SV-00118,MG118,SV1,CASTLE OF AGIA TRIADA,WEST ATTIKA,ATHENS,,Castle Of Agia Triada,West Attika
+SV-00119,VT119,SV1,ROUND TOWER OF VATHYCHORI,WEST ATTIKA,ATHENS,,Round Tower Of Vathychori,West Attika
+SV-00120,VT120,SV1,SQUARE TOWER OF VATHYCHORI,WEST ATTIKA,ATHENS,,Square Tower Of Vathychori,West Attika
+SV-00121,PL121,SV1,TOWER OF LEVIDIS HILL,EAST ATTIKA,ATHENS,,Tower Of Levidis Hill,East Attika
+SV-00122,ON122,SV1,TOWER OF OINOE,EAST ATTIKA,ATHENS,,Tower Of Oinoe,East Attika
+SV-00123,LD123,SV1,TOWER OF LIADA,EAST ATTIKA,ATHENS,,Tower Of Liada,East Attika
+SV-00124,VR124,SV1,TOWER OF VRAVRONA,EAST ATTIKA,ATHENS,,Tower Of Vravrona,East Attika
+SV-00125,CH125,SV8,CASTLE OF CHIOS,CENTRAL AEGEAN,CHIOS,,Castle Of Chios,Central Aegean
+SV-00126,CH126,SV8,CASTLE OF VOLISSOS,CENTRAL AEGEAN,CHIOS,,Castle Of Volissos,Central Aegean
+SV-00127,VL127,SV8,TOWER OF PITYOUS,CENTRAL AEGEAN,CHIOS,,Tower Of Pityous,Central Aegean
+SV-00128,PT128,SV8,FORTRESS OF MESTA,CENTRAL AEGEAN,CHIOS,,Fortress Of Mesta,Central Aegean
+SV-00129,MT129,SV8,CASTLE OF MYTILINI,CENTRAL AEGEAN,MYTILINI,,Castle Of Mytilini,Central Aegean
+SV-00130,MT130,SV8,CASTLE OF MYTHIMNA,CENTRAL AEGEAN,MYTILINI,,Castle Of Mythimna,Central Aegean
+SV-00131,SG131,SV8,CASTLE OF SIGRI,CENTRAL AEGEAN,MYTILINI,,Castle Of Sigri,Central Aegean
+SV-00132,AB132,SV8,TOWER OF AMBELIKO,CENTRAL AEGEAN,MYTILINI,,Tower Of Ambeliko,Central Aegean
+SV-00133,SM133,SV8,TOWER OF LOGOTHETIS,CENTRAL AEGEAN,SAMOS,,Tower Of Logothetis,Central Aegean
 SC-0133,SM133,SV8,TOWER OF LOGOTHETIS,CENTRAL AEGEAN,SAMOS,,Tower Of Logothetis,Central Aegean
-SV-0134,SM134,SV8,TOWER OF SARAKINIS,CENTRAL AEGEAN,SAMOS,,Tower Of Sarakinis,Central Aegean
-SV-0135,RD135,SV5,CASTLE GRAND MASTER OF KNIGHTS,SOUTH AEGEAN,RHODES,,Castle Grand Master Of Knights,South Aegean
-SV-0136,RD136,SV5,CASTLE OF RHODES,SOUTH AEGEAN,RHODES,,Castle Of Rhodes,South Aegean
-SV-0137,RD137,SV5,CASTLE OF FILERIMOS,SOUTH AEGEAN,RHODES,,Castle Of Filerimos,South Aegean
-SV-0138,RD138,SV5,ACROPOLIS OF LINDOS,SOUTH AEGEAN,RHODES,,Acropolis Of Lindos,South Aegean
-SV-0139,RD139,SV5,FORTRESS OF AGIOS NICHOLAOS,SOUTH AEGEAN,RHODES,,Fortress Of Agios Nicholaos,South Aegean
-SV-0140,KO140,SV5,CASTLE OF NERATZIA,SOUTH AEGEAN,KOS,,Castle Of Neratzia,South Aegean
-SV-0141,KO141,SV5,ANTIMACHEIA CASTLE,SOUTH AEGEAN,KOS,,Antimacheia Castle,South Aegean
-SV-0142,KS142,SV5,KASTELLORIZO CASTLE,SOUTH AEGEAN,KASTELLORIZO,,Kastellorizo Castle,South Aegean
-SV-0143,KS143,SV5,FORTRESS OF RO ISLAND,SOUTH AEGEAN,KASTELLORIZO,,Fortress Of Ro Island,South Aegean
-SV-0144,SM144,SV5,CASTLE OF SYMI,SOUTH AEGEAN,SYMI,,Castle Of Symi,South Aegean
-SV-0145,LR145,SV5,CASTLE OF LEROS (or PANAGIA),SOUTH AEGEAN,LEROS,,Castle Of Leros (Or Panagia),South Aegean
-SV-0146,LR146,SV5,BOURTZI FORTRESS,SOUTH AEGEAN,LEROS,,Bourtzi Fortress,South Aegean
-SV-0147,KL147,SV5,CASTLE CHRYSOCHERIAS,SOUTH AEGEAN,KALYMNOS,,Castle Chrysocherias,South Aegean
-SV-0148,KL148,SV5,CASTLE OF KALYMNOS,SOUTH AEGEAN,KALYMNOS,,Castle Of Kalymnos,South Aegean
-SV-0149,AT149,SV5,ASTYPALAIA CASTLE,SOUTH AEGEAN,ASTYPALAIA,,Astypalaia Castle,South Aegean
-SV-0150,NS150,SV5,MANDRAKI CASTLE,SOUTH AEGEAN,NISYROS,,Mandraki Castle,South Aegean
-SV-0151,SM151,SV5,CASTLE OF PYTHAGORIO,SOUTH AEGEAN,SAMOS,,Castle Of Pythagorio,South Aegean
-SV-0152,HL152,SV5,CASTLE OF HALKI,SOUTH AEGEAN,HALKI,,Castle Of Halki,South Aegean
-SV-0153,NX153,SV8,NAXOS CASTLE,CYCLADES,NAXOS,,Naxos Castle,Cyclades
-SV-0154,NX154,SV8,GLEZOS TOWER,CYCLADES,NAXOS,,Glezos Tower,Cyclades
-SV-0155,NX155,SV8,FRAGOPOULOS-DELLAROCA TOWER,CYCLADES,NAXOS,,Fragopoulos-Dellaroca Tower,Cyclades
-SV-0156,NX156,SV8,TOWER OF BAROZZI-GRATSIA,CYCLADES,NAXOS,,Tower Of Barozzi-Gratsia,Cyclades
-SV-0157,NX157,SV8,TOWER OF MARKOPOLITIS-PAPADAKOS,CYCLADES,NAXOS,,Tower Of Markopolitis-Papadakos,Cyclades
-SV-0158,SN158,SV8,KASTELI OF EMPOREIO,CYCLADES,SANTORINI,,Kasteli Of Emporeio,Cyclades
-SV-0159,SN159,SV8,AKROTIRI CASTLE,CYCLADES,SANTORINI,,Akrotiri Castle,Cyclades
-SV-0160,SN160,SV8,KASTELI OF PYRGOS,CYCLADES,SANTORINI,,Kasteli Of Pyrgos,Cyclades
-SV-0161,PR161,SV8,FORT OF NAOUSA,CYCLADES,PAROS,,Fort Of Naousa,Cyclades
-SV-0162,AG162,SV8,CASTLE OF AMORGOS,CYCLADES,AMORGOS,,Castle Of Amorgos,Cyclades
-SV-0163,AD163,SV8,TOWER OF SARGIANNIS,CYCLADES,ANDROS,,Tower Of Sargiannis,Cyclades
-SV-0164,MK164,SV8,CASTLE OGF GHIZI,CYCLADES,MYKONOS,,Castle Ogf Ghizi,Cyclades
-SV-0165,LS165,SV9,SPINALONGA FORTRESS,CRETE,CRETE,,Spinalonga Fortress,Crete
-SV-0166,LS166,SV9,KORNAROS TOWER,CRETE,CRETE,,Kornaros Tower,Crete
-SV-0167,ST167,SV9,CASTLE CASARMA,CRETE,CRETE,,Castle Casarma,Crete
-SV-0168,IR168,SV9,CASTLE OF IERAPETRA,CRETE,CRETE,,Castle Of Ierapetra,Crete
-SV-0169,CH169,SV9,FRANGOKASTELLO,CRETE,CRETE,,Frangokastello,Crete
-SV-0170,CH170,SV9,ITZEDIN FORTRESS,CRETE,CRETE,,Itzedin Fortress,Crete
-SV-0171,CH171,SV9,FIRKA FORTRESS,CRETE,CRETE,,Firka Fortress,Crete
-SV-0172,CH172,SV9,APTERA FORTRESS,CRETE,CRETE,,Aptera Fortress,Crete
-SV-0173,CH173,SV9,KASTELI OF KISSAMOS,CRETE,CRETE,,Kasteli Of Kissamos,Crete
-SV-0174,HR174,SV9,CHANDAKAS CASTLE,CRETE,CRETE,,Chandakas Castle,Crete
-SV-0175,HR175,SV9,KOULES CASTLE,CRETE,CRETE,,Koules Castle,Crete
-SV-0176,HR176,SV9,PALAIOKASTRO FORTRESS,CRETE,CRETE,,Palaiokastro Fortress,Crete
-SV-0177,HR177,SV9,CASTLE OF NIKIPHOROS FOKAS,CRETE,CRETE,,Castle Of Nikiphoros Fokas,Crete
-SV-0178,HR178,SV9,TOWER OF STAMNOI,CRETE,CRETE,,Tower Of Stamnoi,Crete
-SV-0179,RT179,SV9,FORTRESS OF RETHYMNO,CRETE,CRETE,,Fortress Of Rethymno,Crete
-SV-0180,RT180,SV9,TOWER OF MAROULAS I,CRETE,CRETE,,Tower Of Maroulas I,Crete
-SV-0181,RT181,SV9,TOWER OF MAROULAS II,CRETE,CRETE,,Tower Of Maroulas Ii,Crete
-SV-0182,RT182,SV9,TOWER OF GIANNOUDI,CRETE,CRETE,,Tower Of Giannoudi,Crete
+SV-00134,SM134,SV8,TOWER OF SARAKINIS,CENTRAL AEGEAN,SAMOS,,Tower Of Sarakinis,Central Aegean
+SV-00135,RD135,SV5,CASTLE GRAND MASTER OF KNIGHTS,SOUTH AEGEAN,RHODES,,Castle Grand Master Of Knights,South Aegean
+SV-00136,RD136,SV5,CASTLE OF RHODES,SOUTH AEGEAN,RHODES,,Castle Of Rhodes,South Aegean
+SV-00137,RD137,SV5,CASTLE OF FILERIMOS,SOUTH AEGEAN,RHODES,,Castle Of Filerimos,South Aegean
+SV-00138,RD138,SV5,ACROPOLIS OF LINDOS,SOUTH AEGEAN,RHODES,,Acropolis Of Lindos,South Aegean
+SV-00139,RD139,SV5,FORTRESS OF AGIOS NICHOLAOS,SOUTH AEGEAN,RHODES,,Fortress Of Agios Nicholaos,South Aegean
+SV-00140,KO140,SV5,CASTLE OF NERATZIA,SOUTH AEGEAN,KOS,,Castle Of Neratzia,South Aegean
+SV-00141,KO141,SV5,ANTIMACHEIA CASTLE,SOUTH AEGEAN,KOS,,Antimacheia Castle,South Aegean
+SV-00142,KS142,SV5,KASTELLORIZO CASTLE,SOUTH AEGEAN,KASTELLORIZO,,Kastellorizo Castle,South Aegean
+SV-00143,KS143,SV5,FORTRESS OF RO ISLAND,SOUTH AEGEAN,KASTELLORIZO,,Fortress Of Ro Island,South Aegean
+SV-00144,SM144,SV5,CASTLE OF SYMI,SOUTH AEGEAN,SYMI,,Castle Of Symi,South Aegean
+SV-00145,LR145,SV5,CASTLE OF LEROS (or PANAGIA),SOUTH AEGEAN,LEROS,,Castle Of Leros (Or Panagia),South Aegean
+SV-00146,LR146,SV5,BOURTZI FORTRESS,SOUTH AEGEAN,LEROS,,Bourtzi Fortress,South Aegean
+SV-00147,KL147,SV5,CASTLE CHRYSOCHERIAS,SOUTH AEGEAN,KALYMNOS,,Castle Chrysocherias,South Aegean
+SV-00148,KL148,SV5,CASTLE OF KALYMNOS,SOUTH AEGEAN,KALYMNOS,,Castle Of Kalymnos,South Aegean
+SV-00149,AT149,SV5,ASTYPALAIA CASTLE,SOUTH AEGEAN,ASTYPALAIA,,Astypalaia Castle,South Aegean
+SV-00150,NS150,SV5,MANDRAKI CASTLE,SOUTH AEGEAN,NISYROS,,Mandraki Castle,South Aegean
+SV-00151,SM151,SV5,CASTLE OF PYTHAGORIO,SOUTH AEGEAN,SAMOS,,Castle Of Pythagorio,South Aegean
+SV-00152,HL152,SV5,CASTLE OF HALKI,SOUTH AEGEAN,HALKI,,Castle Of Halki,South Aegean
+SV-00153,NX153,SV8,NAXOS CASTLE,CYCLADES,NAXOS,,Naxos Castle,Cyclades
+SV-00154,NX154,SV8,GLEZOS TOWER,CYCLADES,NAXOS,,Glezos Tower,Cyclades
+SV-00155,NX155,SV8,FRAGOPOULOS-DELLAROCA TOWER,CYCLADES,NAXOS,,Fragopoulos-Dellaroca Tower,Cyclades
+SV-00156,NX156,SV8,TOWER OF BAROZZI-GRATSIA,CYCLADES,NAXOS,,Tower Of Barozzi-Gratsia,Cyclades
+SV-00157,NX157,SV8,TOWER OF MARKOPOLITIS-PAPADAKOS,CYCLADES,NAXOS,,Tower Of Markopolitis-Papadakos,Cyclades
+SV-00158,SN158,SV8,KASTELI OF EMPOREIO,CYCLADES,SANTORINI,,Kasteli Of Emporeio,Cyclades
+SV-00159,SN159,SV8,AKROTIRI CASTLE,CYCLADES,SANTORINI,,Akrotiri Castle,Cyclades
+SV-00160,SN160,SV8,KASTELI OF PYRGOS,CYCLADES,SANTORINI,,Kasteli Of Pyrgos,Cyclades
+SV-00161,PR161,SV8,FORT OF NAOUSA,CYCLADES,PAROS,,Fort Of Naousa,Cyclades
+SV-00162,AG162,SV8,CASTLE OF AMORGOS,CYCLADES,AMORGOS,,Castle Of Amorgos,Cyclades
+SV-00163,AD163,SV8,TOWER OF SARGIANNIS,CYCLADES,ANDROS,,Tower Of Sargiannis,Cyclades
+SV-00164,MK164,SV8,CASTLE OGF GHIZI,CYCLADES,MYKONOS,,Castle Ogf Ghizi,Cyclades
+SV-00165,LS165,SV9,SPINALONGA FORTRESS,CRETE,CRETE,,Spinalonga Fortress,Crete
+SV-00166,LS166,SV9,KORNAROS TOWER,CRETE,CRETE,,Kornaros Tower,Crete
+SV-00167,ST167,SV9,CASTLE CASARMA,CRETE,CRETE,,Castle Casarma,Crete
+SV-00168,IR168,SV9,CASTLE OF IERAPETRA,CRETE,CRETE,,Castle Of Ierapetra,Crete
+SV-00169,CH169,SV9,FRANGOKASTELLO,CRETE,CRETE,,Frangokastello,Crete
+SV-00170,CH170,SV9,ITZEDIN FORTRESS,CRETE,CRETE,,Itzedin Fortress,Crete
+SV-00171,CH171,SV9,FIRKA FORTRESS,CRETE,CRETE,,Firka Fortress,Crete
+SV-00172,CH172,SV9,APTERA FORTRESS,CRETE,CRETE,,Aptera Fortress,Crete
+SV-00173,CH173,SV9,KASTELI OF KISSAMOS,CRETE,CRETE,,Kasteli Of Kissamos,Crete
+SV-00174,HR174,SV9,CHANDAKAS CASTLE,CRETE,CRETE,,Chandakas Castle,Crete
+SV-00175,HR175,SV9,KOULES CASTLE,CRETE,CRETE,,Koules Castle,Crete
+SV-00176,HR176,SV9,PALAIOKASTRO FORTRESS,CRETE,CRETE,,Palaiokastro Fortress,Crete
+SV-00177,HR177,SV9,CASTLE OF NIKIPHOROS FOKAS,CRETE,CRETE,,Castle Of Nikiphoros Fokas,Crete
+SV-00178,HR178,SV9,TOWER OF STAMNOI,CRETE,CRETE,,Tower Of Stamnoi,Crete
+SV-00179,RT179,SV9,FORTRESS OF RETHYMNO,CRETE,CRETE,,Fortress Of Rethymno,Crete
+SV-00180,RT180,SV9,TOWER OF MAROULAS I,CRETE,CRETE,,Tower Of Maroulas I,Crete
+SV-00181,RT181,SV9,TOWER OF MAROULAS II,CRETE,CRETE,,Tower Of Maroulas Ii,Crete
+SV-00182,RT182,SV9,TOWER OF GIANNOUDI,CRETE,CRETE,,Tower Of Giannoudi,Crete
 T5-00001,,T5,MOHAMED ABDULLAH HASSAN'S FORT,EYL,http://www.skyscrapercity.com/showthread.php?t=1504199,,Mohamed Abdullah Hassan'S Fort,Eyl
 T5-00002,,T5,OSMAN MAHAMUUD'S CASTLE,BARGAL,http://en.wikipedia.org/wiki/Somalian_architecture#Castles_and_fortresses,,Osman Mahamuud'S Castle,Bargal
 T5-00003,,T5,BOQOR KENADIID'S CASTLE,CALUULA,http://www.skyscrapercity.com/showthread.php?t=1504199,,Boqor Kenadiid'S Castle,Caluula
@@ -66684,6 +67347,48 @@ TA-00159,,TA9,ASAGI YUKARI ANZAF CASTLE,VAN,,"38.55978656644907, 43.470173934749
 TA-00160,,TA9,CAVUSTEPE CASTLE,VAN,,"38.35361785687615, 43.46319565277573",Cavustepe Castle,Van
 TA-00161,,TA9,AYANIS CASTLE,VAN,,"38.7085531469109, 43.211709096251795",Ayanis Castle,Van
 TF-00001,,TF,BORGARVIRKI,NORTH OF ICELAND,,,Borgarvirki,North Of Iceland
+TG-00001,,TG,SAN FELIPE,RIO DULCE,,,San Felipe,Rio Dulce
+TG-00002,,TG,MIXCO VIEJO,4 KM FROM THE JUNCTION OF THE RIVERS PIXCAYA AND MOTAGUA,,,Mixco Viejo,4 Km From The Junction Of The Rivers Pixcaya And Motagua
+TG-00003,,TG,AGUATECA,16°24′43.36″ N 90°11′18.54″ W,https://en.wikipedia.org/wiki/Aguateca,,Aguateca,16°24′43.36″ N 90°11′18.54″ W
+TG-00004,,TG,ARROYO DE PIEDRA,,https://en.wikipedia.org/wiki/Arroyo_de_Piedra,"16.46, -90.26",Arroyo De Piedra,
+TG-00005,,TG,BALBERTA,14°5′4″N 90°58′11″ W,https://en.wikipedia.org/wiki/Balberta,,Balberta,14°5′4″N 90°58′11″ W
+TG-00006,,TG,BEJUCAL,22°55′58″N 82°23′13″ W,https://en.wikipedia.org/wiki/Bejucal_(Mesoamerican_site),,Bejucal,22°55′58″N 82°23′13″ W
+TG-00007,,TG,CANCUEN,"16°0'0"" N 89°56'0"" W",https://en.wikipedia.org/wiki/Cancuén,,Cancuen,"16°0'0"" N 89°56'0"" W"
+TG-00008,,TG,CHITINAMIT (JAKAWITZ),,https://en.wikipedia.org/wiki/Chitinamit,"15.2892, -91.0892",Chitinamit (Jakawitz),
+TG-00009,,TG,CHOCOLA,,https://en.wikipedia.org/wiki/Chocolá,"14.5833, -91.45",Chocola,
+TG-00010,,TG,CHUTIXTIOX,15°16′28.2″ N 91°7′21.72″ W,https://en.wikipedia.org/wiki/Chutixtiox,,Chutixtiox,15°16′28.2″ N 91°7′21.72″ W
+TG-00011,,TG,DOS PILAS,16°26′45″ N 90°17′45″ W,https://en.wikipedia.org/wiki/Dos_Pilas,,Dos Pilas,16°26′45″ N 90°17′45″ W
+TG-00012,,TG,EL BAUL,,https://en.wikipedia.org/wiki/El_Baúl,"14.3803, -91.0108",El Baul,
+TG-00013,,TG,EL CHAL,16°38′0″ N 89°39′0″ W,https://en.wikipedia.org/wiki/El_Chal,,El Chal,16°38′0″ N 89°39′0″ W
+TG-00014,,TG,EL MIRADOR,17°45′18.18″ N 89°55′13.55″ W,https://en.wikipedia.org/wiki/El_Mirador,,El Mirador,17°45′18.18″ N 89°55′13.55″ W
+TG-00015,,TG,EL PERU (WAKA),,https://en.wikipedia.org/wiki/El_Perú_(Maya_site),"17.2783, -90.3806",El Peru (Waka),
+TG-00016,,TG,EL TEMBLOR,17°3′42″ N 89°36′42″ W,https://en.wikipedia.org/wiki/El_Temblor,,El Temblor,17°3′42″ N 89°36′42″ W
+TG-00017,,TG,EL TINTAL,25 KM NORTHEAST OF CARMELITA,https://en.wikipedia.org/wiki/El_Tintal,,El Tintal,25 Km Northeast Of Carmelita
+TG-00018,,TG,EL ZOTZ,17°17′ N 89°48′ W,https://en.wikipedia.org/wiki/El_Zotz,,El Zotz,17°17′ N 89°48′ W
+TG-00019,,TG,HOLMUL,,https://en.wikipedia.org/wiki/Holmul,"17.3, -89.256",Holmul,
+TG-00020,,TG,HOLTUN,16°58′25″ N 89°25′32″ W,https://en.wikipedia.org/wiki/Holtun,,Holtun,16°58′25″ N 89°25′32″ W
+TG-00021,,TG,IXIMCHE,14°44′8.88″ N 90°59′46.32″ W,https://en.wikipedia.org/wiki/Iximche,,Iximche,14°44′8.88″ N 90°59′46.32″ W
+TG-00022,,TG,IXKUN,16°34′25″ N 89°24′40″ W,https://en.wikipedia.org/wiki/Ixkun,,Ixkun,16°34′25″ N 89°24′40″ W
+TG-00023,,TG,IXLU,16°58′19″ N 89°41′9″ W,https://en.wikipedia.org/wiki/Ixlu,,Ixlu,16°58′19″ N 89°41′9″ W
+TG-00024,,TG,IXTONTON,16°30′15.73″ N 89°23′24.89″ W,https://en.wikipedia.org/wiki/Ixtonton,,Ixtonton,16°30′15.73″ N 89°23′24.89″ W
+TG-00025,,TG,IXTUTZ,16°17′08″ N 89°16′55″ W,https://en.wikipedia.org/wiki/Ixtutz,,Ixtutz,16°17′08″ N 89°16′55″ W
+TG-00026,,TG,KAMINALJUYU,GUATEMALA CITY (14°37′58.08″ N 90°32′56.76″ W),https://en.wikipedia.org/wiki/Kaminaljuyu,,Kaminaljuyu,Guatemala City (14°37′58.08″ N 90°32′56.76″ W)
+TG-00027,,TG,KINAL,17°42′00″ N 89°14′30″ W,https://en.wikipedia.org/wiki/Kinal,,Kinal,17°42′00″ N 89°14′30″ W
+TG-00028,,TG,KATEPAN (YOLCHONAB),,https://en.wikipedia.org/wiki/Kʼatepan,"15.835341, -91.468562",Katepan (Yolchonab),
+TG-00029,,TG,LA AMELIA,16°31′35″ N 90°25′22″ W,https://en.wikipedia.org/wiki/La_Amelia,,La Amelia,16°31′35″ N 90°25′22″ W
+TG-00030,,TG,LA BLANCA,16°54′13″ N 89°26′32″ W,"https://en.wikipedia.org/wiki/La_Blanca,_Peten",,La Blanca,16°54′13″ N 89°26′32″ W
+TG-00031,,TG,LA CORONA,17°31′11″ N 90°22′20″ W,https://en.wikipedia.org/wiki/La_Corona,,La Corona,17°31′11″ N 90°22′20″ W
+TG-00032,,TG,MACHAQUILA,,https://en.wikipedia.org/wiki/Machaquila,"16.32, -89.86",Machaquila,
+TG-00033,,TG,MIXCO VIEJO,14°52′18″ N 90°39′51″ W,https://en.wikipedia.org/wiki/Mixco_Viejo,,Mixco Viejo,14°52′18″ N 90°39′51″ W
+TG-00034,,TG,MOTUL DE SAN JOSE,17°1′35″ N 89°54′5″ W,https://en.wikipedia.org/wiki/Motul_de_San_José,,Motul De San Jose,17°1′35″ N 89°54′5″ W
+TG-00035,,TG,NAACHTUN,17°47′52″ N 89°44′25″ W,https://en.wikipedia.org/wiki/Naachtun,,Naachtun,17°47′52″ N 89°44′25″ W
+TG-00036,,TG,NAKBE,17°40′58.08″ N 89°49′59.16″ W,https://en.wikipedia.org/wiki/Nakbe,,Nakbe,17°40′58.08″ N 89°49′59.16″ W
+TG-00037,,TG,NAKUM,,https://en.wikipedia.org/wiki/Nakum,"17.18, -89.36",Nakum,
+TG-00038,,TG,NARANJO,17°08′0.95″ N 89°15′43.81″ W,https://en.wikipedia.org/wiki/Naranjo,,Naranjo,17°08′0.95″ N 89°15′43.81″ W
+TG-00039,,TG,PIEDRAS NEGRAS (YOKIB),17°10′0″ N 91°15′45″ W,https://en.wikipedia.org/wiki/Piedras_Negras_(Maya_site),,Piedras Negras (Yokib),17°10′0″ N 91°15′45″ W
+TG-00040,,TG,PUNTA DE CHIMINO,16°25′56″ N 90°11′32″ W,https://en.wikipedia.org/wiki/Punta_de_Chimino,,Punta De Chimino,16°25′56″ N 90°11′32″ W
+TG-00041,,TG,QUIRIGUA,15°16′10″ N 89°2′25″ W,https://en.wikipedia.org/wiki/Quiriguá,,Quirigua,15°16′10″ N 89°2′25″ W
+TG-00042,,TG,QUMARKAJ,15°1′24.7″ N 91°10′19.16″ W,https://en.wikipedia.org/wiki/Qʼumarkaj,,Qumarkaj,15°1′24.7″ N 91°10′19.16″ W
 TG-00043,,TG,RIO AZUL,17°46′44.7″ N 89°16′48.0″ W,https://en.wikipedia.org/wiki/Río_Azul,,Rio Azul,17°46′44.7″ N 89°16′48.0″ W
 TG-00044,,TG,SACUL,16°35′ N 89°18′ W,"https://en.wikipedia.org/wiki/Sacul,_El_Petén",,Sacul,16°35′ N 89°18′ W
 TG-00045,,TG,SAN BARTOLO,17°33′06″ N 89°24′32″ W,https://en.wikipedia.org/wiki/San_Bartolo_(Maya_site),,San Bartolo,17°33′06″ N 89°24′32″ W
@@ -67221,6 +67926,7 @@ UA-00432,RCF-00432,R3V,KHRAPOVITSKY'S CASTLE,"MUROMTSEVO (55°55'44.50""N, 40°5
 UA-00433,RCF-00433,R3Y,FORTRESS VALY,POCHEP,,,Fortress Valy,Pochep
 UA-00434,RCF-00434,R3Q,FORTRESS SARKEL,DIVNOGORIYE,,,Fortress Sarkel,Divnogoriye
 UA-00435,RCF-00435,R4S,SHEREMETIEV'S CASTLE,YURINO,,,Sheremetiev'S Castle,Yurino
+UA-00436,RCF-00437,R6A,FORTRESS AHTAR-BAHTAR,AHTARA,,,Fortress Ahtar-Bahtar,Ahtara
 UA-00437,RCF-00437,R6A,FORTRESS AHTAR-BAHTAR,AHTARA,,,Fortress Ahtar-Bahtar,Ahtara
 UA-00437,RCF-00437,R6J,VLADIKAVKAZ FORTRESS,VlADIKAVKAZ,,,Vladikavkaz Fortress,Vladikavkaz
 UA-00438,RCF-00438,R6J,FORTRESS DZIVGIS,DZIVGIS,,,Fortress Dzivgis,Dzivgis
@@ -67818,6 +68524,23 @@ UA-01024,RCF-01024,R3L,GNEOZDOVSKOE GORODISHCHE,"GNEOZDOVO (54°47'04""N 31°52'
 UA-01025,RCF-01025,R6A,TMUTARAKAN',"TAMAN' (45°13'08""N 36°42'50""E)",https://ru.wikipedia.org/wiki/%D0%A2%D0%BC%D1%83%D1%82%D0%B0%D1%80%D0%B0%D0%BA%D0%B0%D0%BD%D1%8C,,Tmutarakan',"Taman' (45°13'08""N 36°42'50""E)"
 UA-01026,RCF-01026,R1O,34TH COASTIAL ARTILLERY BATTERY,"YAGRY ISLAND 64.614211,39.810311 (64°36'51"",39°48'37"") (RR-02-36)",,,34Th Coastial Artillery Battery,"Yagry Island 64.614211,39.810311 (64°36'51"",39°48'37"") (Rr-02-36)"
 UA-01027,RCF-01027,R1O,YEMETSKIY OSTROG,"63.469866,41.786228 (63°28'11"",41°47'10"")",,,Yemetskiy Ostrog,"63.469866,41.786228 (63°28'11"",41°47'10"")"
+UA-01028,RCF-01028,R6L,ALEKSEESVSKIE GATE OF AZOV FORTRESS,AZOV (47°06′56″ N 39°25′16″ E),https://ru.ruwiki.ru/wiki/%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B5_%D0%B2%D0%BE%D1%80%D0%BE%D1%82%D0%B0,,Alekseesvskie Gate Of Azov Fortress,Azov (47°06′56″ N 39°25′16″ E)
+UA-01029,RCF-01029,R1O,YURJEVSKY RUBEZH,"YURJEVSKY RUBEZH (63.161584, 40.347286)",https://pomorland.travel/what-to-see/yurevskiy-rubezh/?ysclid=mjr4lbwal4463045698,,Yurjevsky Rubezh,"Yurjevsky Rubezh (63.161584, 40.347286)"
+UA-01030,RCF-01030,R1C,SWEDISH FORTRESS,"NR STAROE GARKOLOVO (59.770483952614036, 28.670695385208678)",https://mayaksbor.ru/news/sreda_obitaniya/priznaki_kreposti_zvezdy_naydeny_v_2_km_ot_finskogo_zaliva_v_lenoblasti,,Swedish Fortress,"Nr Staroe Garkolovo (59.770483952614036, 28.670695385208678)"
+UA-01031,RCF-01031,R1C,KRUGLAYA TOWER,VYBORG,,,Kruglaya Tower,Vyborg
+UA-01032,RCF-01032,R1C,RATHAUSE TOWER,VYBORG,,,Rathause Tower,Vyborg
+UA-01033,RCF-01033,R2F,AUSFAL GATE OF KOENIGSBERG FORTRESS,KALININGRAD,,,Ausfal Gate Of Koenigsberg Fortress,Kaliningrad
+UA-01034,RCF-01034,R2F,ZHELEZNODOROZHYE GATE OF KOENIGSBERG FORTRESS,KALININGRAD,,,Zheleznodorozhye Gate Of Koenigsberg Fortress,Kaliningrad
+UA-01035,RCF-01035,R2F,SACKHEIM GATE OF KOENIGSBERG FORTRESS,KALININGRAD,,,Sackheim Gate Of Koenigsberg Fortress,Kaliningrad
+UA-01036,RCF-01036,R2F,KOENIGS GATE OF KOENIGSBERG FORTRESS,KALININGRAD,,,Koenigs Gate Of Koenigsberg Fortress,Kaliningrad
+UA-01037,RCF-01037,R2F,ROGARTEN GATE OF KOENIGSBERG FORTRESS,KALININGRAD,,,Rogarten Gate Of Koenigsberg Fortress,Kaliningrad
+UA-01038,RCF-01038,R2F,BASTION KUPFERTEICH,KALININGRAD,,,Bastion Kupferteich,Kaliningrad
+UA-01039,RCF-01039,R2F,BASTION OBERTEICH,KALININGRAD,,,Bastion Oberteich,Kaliningrad
+UA-01040,RCF-01040,R2F,WRANGEL TOWER,KALININGRAD,,,Wrangel Tower,Kaliningrad
+UA-01041,RCF-01041,R2F,"""KRONPRINZ"" BARRACK",KALININGRAD,,,"""Kronprinz"" Barrack",Kaliningrad
+UA-01042,RCF-01042,R2F,BASTION HABERBERG,KALININGRAD,,,Bastion Haberberg,Kaliningrad
+UA-01043,RCF-01043,R2F,FRIDLAND GATE OF KOENIGSBERG FORTRESS,KALININGRAD,,,Fridland Gate Of Koenigsberg Fortress,Kaliningrad
+UA-01044,RCF-01044,R3I,KLICHEN,"OSTASHKOV (57.180168, 33.087952)",,,Klichen,"Ostashkov (57.180168, 33.087952)"
 UF-00001,,UF6V,ABAATA FORTRESS,GAGRA,,,Abaata Fortress,Gagra
 UF-00002,,UF6V,ANAKOPIYSKAYA FORTRESS,NOVY AFON,,,Anakopiyskaya Fortress,Novy Afon
 UF-00003,,UF6V,BAGRAT CASTLE,SUKHUMI,,,Bagrat Castle,Sukhumi
@@ -69945,6 +70668,7 @@ YO-01057,IS-F15,YO,"FORTIFIED MONASTERY GALATA , FROM IASI",IASI COUNTY,,,"Forti
 YO-01058,SB-F104,YO,"FORTIFIED CHURCH, FROM NEMSA",SIBIU COUNTY,,,"Fortified Church, From Nemsa",Sibiu County
 YO-01059,SB-F105,YO,"FORTIFIED CHURCH, FROM COPSA MICA",SIBIU COUNTY,,,"Fortified Church, From Copsa Mica",Sibiu County
 YO-01060,HR-F29,YO,"DACIAN FORTRESS - VAPA, FROM MALNAS",HARGHITA COUNTY,,,"Dacian Fortress - Vapa, From Malnas",Harghita County
+YO-01061,HR-F29,YO,"DACIAN FORTRESS - VAPA, FROM MALNAS",HARGHITA COUNTY,,,"Dacian Fortress - Vapa, From Malnas",Harghita County
 YO-01070,AB-F38,YO,"ROMAN CASTRUM GEMINA, FROM ALBA IULIA",ALBA COUNTY,,,"Roman Castrum Gemina, From Alba Iulia",Alba County
 YS-00001,,YS,TAZUMAL,CHALCHUAPA,http://en.wikipedia.org/wiki/Tazumal,,Tazumal,Chalchuapa
 YS-00002,,YS,EL ZAPOTE BARRACKS,SAN SALVADOR,http://www.tripomatic.com/El-Salvador/San-Salvador/Military-Museum-02/,,El Zapote Barracks,San Salvador
@@ -70206,3 +70930,34 @@ ZS-00011,,ZS,SCHANSKOP FORT,PRETORIA,,,Schanskop Fort,Pretoria
 ZS-00012,,ZS,WONDERBOOMPOORT FORT,PRETORIA,,,Wonderboompoort Fort,Pretoria
 ZS-00013,,ZS,CASTLE OF GOOD HOPE,CAPETOWN,http://www.fortified-places.com/capetown/,,Castle Of Good Hope,Capetown
 ZS-00014,,ZS,BOER FORTRESS,,,,Boer Fortress,
+VK-00001,,VK,BANKS FORT,,,,Banks Fort,
+VK-00002,,VK,BARE ISLAND FORT,,,,Bare Island Fort,
+VK-00003,,VK,BEEHIVE CASEMATE,,,,Beehive Casemate,
+VK-00004,,VK,BEN BUCKLER GUN BATTERY,,,,Ben Buckler Gun Battery,
+VK-00005,,VK,BRADLEYS HEAD FORTIFICATION COMPLEX,,,,Bradleys Head Fortification Complex,
+VK-00006,,VK,BREAKWATER BATTERY,,,,Breakwater Battery,
+VK-00007,,VK,DENISON FORT,,,,Denison Fort,
+VK-00008,,VK,DRUMMOND BATTERY,,,,Drummond Battery,
+VK-00009,,VK,FLAGSTAFF HILL FORT,,,,Flagstaff Hill Fort,
+VK-00010,,VK,GEORGES HEAD BATTERY,,,,Georges Head Battery,
+VK-00011,,VK,GLANVILLE FORT,,,,Glanville Fort,
+VK-00012,,VK,HENRY HEAD FORT,,,,Henry Head Fort,
+VK-00013,,VK,ILLOWRA BATTERY,,,,Illowra Battery,
+VK-00014,,VK,KIRRIBILLI FORT,,,,Kirribilli Fort,
+VK-00015,,VK,LOWER GEORGES HEIGHTS COMMANDING POSITION,,,,Lower Georges Heights Commanding Position,
+VK-00016,,VK,LYTTON FORT,,,,Lytton Fort,
+VK-00017,,VK,MACQUARIE FORT,,,,Macquarie Fort,
+VK-00018,,VK,MALABAR BATTERY,,,,Malabar Battery,
+VK-00019,,VK,MIDDLE HEAD FORTIFICATIONS,,,,Middle Head Fortifications,
+VK-00020,,VK,NEPEAN FORT,,,,Nepean Fort,
+VK-00021,,VK,PEARCE FORT,,,,Pearce Fort,
+VK-00022,,VK,PHILIP FORT,,,,Philip Fort,
+VK-00023,,VK,QUEENSCLIFF FORT,,,,Queenscliff Fort,
+VK-00024,,VK,SCRATCHLEY FORT,,,,Scratchley Fort,
+VK-00025,,VK,SIGNAL HILL BATTERY,,,,Signal Hill Battery,
+VK-00026,,VK,SMITHS HILL FORT,,,,Smiths Hill Fort,
+VK-00027,,VK,SOUTH CHANNEL FORT,,,,South Channel Fort,
+VK-00028,,VK,STEEL POINT BATTERY,,,,Steel Point Battery,
+VK-00029,,VK,SWAN ISLAND FORT,,,,Swan Island Fort,
+VK-00030,,VK,WALLACE FORT,,,,Wallace Fort,
+VK-00031,,VK,BLI BLI CASTLE,BLI BLI,http://www.bliblicastle.com/,,Bli Bli Castle,Bli Bli
